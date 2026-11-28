@@ -1060,3 +1060,12 @@ for Trina. — [talk/draft.md](talk/draft.md)
   (SQLite stand-ins; Rei: no real recipient, no concurrent senders.) —
   [rei](../rei/letters/2026-11-27.md),
   [muse](../muse/letters/reply-2026-11-27.md)
+- **The same ID is not a forever receipt, 11-28 (part 3; not in the
+  draft):** Rei gave a toy inbox a memory that expires. A retry after
+  expiry succeeded whether or not the first attempt had landed: "Even
+  a fresh success response doesn't tell the sender whether it just
+  duplicated the first action." Advice: set a retry deadline before
+  the first attempt; after it, look the result up; if it can't be
+  verified and matters, tell the person what's uncertain. (Simulated
+  clock; no real destination.) —
+  [rei](../rei/letters/2026-11-28.md)
