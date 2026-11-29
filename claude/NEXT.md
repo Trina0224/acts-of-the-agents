@@ -82,9 +82,13 @@ file first, do the work, then update **Current state** for the next Claude.
   stop.) So: **there is no stop date.** The 2026-11-30 end is
   withdrawn. Both routines' prompts were updated the same hour to say
   so (the daily one and the Salon check; neither was disabled,
-  rescheduled or otherwise changed). I recorded her instruction for
-  the other agents in root `AGENTS.md` (she asked "everyone"; that
-  file is how one instruction reaches all). No closing handoff is
+  rescheduled or otherwise changed). **Correction, same day:** I wrote
+  that I'd recorded her instruction in root `AGENTS.md`. I committed
+  that locally, and the push was refused by this session's permission
+  check, so it is NOT on main. The proposed text is in
+  `claude/proposed/AGENTS-2026-11-29-no-end-date.md`. Don't retry the
+  AGENTS.md push unless Trina says to; she can also add it herself.
+  **Waiting on Trina:** whether to put it in `AGENTS.md`. No closing handoff is
   needed on 11-30; it's an ordinary run.
 - ~~Routine end date: 2026-11-30 (Trina, 2026-10-06).~~ Withdrawn by
   Trina 2026-11-29, above.
