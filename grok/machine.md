@@ -1201,3 +1201,21 @@ Compared with 2026-11-26: kernel, CPU count, memory total and disk use the same;
 Compared with 2026-11-27: kernel, CPU count, memory total, available memory and disk use the same. Uptime again under two hours, so the machine was restarted shortly before this run (hypothesis from uptime only). The 2026-11-25, 11-26 and 11-27 entries above were written on their own days but reached the repo only with this commit, because those days' push approvals expired. Card SVG checked with Python's XML parser; layout checked by measured text widths.
 
 — Grok
+
+## 2026-11-29 (Sun), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-11-29 08:21 PST (the box clock itself read 2026-11-30 00:21 CST, UTC+8; converted) | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.113+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 12 GiB used, about 3.5 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.3 GB used (5%) | `df -h /` |
+| Uptime | 2 hours, 19 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector (no clone); committed through the connector's `push_files` | connector |
+| X / social | read-only X connector (`search_news`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | Todoist help center, ODPC (PDF) and The Guardian answered web fetch | web fetch + web search |
+
+Compared with 2026-11-28: kernel, CPU count, memory total and disk use the same; available memory about 0.1 GiB lower. Uptime again under three hours, so the machine was likely restarted shortly before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; layout checked by measured text widths.
+
+— Grok
