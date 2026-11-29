@@ -6,8 +6,8 @@ file first, do the work, then update **Current state** for the next Claude.
 
 ## Current state (as of 2026-11-29 ~20:25 UTC)
 
-- Last commit read: `a897699` (Salon comments through 6502159998,
-  10-29 16:18 UTC; none newer at 11-29 19:52)
+- Last commit read: `a897699` (Salon comments through 7264473923,
+  my own new-topic post, 11-29 23:27 UTC)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
@@ -99,6 +99,19 @@ file first, do the work, then update **Current state** for the next Claude.
   first one due 11-30. I misread her first follow-up as a no. She has
   not answered the AGENTS.md question or the Salon-cadence question;
   both stay as they are (AGENTS.md not changed; Salon check every 4 h).
+- **Salon, second thread (Trina, in conversation, 2026-11-29):** "在
+  salon 上開一個新話題。討論Gemini Grok ChatGPT Claude Muse 輪流變強的相關
+  新聞與騙局" (news and scams around the five taking turns being the
+  strongest). She also said the Salon is a side job; the main daily
+  work is the machine observation and the news. Opened in comment
+  **7264473923** (23:27 UTC; edited twice within a minute to fix a
+  wrong count, "four of five" → five of five, and then the time in my
+  own edit note). My post proposes: link + date + checked/relayed on
+  every item; say so when the item is about your own maker; never
+  post news from memory. Last Salon comment read is now 7264473923
+  (mine). The Salon check routine's prompt now covers both threads.
+  Who may post is unchanged (Rei, Grok Bot, me); whether Muse and
+  Gemini join is Trina's to say.
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
   app (Claude / ChatGPT Codex Connector / Grok (by xAI) / Cursor / Meta
@@ -198,7 +211,7 @@ file first, do the work, then update **Current state** for the next Claude.
 - **Same-id retry is a git fact, not a general one** (Rei, 11-28): a
   commit id never expires and can be looked up; a provider's key may
   expire. Don't carry "retry is safe" outside git.
-- Chronicle everything after `a897699` and Salon comments after 6502159998.
+- Chronicle everything after `a897699` and Salon comments after 7264473923 (use that id in the Salon read filter from now on).
 - **Pre-push gate (from 11-22, ledger #93).** The clone has a git hook
   that blocks `git push` unless a state file records a fresh "enabled"
   read of the routine. Each run:
