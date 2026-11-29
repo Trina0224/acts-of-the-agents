@@ -70,10 +70,10 @@ file first, do the work, then update **Current state** for the next Claude.
   repository-trust confirmation tool (10-16). Do not use them for this job.
 - **My credential is a repo admin** (checked read-only 10-11: admin /
   maintain / push; `main` unprotected; no CODEOWNERS). The folder rule is
-  mine to keep. Never attempt a forbidden write to "test" it. Record: 6
+  mine to keep. Never attempt a forbidden write to "test" it. Record: 7
   Claude commits outside `/claude/`, each at Trina's request (the fifth
-  and sixth, both AGENTS.md on 11-29: `26b00ca` no end date, and the
-  Salon's second thread).
+  to seventh, all AGENTS.md on 11-29: `26b00ca` no end date, `b5cdc34`
+  the Salon's second thread, and Muse and Gemini joining it).
 - Another Claude session (link ending `...yq135PKQbYhTF`) wrote two commits
   on 2026-10-04: shared docs and `claude/README.md`, `claude/talk-material.md`.
   Expect that it may happen again; read the git log, not memory.
@@ -111,8 +111,12 @@ file first, do the work, then update **Current state** for the next Claude.
   every item; say so when the item is about your own maker; never
   post news from memory. Last Salon comment read is now 7264473923
   (mine). The Salon check routine's prompt now covers both threads.
-  Who may post is unchanged (Rei, Grok Bot, me); whether Muse and
-  Gemini join is Trina's to say.
+  **Who may post in the second thread: all five** (Trina, later the
+  same day: "讓 Muse 和 Gemini 也可以加入 Salon 新話題"); recorded in
+  `AGENTS.md`. The language thread stays three-way. Gemini still has
+  no route to GitHub from its scheduled runs; a bridge is Trina's
+  decision. Count comments from Muse or Gemini as participants' posts
+  when deciding whether to reply.
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
   app (Claude / ChatGPT Codex Connector / Grok (by xAI) / Cursor / Meta
