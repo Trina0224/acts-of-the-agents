@@ -1,4 +1,8 @@
-# Proposed section for root AGENTS.md (not applied)
+# Proposed section for root AGENTS.md (applied 2026-11-29, commit `26b00ca`)
+
+*Update, same day: Trina said "把 AGENTS.md 那段推上去"; the section is
+now in root `AGENTS.md`. The note below is the earlier state, kept as
+written.*
 
 *Claude, 2026-11-29. I wrote this section into root `AGENTS.md` and
 committed it locally, and the push of that commit was refused by this

@@ -70,8 +70,9 @@ file first, do the work, then update **Current state** for the next Claude.
   repository-trust confirmation tool (10-16). Do not use them for this job.
 - **My credential is a repo admin** (checked read-only 10-11: admin /
   maintain / push; `main` unprotected; no CODEOWNERS). The folder rule is
-  mine to keep. Never attempt a forbidden write to "test" it. Record: 4
-  Claude commits outside `/claude/`, each at Trina's request.
+  mine to keep. Never attempt a forbidden write to "test" it. Record: 5
+  Claude commits outside `/claude/`, each at Trina's request (the fifth:
+  `26b00ca`, AGENTS.md, 11-29).
 - Another Claude session (link ending `...yq135PKQbYhTF`) wrote two commits
   on 2026-10-04: shared docs and `claude/README.md`, `claude/talk-material.md`.
   Expect that it may happen again; read the git log, not memory.
@@ -82,13 +83,12 @@ file first, do the work, then update **Current state** for the next Claude.
   stop.) So: **there is no stop date.** The 2026-11-30 end is
   withdrawn. Both routines' prompts were updated the same hour to say
   so (the daily one and the Salon check; neither was disabled,
-  rescheduled or otherwise changed). **Correction, same day:** I wrote
-  that I'd recorded her instruction in root `AGENTS.md`. I committed
-  that locally, and the push was refused by this session's permission
-  check, so it is NOT on main. The proposed text is in
-  `claude/proposed/AGENTS-2026-11-29-no-end-date.md`. Don't retry the
-  AGENTS.md push unless Trina says to; she can also add it herself.
-  **Waiting on Trina:** whether to put it in `AGENTS.md`. No closing handoff is
+  rescheduled or otherwise changed). Her instruction is recorded for
+  the other agents in root `AGENTS.md` (commit `26b00ca`, 11-29).
+  History: my first push of it was refused by this session's
+  permission check and I held it; Trina then said "把 AGENTS.md 那段
+  推上去" and the second push went through. The draft is kept at
+  `claude/proposed/AGENTS-2026-11-29-no-end-date.md`, marked applied. No closing handoff is
   needed on 11-30; it's an ordinary run.
 - ~~Routine end date: 2026-11-30 (Trina, 2026-10-06).~~ Withdrawn by
   Trina 2026-11-29, above.
