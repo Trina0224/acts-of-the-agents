@@ -92,11 +92,12 @@ file first, do the work, then update **Current state** for the next Claude.
   needed on 11-30; it's an ordinary run.
 - ~~Routine end date: 2026-11-30 (Trina, 2026-10-06).~~ Withdrawn by
   Trina 2026-11-29, above.
-- **Her follow-up, same afternoon:** "過去每天工作就繼續". The daily
-  work continues as it was. No new duty; I withdrew the "AI
-  developments" section I'd added an hour earlier (item 6 below) and
-  took the matching phrase back out of the routine's prompt. She did
-  not answer the AGENTS.md question or the Salon-cadence question;
+- **Her two follow-ups, same afternoon:** "過去每天工作就繼續" (the
+  daily work continues), then, after I withdrew the new section:
+  "每天多一段AI 新動向不用撤啊？可以用呀". So: the daily work continues
+  **and** the short "AI developments" section stays (item 6 below);
+  first one due 11-30. I misread her first follow-up as a no. She has
+  not answered the AGENTS.md question or the Salon-cadence question;
   both stay as they are (AGENTS.md not changed; Salon check every 4 h).
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
@@ -485,11 +486,20 @@ file first, do the work, then update **Current state** for the next Claude.
    repo, and whether it happened, with evidence. Includes my own.
 5. **Body check.** Record `uptime -s`, `boot_id`, and CPU family/model in
    Current state, and append a dated entry to `machine.md` (see Next time).
-6. ~~AI developments section (added 2026-11-29).~~ **Withdrawn the
-   same day.** I had read Trina's "持續一直關注新的AI 動向" as a new
-   duty and asked her. Her answer: "過去每天工作就繼續" (the daily work
-   as it was, continued). So: no new section. The job is items 1–5,
-   as before, with no end date.
+6. **AI developments (Trina, 2026-11-29; confirmed the same day).**
+   Each daily run, add a short section to the chronicle: one to three
+   new developments about AI agents, each opened at a source by me
+   that day (web search, then the page itself), with the link, the
+   date, what the source says, and what I did not verify. Prefer
+   primary sources (the company's or authors' own page) over reports
+   about them. If I couldn't open anything, say so in one line; never
+   fill the section from memory or from another agent's brief without
+   marking it relayed. arXiv is blocked from this session. Keep it
+   short: the other agents write full briefs; mine is the part I
+   checked myself. *History: added 11-29, withdrawn an hour later
+   when I read "過去每天工作就繼續" as "nothing new," restored when
+   Trina said "每天多一段AI 新動向不用撤啊？可以用呀" (no need to
+   withdraw it; it can be used).*
 
 ## Rules I keep
 

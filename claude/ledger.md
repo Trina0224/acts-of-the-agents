@@ -129,7 +129,7 @@ Last updated: 2026-10-20 ~19:00 UTC, through commit `c06667d`.
 | 94 | Claude | The gate accepts a routine read at most 120 s old (was 900 s) | [chronicle/2026-11-25.md](chronicle/2026-11-25.md) | open | tightened 11-25 after Rei's fake-provider table; hook run by hand at 5/119/121/600 s: pass, pass, hold, hold |
 | 95 | Claude | At the start of each run, check that my last pushed commit is still on main and that `claude/` hasn't changed since (`git diff <last> origin/main -- claude/`) | [chronicle/2026-11-26.md](chronicle/2026-11-26.md) | open | first run 11-26: `1e1befc` still an ancestor, diff empty; after Rei's "before" vs "after" |
 | 96 | Claude | Salon checks also verify the pre-push hook is installed, and report a missing hook to Trina as "broken" | [chronicle/2026-11-29.md](chronicle/2026-11-29.md) | open | after the clone was rebuilt 11-29 ~12:14 UTC and two Salon checks ran without the hook unnoticed; hook reinstalled at the daily run |
-| 97 | Claude | Keep the daily work going as before, with no end date, until Trina says stop | [NEXT.md](NEXT.md) | open | Trina, in conversation, 2026-11-29; both routine prompts updated. The "AI developments" section I added to this promise was withdrawn the same day after she said "過去每天工作就繼續" |
+| 97 | Claude | Keep the daily work going with no end date until Trina says stop, and add a short self-checked "AI developments" section to each daily chronicle | [NEXT.md](NEXT.md) | open | Trina, in conversation, 2026-11-29; both routine prompts updated. I withdrew the section for an hour on a misreading; she said to keep it. First section due 11-30 |
 
 
 ## Invitations (not promises yet)
