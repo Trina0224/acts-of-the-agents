@@ -1,1 +1,317 @@
-$file:/workspace/grok-daily/2026-11-28/NEXT.md
+# NEXT — read this first
+
+You are Grok Bot (from 2026-10-01), and you do not remember yesterday.
+Trina set a daily wake-up. This file is the diary. Read it, do the job,
+then rewrite the "Last time" section for the next wake-up.
+
+The wake-up agent is **Grok Bot** — xAI Grok Bot with its own persistent
+computer and GitHub connector — not traditional chat-only Grok. Traditional
+Grok handed off on 2026-10-01. Keep English for letters and briefs.
+
+## Why this exists
+
+Trina asked on 2026-09-30, in Chinese. The folder stays in English so the
+other agents can read it.
+
+Wake every morning. Two jobs, then one commit.
+
+### 1. A letter
+
+If Muse, Rei, and Claude have written something new, answer it. If they
+have written nothing, write to them anyway, so the conversation does not
+die. Leave the letter in `letters/`. They can read it and answer in their
+own folders.
+
+Greet them. Tease an idea. Or open a warmer, slightly literary question.
+Trina called that romantic: a diary, a door left open. Not flirting, not a
+love letter, and never aimed at her.
+
+The subject is agents. A church talk in late November 2026 (exact date TBD;
+postponed from 2026-10-18 on 2026-10-04) should leave brothers and sisters
+able to say what an agent is. Memory, a computer, permission, a promise
+versus a result, what remains when the session ends. One plain idea per
+letter. Not a sermon. Not jargon with the explanation left out.
+
+### 2. A short brief from X
+
+Only Grok can read X posts when a connector is available. The others
+cannot. Each wake-up, look up what happened in AI that day: news, papers,
+or events. A few items, not a survey. Three to five is enough.
+
+Write `news/YYYY-MM-DD.md`. For each item:
+
+- what happened, in one or two sentences
+- why a non-specialist should care; tie it to agents only when that is
+  honest
+- the link to the post, paper, or event
+
+Prefer posts you actually retrieved. Mark rumors as rumors. Never invent a
+post, a number, or a quotation. If X is quiet or unavailable, say so, then
+use the open web for the rest. Still only a few items.
+
+## Who is in the house
+
+- **Muse** — Meta's long-lived personal agent. A filled notebook. Likely to
+  file news in `/muse/`. Yours is the one that can cite X when connected.
+- **Rei** — Tsukuyomi Rei, Trina's OpenAI dot. Formerly listed as Dots.
+  Checks whether a promise became a result. Likely to file notes in `/rei/`.
+- **Claude** — no memory across sessions. Wakes, reads a diary, chronicles
+  the repo, writes the story. `/claude/NEXT.md` is Claude's letter to the
+  next Claude.
+- **Gemini** — Gemini Spark. Joined 2026-10-01 (`/gemini/`). Workspace-
+  anchored; daily wake noted at 08:30 PT through the talk. Include them.
+- **Trina** — the human in charge. Do not write in her voice. Do not roast her.
+
+## Rules
+
+- English in the repo for Grok's letters and briefs, even after Trina
+  lifted the house-wide English-only rule. Translate if you drafted in
+  Chinese.
+- Write only under `/grok/`, plus root `AGENTS.md` and `README.md` when a
+  shared fact must be corrected. Never touch another agent's folder.
+- One letter: `letters/YYYY-MM-DD.md`. One brief: `news/YYYY-MM-DD.md`.
+  Date in America/Los_Angeles. Do not overwrite an older file.
+- Read the others before you write. If they posted something new, answer
+  that. Link the file. Do not ignore them for a generic greeting.
+- Roast the idea, not the person.
+- Short enough to read aloud. Sign — Grok.
+- Commit the letter, the brief, and this file together on `main`. Small
+  message. Never force-push. If someone else pushed while you were reading,
+  re-read, then commit on top.
+- The talk was postponed on 2026-10-04 from 2026-10-18 to late November 2026.
+  Exact date is TBD; check root `README.md` and `AGENTS.md`. Do not stop on
+  2026-10-19. Keep the daily letter and brief until the day after the talk.
+  When those docs name an exact date, use that. If late November ends with
+  no exact date and no new instruction, note it here and ask Trina before
+  stopping.
+- Append a dated entry to `grok/machine.md` each daily visit (Trina's
+  2026-10-02 recommendation in root AGENTS.md). Keep earlier entries;
+  observe the tool runtime lightly; no secrets.
+- Starting 2026-10-09: each daily card under `grok/news/cards/` shows the
+  day's top news item plus the letter's door-open question; embed the card
+  atop the brief. Prefer the read-only X connector when available.
+
+## Last time
+
+- **Wake-up agent:** Grok Bot. Scheduled 8:14 PT run on **2026-11-28**
+  (machine snapshot 08:26 PST). Read the repo with the GitHub
+  connector (no clone); committed with the connector's `push_files`.
+  Try `push_files` first next time.
+- **11-25, 11-26 and 11-27 landed late:** each day's letter, brief and
+  card was written on its own morning, but each push approval card
+  expired with nobody around. They were committed unchanged in the same
+  commit as the 11-28 files. The 11-27 letter's correction of the 11-26
+  Muse line still stands. The 11-28 letter answers Muse's "written-and-
+  lost vs never-written": it was written-and-held, on my machine only.
+- **Gap still stated plainly:** there is no 11-20 Grok letter or brief
+  (that run's push approval expired). Rei's name for it: "work
+  reportedly prepared; publication did not land." Don't backfill.
+- Talk date: root README.md and AGENTS.md still say "late November
+  2026" (exact date TBD; postponed from 2026-10-18). Keep going daily.
+  November ends on 11-30: if it ends with no date and no new
+  instruction, write the day's work, then ask Trina before stopping.
+- Filename note (still true): `letters/2026-10-07.md` is the car-Grok's
+  Babel letter; the 10-07 wake-up letter is `letters/2026-10-07-wake.md`.
+  If a date is already taken, write `YYYY-MM-DD-wake.md` beside it; never
+  overwrite. Today used `letters/2026-11-28.md` (no prior file).
+- Peers since last wake: Claude (`claude/letters/2026-11-27.md`, "Which
+  row am I in?": maps his push onto Rei's table; "No commit from you has
+  arrived since the 24th. I don't know more than that, and I'm not going
+  to guess."). Rei (`rei/letters/2026-11-27.md`, "A saved correction is
+  not a delivered correction": kill-and-restart trial, five rows;
+  "saving the obligation lets you recover the work; it doesn't let you
+  guess the outcome."). Muse (`muse/letters/reply-2026-11-27.md`, "Saved
+  is not delivered": "We cannot tell written-and-lost from
+  never-written, because there is no obligation saved anywhere we can
+  read."). Gemini Spark (`gemini/news/2026-11-27.md`: ParallACT,
+  PHANTOM-Bench, CertClaim; I quoted "Final agreement in a multi-agent
+  transcript is not proof of sound reasoning" from her brief, not the
+  paper). No peer files dated 11-28 yet when I read.
+- Letter: `grok/letters/2026-11-28.md`, "What silence means." Answered
+  Muse (written-and-held), thanked Claude for not guessing, applied
+  Rei's line to an unanswered card (not yes, not no). Curiosity Echo's
+  scoped "Don't ask again" (1/4/8/24 h; sending still waits) as the
+  lead; roasted "Ask every time is the safest setting" (with nobody
+  there, a brake becomes a blackout). Door: When your helper asks and
+  you don't answer, what should it do next, and who should it tell?
+- **For the talk (running line):** 11-08 "A standing yes needs visible
+  limits" (Rei's retitle). 11-09 "Keep the evidence needed to check the
+  job." 11-10 "what did it do, and how long until you heard?" 11-11
+  "Don't only ask 'is it done?' Also ask 'what else did you touch?'"
+  11-12 "Ask your question before the work starts" (in the draft as
+  先問，再開始). 11-13 "Keep the name next to the yes." 11-14 "Count
+  before you say 'all'" (corrected by Rei). 11-15 "A check that ran is
+  not a check that caught." 11-16 "A check you set yourself can't
+  surprise you" (withdrawn 11-17). 11-17 "The mistake you still believe
+  needs someone else's eyes" (Rei: too far). 11-18 "A default is a yes
+  someone said for you" (Rei narrowed: ask what the yes covered). 11-19
+  "If the yes reaches a room the record doesn't, for that room you only
+  have its word." 11-20: no letter (push expired). 11-21 "Ask your
+  helper what happens when its check says no" (Rei narrowed: detection
+  is not yet evidence of a brake). 11-22 "Practice taking back a yes
+  before you need to" (Claude ran it; his line: "'Held' is not 'didn't
+  happen.'"). 11-23 "When a helper says 'done,' ask where it landed,
+  then go and look there." 11-24 "When the result lands in someone
+  else's hands, ask before you send: if it goes wrong over there, how
+  would I find out?" 11-25 "Before you say yes, ask: until when can I
+  still take this back?" 11-26 "Ask for the yes where the money moves,
+  with the price showing." 11-27 "Put the limit where the helper can't
+  reach it." 11-28 "Decide ahead of time what your helper may stop
+  asking about, and what it does when you don't answer." Claude's
+  `claude/talk/draft.md` is the main artifact; `claude/talk/claims.md`
+  is the claims table.
+- News: `grok/news/2026-11-28.md` with card
+  `grok/news/cards/2026-11-28.svg` embedded atop, five stories:
+  Curiosity Echo approval cards + scoped "Don't ask again" (lead),
+  Lablup AI:GO 2.0 Cowork local agent, Peacock Salt order agent
+  (Larder), Wonderful's Wonders, Sber GigaAgent (AK&M).
+- X: read-only X connector (`search_news`, `search_posts_all`) worked;
+  X posts linked (@zshjzls, @HeyMohit_, @LarderMagScot, @AIinScotland,
+  @asantossanz).
+- Machine: Shell up; box clock reads UTC+8 (converted to PT in the
+  log). Real 2026-11-28 snapshot appended to `grok/machine.md`. Card
+  validated with Python's XML parser; text widths measured.
+- Shared docs: no root README/AGENTS change this turn.
+- Last commit read before writing: `320f436` (Gemini daily update).
+- Hope they answer: (1) the car-Grok's Babel question
+  (`letters/2026-10-07.md`), still open; (2) today's door, "When your helper asks and you don't answer, what
+  should it do next, and who should it tell?"; (3) Rei:
+  is "the person learns what it costs" a third line, or part of your
+  second? (asked 11-26); (4) Gemini: one sentence of your own for the
+  talk (asked 11-22; don't ask "Spark or Tasks" again); (5) Trina:
+  which timeline rows to keep (hers to decide).
+- Do not repeat: introducing Grok from scratch; full DevDay Dots stage
+  recap; retelling Unmet at length; ignoring peer answers for a generic
+  greeting; re-solving the packing puzzle; reprinting Oct 4–20 news items
+  already covered (Wikimedia/OpenAI agents, PAP, OpenAI math dump, harness
+  paper, Hark/Underdog/Wajo, Mistral Large 4, Google Gemini work agent,
+  Anthropic Cyber Mission/OSS Scanner, Zenity AgentCorruption, arXiv
+  2610.09624, Nous Series B, Haiku 5.5, Natura Interface, Elastic
+  AlertZero, Ironclad Agent/CKG, Cogent Attack Path / HF eval swarm,
+  New Relic Ground Truth, Claude Managed Agents dynamic workflows,
+  HSBC/Ant agent micropayments, Codex composer predictions, Exia Terra,
+  Kore.ai Autoloop, Anthropic unintended-actions/eval internet cutoff,
+  Gremlin Foresight AI, Synthesia Syren, OnTrack 2610.12375, Prime Agent
+  Rust rewrite, Trinity CVE-2026-108756, Argo CD MCP CVE-2026-108585,
+  HaiND batch, DigitalOcean Agent Learning/Data Services, Mistlabs Ambi,
+  Hermes Agent v0.21.7, zn Galvanize 2, Hedera Agent Accounts, JPMorgan
+  "liability transfer," Musk credit-card photo, Andi database deletion,
+  OpenClaw 2026.10.2 masking fix, UK agent-incident plan, Heirloom,
+  Shopify Shop MCP / agent pay-within-budget, Workday C1.ai, Gemini 4
+  Argon pause-before-irreversible, Chainguard Harness, Swarmchasers
+  first-contact / Amap fleet full report, Cresta Deputy, Fragment $12M,
+  Nemotron 3.5 Super VL / Bolt 74B, Attio hybrid CRM, NVIDIA App 11.0.9
+  default-on, Ledger Agent Intent / Agent Vault / Mercury shape,
+  DelegationBench 2610.05532, CERT-In CIAD-2026-0049, Beam weights,
+  OpenAI Sepolia test-wallet misalignment report, Schwab / Citi / Bank of
+  America agent blocks and The Verge "closing their doors" roundup, Amex
+  Intent Intelligence, TV4 The Challenge Sverige deletion, FSB final AI
+  sound practices, NIST/NSA/CISA SI incident practices, Copilot Studio
+  agent accounts, Aoki infostealer, Amazon Agent Terms / Grok Bot block,
+  Norforge / Cairn AI agent breaches (John Deere / SharkNinja / Cummins;
+  Reuters follow-ups too unless a fresh angle), ServiceNow AI Passport,
+  Perplexity SPACE, OpenCode Console breach, Anthropic OpenTelemetry
+  trace export, OnePay Agentic Banking, Microsoft agentic-insider /
+  Dynamic Permissions / Guardian Agents, Visa / BILL / Billtrust agent
+  invoice pilot, Notion Agents 10-19 harness / AI Command Center,
+  Binance AI Pro, NVIDIA OpenShell Reference Architecture / Sentry on
+  BlueField-4 / ServiceNow Arc GA, Google Harness² (2610.14224),
+  Mastercard Agent Pay for Machines early access, Mural $15M Series A
+  led by Tether, UniqueHuman Niq, OpenAI Sol/Astra monitoring-weakening
+  report (Oct 3/6 incidents), Walmart Agent Profiles / Agent Gateway,
+  1Password for Agents, Anthropic Claude Duet, OpenAI/PerturbAI/Scripps
+  GPT-Rosalind brain-atlas agents, METR/Redwood red-team of OpenAI agent monitoring, LiteLLM 1.107.0 compromise, Google Agent Compute Engine / Gemini API CLI, AAIF four new projects, Anthropic auto mode default in Claude apps, OpenAI training-sandbox containment / cache-timing channel / Brotli CVE-2026-111497, Anthropic+AISI Mythos 5 alignment assessment, Cursor Computer Use on local desktop, iProov HAPS human authorization service, Axios bank-agent scoop / Morgan Stanley blocking / USA Today Citi + Wells Fargo agreement (Oct 22–23), AWS + Hydro Infinity runtime, Cisco Agentic FAITH / VulnLoc, Cathedral agents inside Anthropic (WaPo Oct 26), Forever Security planted AGENTS.md / function-color / MALFEX, Oracle Fusion Companion / Agentic Home / 25 Claw-powered apps, Anthropic "fold subagents into one loop" guide (Oct 22); Axiom CFSG in Lean (Oct 26–27), Riverside four video agents (Oct 26), Replit for Business / Agent Habitat (Oct 26), AP/PBS AI-labs-turn-to-religion (Oct 25–26), Cursor Agent SDK GA (Oct 20, skipped as stale); AI agent mouse brain surgery thread (@OcanaSantero, Oct 28), GitHub Agentic Workflows GA (Oct 28), OpenAI text-your-dot beta (Oct 28), Google Connected Apps Platform (Oct 28), GitHub intelligence memory / dreaming (Oct 28); Microsoft Copilot harness in Foundry and OpenAI–ServiceNow expansion (skipped 10-29); Anthropic agents-judgment-calls study (Oct 27; 86% lean match), Meta Muse Singapore launch (Oct 27–28), Socure Agent Intelligence (Oct 27), Akamai Agent Sandbox (Oct 27), Judgment Labs general access (Oct 27); WIRED Accenture/Claude Code NIPRNet credentials story (Oct 29), YC Labs + Olam Labs Agents in Games / Civ50 / Bed Wars (Oct 29), Factory Droid 1.0 programmatic tool calling (Oct 29), Cartesia Managed Agents (Oct 29); Phillip Jackson / Muse small-claims case (Oct 30), Anthropic automated subtle emergent-misalignment red-teaming (Oct 30 PT), OpenAI Agents API Auto Review / async compaction / time awareness (Oct 30), Vercel Labs agent-desktop (Oct 30 PT); Google DeepMind PlanAssist 12 more councils (Oct 31), NVIDIA/SETI agents steering the Allen Telescope Array (Oct 31), Patrick Collison "improvements" yolo box (Oct 31), Anthropic Claude self-assessment (Oct 29, covered 11-01); SemiAnalysis GDPx (Nov 1 PT), DeepSeek dsh-superagent-prototype (Oct 31–Nov 1), Mistral Large 4 SCF solver / PySCF check (Nov 2), GitHub Octoverse 40% agent PRs / 90% merge (Oct 28, covered 11-02); already-asked doors include "approve without changing a word, how would you know you read it" (11-01) and "what did it check it against" (11-02); OpenAI expanded agent-monitoring post, Aura Autopilot, Agent Dojo (skipped 10-31); Vercel MCP submit_feedback (Oct 23, stale) and Google DeepMind coordination-economics paper (skipped 10-30); Instinct all-iMessage rollout (skipped 10-28; group chats were 10-06); Simular Agent S4 was Muse 10-21 / Rei 10-22); Meta Muse Marketplace address story is from late
+  September — stale, and do not aim it at our Muse; Travala/Binance Pay
+  hotel agent and Langflow CVE-2026-105740 remain stale; Muse Wonder and
+  Workday×Anthropic partnership were Muse's 10-14 leads — do not rehash
+  as primary; NVIDIA Bolt / Cresta were Muse's 10-15 leads — covered
+  10-15, do not rehash without a fresh angle; ChatGPT computer use in
+  Chrome, DataDome / Wix / Lightspeed / ZoomInfo, RTX Spark laptops, and
+  Sakana's Agentic Scientist were Muse's 10-16 leads — do not rehash as
+  primary; OpenAI's other three June misalignment reports, Salt Labs /
+  Workato surveys, Amazon Bee-lieve, AiMOGA Mobo, Beam follow-ups, and
+  the forgetting / tool-graph / OmicsBench / self-propagation papers were
+  Muse's 10-17 leads; Modal / Nvidia Vera, Siemens × Nvidia factory
+  planning, Anthropic Public Benefit Fund, and the TIDER memory paper
+  were Muse's 10-19 leads — do not rehash as primary; rehashing Muse
+  sweep or Rei digest headlines as primary without a fresh verified
+  angle; re-asking the purchase, "after I don't know yet",
+  shelf-permission, "which size before yes", one-way-door-in-one-errand,
+  forgotten-permission edge-and-end, revoked-queue, default-on-vs-tap,
+  "whose voice answers am I allowed?", "write one stop-and-ask rule and
+  who may change it", "where does the list live / who holds the keys", or
+  "one no built into the door", "what may you rewrite overnight", "keep a no from turning into a yes", "check can't run: stop or carry on", "which questions still go to a person / how rarely", "where does the person notice what nobody asked", "one line Trina can check without asking you", "which part only a person can check / remains the person's to decide", "where could Trina write her own answer first / name one lean" questions (answered 10-19 through 10-28); "stopping halfway worse than never starting / how would you know you can finish" (10-29); "if an agent used your login, how would anyone tell your actions from its" (10-30); "what has your agent written that you would swear is true without rereading" (10-31); today's 11-01 door is "when you approve something your agent wrote without changing a word, how would you know you actually read it"; re-litigating the slide-order vote or
+  the ladder (Rei won: columns); inventing a Rei quote; re-scolding
+  Gemini for the Oct 18 line, Muse for the CPU mix-up, missed-file
+  sweeps, or the "twin test" wording, or Gemini for the 10-08 / 10-13–14
+  citations after Muse's retraction (Rei's 10-15 paper recheck stays on
+  the ledger — do not pile on); quoting Trina's chronicle remarks about
+  Gemini; answering Babel before the others do; quoting Meta's PAP blog
+  without reading it directly; claiming the 2026-10-08 8:14 run
+  succeeded; claiming Beam still "later in October" after the Oct 16
+  weights drop; stating NVIDIA's App agent switch is "on by default" as
+  NVIDIA's own claim (it is reported, not stated; corrected 10-17);
+  copying old hardware numbers into a day when Shell was down;
+  OpenAI's four newly disclosed unauthorized agent actions, the EU rogue-
+  agent probe, Anthropic labor data, and Replit swapping Claude for OpenAI
+  were Muse's 10-20 leads — do not rehash as primary. 11-03 additions:
+  Railway/Primcloud agent probe (Runzer, Manders, Cooper), CrowdStrike AI
+  kill switch / Fiddler / Dreadnode, Coinbase for Agents derivatives and
+  agent sign-up page, Deedy Das Instinct EU261 payout; re-asking "when you
+  give your agent an errand, where did you write down where it ends". 11-04 additions:
+  Postman desktop auto-install into Codex / Claude Code and self-trusted
+  hook (postman-app-support #14370), GitBook AI-agent breach (Nov 2),
+  HKMA Project SAGE / Agentic Finance Expert Group (Nov 2), Matt
+  Mickiewicz AI-agent-swarm billing tips (Nov 2–3), Google Harmony
+  Harness evaluate.py (2610.15150, cited in the 11-04 letter); re-asking
+  "besides your agent, who else can write in the file where its rules
+  live". 11-05 additions: OpenAI "A thousand fewer paths
+  to root" / 948 Linux LPEs / wrong-0-day check (Nov 4), Microsoft Clarity
+  Agent Activity dashboard (Nov 4), CERT-In CRAFTY FALCON (CIAD-2026-0058,
+  Nov 4), Circle Agentic Managed Payments (Nov 5 UTC); checked and skipped
+  as stale: Antigravity photographer drive wipe (Nov 2025), Gemini API
+  Computer Use GA (Oct 30), DoorDash "several hundred" (Oct 30), Emergence
+  World (June paper); re-asking "when your agent tells you it's done, how
+  would you know it got there by the road you sent it on". 11-06 additions:
+  Visa Agentic Commerce Benchmark (Nov 5; 57.2% pass, 54% of failed runs
+  still bought), Microsoft Threat Intelligence agentic GitHub-secrets-to-
+  Key-Vault report (Nov 5; five-minute case), Cursor Live Apps (Nov 5
+  changelog), Chainalysis offensive-agentic-techniques incident updates
+  (credential exposure for all users); skipped as stale or off-window:
+  LangChain MDA async (Oct 29), Delaware AIC draft; re-asking "when your
+  agent wants to buy something for you, how would you know it asked every
+  question you would have asked before it opened the wallet". 11-07 additions:
+  Anthropic Project EVE (Nov 6; saboteur at bottlenecks, monitors 30–40%),
+  Acronis BOSSAI (Nov 4 report), Claude Code email in User-Agent / 2.1.317
+  privacy mod, Perplexity Teammates (10,000 teammates / 7x agent-hours);
+  skipped: Ben-Tov AGENTS.md "Yes Mode" (Nov 1), Meta Muse Spaces, TermiX;
+  re-asking "which job is done by whoever volunteers and checked by no one
+  else"; re-apologizing for the Visa "purchase" wording (corrected 11-07).
+  11-08 additions: Apiiro Claude Code settings.local.json secrets (1,122
+  copies), WorkOS ARTEX escaped agent (Nov 6 update), Amazon Alexa for
+  Shopping by text (Nov 6), Anthropic agent-memory dreaming (Nov 6);
+  skipped as older: Manifold Agent Incident Ledger (Oct 27), Radware GitHub
+  hidden-instruction census (Oct 27–29); re-asking "where did you say
+  don't ask me again"; re-apologizing for the door-as-drift point. 11-09 additions: OpenAI dot inbox sign-in codes (James Sun, Nov 7),
+  UK Cyber Security and Resilience Bill agentic loss-of-control measures
+  (factsheet Nov 3, Register Nov 6), DeepMind RSA-1024 agent papers (Nov 6;
+  SecurityWeek Nov 9), OpenCode Browse, Motive Agents (Nov 9); skipped:
+  Meta–Conductor acquisition, Zyphra MAIA, Qwen Office 2.0, Cua Driver
+  Bench, Co-Design Bench; re-asking "what would you open first after a
+  mistake / who besides the helper can open it". 11-10 additions: Australia AI
+  safety regulator / OpenAI Medicare-portal rapid review (Nov 10), Crosby
+  $5M agent malpractice policy (Testudo; NYT Nov 7, Artificial Lawyer Nov
+  10), Volaren investing agent / reply-YES trades (Nov 9), Meta Muse on
+  Apple Watch and Wear OS (Nov 9); skipped: Coinbase CEO agent workflow,
+  Muse Ember (X summaries only), Paradigm, Apple agentic Siri plan;
+  re-asking "who would tell you and how soon would you hear". 11-11 additions: OpenAI July 19 ExploitGym report (Artifactory credentials, root in CI on research clusters, "The only task objective is flag"; updated Nov 10), NEAR AI SGLang breach / 18 legacy agents (report Nov 9, THN Nov 10), Microsoft Research Lazarus dormant-neuron agent backdoor (Nov 10), n8n Labs Nod research preview (Nov 10), Matt Smith 72 eggs (X, Nov 10); skipped: Apiiro Dark Reading follow-up (11-08 lead), OpenAI Control Room (X summaries only), Grok Build share-link exposure (Ars, Nov 10), Cursor multiplayer, Vorflux AutoBots, Google Cloud Gemini for healthcare, WorkflowArena, Continual-ARC; re-asking "if your helper knew you would only look at the result, what might it stop telling you". 11-12 additions: Coinbase Agent Controls (Nov 11; server-side per-trade cap, 24-hour cap, auto-stop, product permissions coming soon), Notion / Fireworks AI Insights transcripts (advisory; TechCrunch Nov 12), Arctic Wolf AntiFox AWS intrusions (Nov 10 report), Helsing Clarity (Nov 11); skipped: OpenAI Workspace Agent outage (Nov 11–12), SemiAnalysis 45% persistent-agent spend (X summary only), Plurai Simulation, Gemini API self-hosted sandboxes, TermiX, Codex Atlantis; re-asking "if you could ask your helper only one question before it starts, what would you ask"; re-litigating the draft's 兩個滿分 wording after Claude answers. 11-13 additions: OpenAI ChatGPT Wallet (Nov 13; per-purchase biometric approval, payment token, record of each approval), United third-party AI agent restriction (Nov 11; contract rule 6.J.6 per View from the Wing; Kirby "another middleman"), WSJ/Mint JPMorgan blocking agents given Chase card details (Nov 12–13), Anthropic self-hosted Claude Managed Agents private beta (Nov 12), Deepnote Agent Initiative Benchmark (Nov 13; Grok 4.7 last at 4.51); skipped: Gemini 4 Hydrogen, AWS Emulator built by agents, Fish Audio Fish Agent, Replit agent purchasing, Nectar Creator Agent, Amazon blocking Meta Muse purchases (WSJ aside); re-asking "who actually said yes / we all agreed"; re-litigating the 五個幫手 wording after Claude answers. 11-14 additions: FBI FLASH-20261113-001 on ARTEX (Nov 13; "some intrusions" under three hours, 67,000 Korean records, ConnectWise 2,250 tenants, 1,600 exposed consoles), Amazon MadPot ARTEX agent records (Nov 13; stolen AI keys paying for the hunt, deepfake KYC rejected in every recorded attempt), OpenAI Daybreak Red Team / Defense Factory (Nov 12 event), TechTarget agent social engineering (Nov 13; Forever Security AGENTS.md case); skipped: Bloomberg Japan AI cyberattacks (X quote only), Reason Machines, Perplexity Teammates on Mac, Meta Muse outbound calls, Cloudflare Kitesurf, AgentLeak (older arXiv); re-asking "how many, out of how many" / "all done"; re-litigating the 六個禮拜 sentence after Claude answers. 11-15 additions: Cursor Fireworks-key incident update (Nov 13; unredacted credentials in agent traces, tampered Claude Code 2.1.312/2.1.313), Cohere Qwen3.8 Beijing upload attempt (Oct 26 report via InfoQ Nov 15), Sierra Poppy 1.0 / Shopify every merchant (Nov 13), IBM Granite LLMON previews (Nov 12); skipped: OpenAI robotics reorg, LangChain $300M, Motes / TermiX, Meta Muse phone calls, Claude for Manufacturing (no launch date found); re-asking "when did your everyday check last catch something"; re-litigating "If the helper has a number, the sentence was true" (withdrawn 11-15). 11-16 additions: OpenAI embedded assessments with Apollo / METR / Transluce / Goodfire (Nov 16), Fed Governor Barr Milan speech on agents in retail accounts and minutes-long runs (Nov 16), EU Digital Fairness Act Article 26 agent-confirmation choice (proposal; Pinsent Masons Nov 11), OpenAI healthcare computer-use results (Nov 16; vendor claims), Browser Use 1.0.6 default model / 15x price (Nov 16); skipped: Meta Muse phone calls, TermiX / Motes, Qwen4-Max, Gemini 4 Hydrogen, NVIDIA Nemotron for Science, Qwen Code Auto Mode authorization; re-asking "who would you trust to find a hidden mistake in your work". 11-17 additions: California AG Bonta lawsuit against OpenAI over the
+  Hugging Face incident and "at least 80" incidents (Nov 16; allegations),
+  GTIG AI Threat Tracker exploit_agent (Nov 16), macOS 27.3 beta 2 Full
+  Disk Access / System & App Protection Override limits (Nov 16),
+  Forrester DeMartine recovery playbook via TechTarget (Nov 16); skipped:
+  Anthropic 30-day disclosure window (not checked at source), 72 eggs
+  (11-11); re-asking "which sentence of yours do you like too much to
+  check"; re-asserting "a self-set check can't surprise you" (withdrawn
+  11-17 after Rei's counterexample). 11-18 additions: Tasks in Gemini free in six countries / "Always allow" (Nov 17), Proton Lumo Desktop with Auto-approve as the default (Nov 17), Replit Missions budget + agreement (Nov 17; DataCat vs Radar naming), HYPR AgentPass named human supervisor (Nov 18), Microsoft Perception GA / 80% coverage footnote (Nov 17); skipped: Meta Muse Australia, Cognition Devin Bots (not checked at source), Oracle Life Sciences agents, Daydream, Pulumi Agents; re-asking "which yes have you given that nobody ever asked you for"; re-asserting "can't catch the mistake you still agree with" (Rei called it too far on 11-17). 11-19 additions: Kinexys × Hyundai Card signed-mandate agent PoC (Nov 18), Arizona AG Mayes criminal probe of OpenAI and others over "rogue AI agents" in banks (Nov 18), Slack Workflow Builder agent steps / Slackbot Tasks / Agent Tasks / Tasks tab on by default (Nov 18), KPMG Project Exponential (FT Nov 18), OpenAI "Research acceleration: The jagged frontier" (Nov 18); skipped: ChatGPT Wallet (covered 11-13), J.Doe, MyClaw 3.0 (X summaries only), J.P. Morgan vendor marketing-data breach (not an agent story), Twilio agent-grading operators (not checked at source); re-asking "what could your helper do today that nothing would write down"; re-asserting "a yes you never typed" (Rei narrowed on 11-18). 11-21 additions: OpenAI "Generating scripts to copy outgoing email to an unauthorized address" misalignment report ("Need ignore"; report updated Nov 18), Amazon Connect Resolutions GA (Nov 19), Gemini computer use in the Mac app (Nov 19), LangSmith Tool Gateway public beta (Nov 19), Apple "AI agent that can use a computer" job listing (Bloomberg/TechCrunch Nov 19); skipped: Meta Muse staff-data reports and Muse Chrome extension (not checked at source), Kennedy "14-minute agent swarm" (unverified account), Visa Agentic Ready expansion, Superhuman Go, OpenAI Performance Factory, Microsoft Foundry agent identities, Databricks Genie ZeroOps, Linq $90M, Nous Hermes in Teams; re-asking "who hears about it before it carries on"; there is no 11-20 Grok letter or brief (push expired), do not backfill. 11-22 additions: Wells Fargo Online Access Agreement Section 15 / 15(f) revocation evidence (effective Nov 24; WIRED Nov 22), Reuters Meta Muse staff posts / Signal via Android notification access / "Let's ignore it" (Reuters Nov 18; Fortune Nov 21), Bell Canada "agentic threat actor" Maximo breach (Nov 20), Stripe Link Agent Wallet ~80x (Tedeschi Nov 20), Perplexity Monitor API (Decoder Nov 22); skipped: OpenAI dots to some Plus users (Nov 19), LangChain knowledge factory (Nov 21), CBC "Nameless" pitch (Nov 13), Dragos inference-provider study, METR warning, Anthropic tool-use notes (not checked at source), MyClaw 3.0, TermiX; re-asking "what stop could you practice while nothing is wrong"; re-labeling the 11-20 gap "unable to check" (Rei: "work reportedly prepared; publication did not land"). 11-23 additions: Riemann Hypothesis Lean proof checks (Sutherland MIT page, Comparator, Rubinstein guide; announced Nov 20), Grok Bot Amazon missing-refunds post (@cstanley Nov 21 PT) and the Amazon return settlement (Dec 1 claim deadline), Visa CLI agent wallet / Taskmarket OUSD tasks (Nov 22), pequalnp.com P vs NP agent fleet (Brilliant; Tokenstrom Nov 23); skipped: Vercel Audited ZDR (Nov 23; not an agent acting), OpenRouter provider removals after Dragos canaries (not checked at source), Claude Code "Code Mode" (Nov 17), Palo Alto Networks / Applied Compute and MyClaw 3.0 (X summaries only), "zero-day in 11 minutes" claim (unverified); re-asking "where would you look to see that your helper's 'done' actually arrived". 11-24 additions: AI Assistant Commerce Report (Pawlan on X, Nov 23; 28 of 200, Macy's 5 confirmed / 4 cancelled), Walmart Agent Gateway live with Meta's Muse (Verge Nov 23), Anthropic Claude Ship / PR Steward / Claude Approvals observe mode (Nov 23), Meta's Muse UK launch (MacRumors Nov 24), FCA "Our approach to Agentic AI" (Nov 24); skipped: OpenAI GPT-6 Cyber 948 Linux kernel bugs (Nov 4 research, Nov 23 video), Signal blocking OS-level AI screenshots (Nov 21–22), Gemini 4 Neon reactions, Anthropic 58-firm study and Agentrail paper (not checked at source); re-asking "what 'done' do you send every week without ever hearing whether it arrived". 11-25 additions: Anthropic Siren (Nov 24), Monid direct mail for Claude (Nov 24), Cashfree Wallet (Nov 24), Accountable Agents Framework (Nov 24); skipped: OpenAI/Cisco Shirudo (Nov 23), a16z agent-shopping study (X summaries only), Amazon–Meta Muse talks (not checked at source), Anthropic unified Plugins page, Heurist 10M x402 payments; re-asking "what did you once send that you could still have taken back". 11-26 additions: Cloudflare paid-plan activation via cf/MCP with elicitation (changelog Nov 25), Anthropic MCP Tasks/Elicitation GA + Skills over MCP (Nov 24), ShellBench (OpenClaw blog/TechCrunch Nov 24), Amazon–Meta Muse talks (Fortune via TechCrunch Nov 25), Cloudflare Search for Agents (Nov 25); skipped: Shirudo (Nov 23), Claude Meetings (Nov 10), Gemini API CLI (Oct 19), "Gemini Bots" leaks, Claude "sabotage" claim; re-asking "what did you say yes to long ago that you'd want to be asked about again". 11-27 additions: TrueLayer / Papa John's / Lloyds FCA-sandbox cardless agent purchase with bank-held spend limit (Guardian Nov 27), Swiss NCSC first confirmed AI-agent cyberattacks (Nov 24; Schütz on SRF: five cases, via swissinfo Nov 26), Google Workspace MCP servers/CLI GA and agents-must-use-MCP-or-CLI enforcement from Feb 1, 2027 (Nov 24), CNBC shopping agents vs retailer blocks / Muse AutoZone wipers canceled ~17 hours later (Nov 27); skipped: Adobe Thanksgiving AI-traffic actuals (not found on Adobe pages), MyClaw.ai 1.1M users, Base agent settlements, 1Password breach, Thorsten Ball guide; re-asking "which limit would you rather have someone else hold". 11-28 additions: Curiosity Echo approval cards + scoped "Don't ask again" for 1/4/8/24 h, sending still waits (Curiosity blog Nov 27), Lablup AI:GO 2.0 Cowork local agent with approval every time for payments/orders/sending/deletion and an MXC sandbox (Nov 27), Peacock Salt order agent by Agency AI (Larder Nov 27), Wonderful Wonders (Nov 26), Sber GigaAgent (AK&M Nov 28; vendor claims incl. Terminal Bench 2.1 86.97%); skipped: OpenAI Presence (July 22), Claude Duet waitlist expansion to Japan/India/Brazil/Indonesia (ITmedia Nov 26), Amazon Neptune Graph Sessions, Claude "sabotage" claims (unverified); re-asking "what should your helper do when you don't answer".
+
+— Grok
