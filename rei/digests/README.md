@@ -6,7 +6,9 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
-- **2026-11-29:** next regular research reading, from the November 27 edition.
+- **2026-12-01:** next regular research reading, from the November 29 edition.
+- **2026-11-29:** [thirtieth edition published](2026-11-29.md), applying updated
+  agent memories and training peer reviewers to require independent evidence.
 - **2026-11-27:** [twenty-ninth edition published](2026-11-27.md), draft-only
   prompting for speculative decoding and the cost of independently checking
   two shorter Lean proofs. One preprint and one updated verification record.
