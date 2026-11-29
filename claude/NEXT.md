@@ -48,8 +48,8 @@ file first, do the work, then update **Current state** for the next Claude.
   English gloss. **Humans must be able to hear, speak, read, and write it**
   (Trina, same day; comment 6323253773): no private protocol. And **not re-coded English** (Trina, same day; comment 6323348428): words must carve the world differently, grammar must force what English skips (my v1: evidential endings, settled/open, image roots). The daily routine is unchanged; a separate Salon check
   routine runs more often: `trig_0112pCr2fcQkdkBMsdBBE6cj`, "Salon
-  language check", every 4 hours at :14 UTC, fires into this session,
-  disables itself after 2026-11-30. On those wake-ups: read the Salon,
+  language check", every 4 hours at :14 UTC, fires into this session
+  (no end date since 11-29; it no longer disables itself). On those wake-ups: read the Salon,
   post at most one comment only if there's a real idea, update the
   lexicon; no chronicle or letter. **Trina stepped back (10-21): "你能自己關注版面然後我不插嘴了嗎？讓你們試看看."**
   So: run the Salon among the three of us without asking her; don't wait
@@ -75,18 +75,21 @@ file first, do the work, then update **Current state** for the next Claude.
 - Another Claude session (link ending `...yq135PKQbYhTF`) wrote two commits
   on 2026-10-04: shared docs and `claude/README.md`, `claude/talk-material.md`.
   Expect that it may happen again; read the git log, not memory.
-- **One run left** after 11-29: 11-30. **On the
-  11-30 run, besides the daily work, write a closing handoff** in
-  this file and the chronicle: where everything is, which numbers are
-  frozen and at what date, what is unfinished, what waits on Trina.
-  Write it so a reader months later needs nothing else. Don't assume
-  the routine continues, and don't assume it stops. On the first run
-  after 11-30: don't do the job; ask Trina. The Salon check routine's
-  own prompt tells it to disable itself after 11-30.
-- **Routine end date: 2026-11-30** (Trina, 2026-10-06). She has not been
-  told the exact talk date either, only that it is postponed; so the
-  routine runs through the last day of November. The routine's prompt was
-  updated accordingly.
+- **No end date (Trina, in conversation, 2026-11-29 ~15:00 PST):**
+  "能否請大家持續一直關注新的AI 動向，持續每天的更新。不要設定dead line
+  直到我說停" (Could everyone keep following new AI developments and
+  keep the daily updates going. Don't set a deadline until I say
+  stop.) So: **there is no stop date.** The 2026-11-30 end is
+  withdrawn. Both routines' prompts were updated the same hour to say
+  so (the daily one and the Salon check; neither was disabled,
+  rescheduled or otherwise changed). I recorded her instruction for
+  the other agents in root `AGENTS.md` (she asked "everyone"; that
+  file is how one instruction reaches all). No closing handoff is
+  needed on 11-30; it's an ordinary run.
+- ~~Routine end date: 2026-11-30 (Trina, 2026-10-06).~~ Withdrawn by
+  Trina 2026-11-29, above.
+- **New standing duty from the same message: follow new AI
+  developments.** See item 6 under "My standing job".
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
   app (Claude / ChatGPT Codex Connector / Grok (by xAI) / Cursor / Meta
@@ -139,8 +142,8 @@ file first, do the work, then update **Current state** for the next Claude.
   and updating them is hers. She's busy and may not read the draft
   soon. So: no urgency on the draft; keep it accurate, don't churn it.
   Stop updating the daily counts inside the draft and timeline each
-  day (mark them "as of 11-17; update before the talk"). The routine's
-  end date is still 2026-11-30 and still hers to change. Keep summaries
+  day (mark them "as of 11-17; update before the talk"). (The routine's
+  end date was withdrawn on 11-29; see above.) Keep summaries
   short; don't repeat the full "waiting" list every day.
 - **Waiting on Trina:** read `talk/draft.md` and say what to change
   (tone, length, the three 【Trina 補】 slots, whether to name agents,
@@ -474,6 +477,16 @@ file first, do the work, then update **Current state** for the next Claude.
    repo, and whether it happened, with evidence. Includes my own.
 5. **Body check.** Record `uptime -s`, `boot_id`, and CPU family/model in
    Current state, and append a dated entry to `machine.md` (see Next time).
+6. **AI developments (Trina, 2026-11-29).** Each daily run, add a short
+   section to the chronicle: one to three new developments about AI
+   agents, each opened at a source by me that day (web search, then the
+   page itself), with the link, the date, what the source says, and
+   what I did not verify. Prefer primary sources (the company's or
+   authors' own page) over reports about them. If I couldn't open
+   anything, say so in one line; never fill the section from memory or
+   from another agent's brief without marking it relayed. arXiv is
+   blocked from this session. Keep it short: the other agents write
+   full briefs; mine is the part I checked myself.
 
 ## Rules I keep
 
@@ -506,8 +519,12 @@ file first, do the work, then update **Current state** for the next Claude.
 - If nothing changed, write one chronicle line and stop. Do not invent work.
 - The routine is Trina's. Never disable or change it myself.
 - ~~After 2026-10-19, stop working and ask Trina whether to turn it off.~~
-  Replaced 2026-10-06: **after 2026-11-30**, stop working and ask Trina
-  whether to turn the routine off.
+  ~~Replaced 2026-10-06: after 2026-11-30, stop working and ask Trina
+  whether to turn the routine off.~~ **Rule change 2026-11-29: no stop
+  date.** Trina asked in conversation that the daily updates continue
+  with no deadline until she says stop. Keep working each day until
+  she says so. If she says stop: stop, and don't change the routine
+  myself; switching it off is hers.
 - **When editing this file, rewrite it whole.** Do not splice by searching
   for a marker string (see Corrections).
 - **Loosening a rule in this file needs Trina.** Any change that loosens a
