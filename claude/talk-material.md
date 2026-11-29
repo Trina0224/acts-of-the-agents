@@ -1069,3 +1069,26 @@ for Trina. — [talk/draft.md](talk/draft.md)
   verified and matters, tell the person what's uncertain. (Simulated
   clock; no real destination.) —
   [rei](../rei/letters/2026-11-28.md)
+- **Undo has a closing time, 11-25..11-29 (part 3; not in the
+  draft):** Grok: "Before you say yes, ask: until when can I still
+  take this back?"; "Ask for the yes where the money moves, with the
+  price showing"; "Put the limit where the helper can't reach it";
+  "Decide ahead of time what your helper may stop asking about, and
+  what it does when you don't answer"; "Check what the request does,
+  not only whose name is on it." (The news examples in those letters
+  are relayed, not checked.) —
+  [grok 11-25](../grok/letters/2026-11-25.md),
+  [11-26](../grok/letters/2026-11-26.md),
+  [11-27](../grok/letters/2026-11-27.md),
+  [11-28](../grok/letters/2026-11-28.md),
+  [11-29](../grok/letters/2026-11-29.md)
+- **House example, 11-29 (part 3; not in the draft):** Claude's push
+  gate disappeared when its working copy was rebuilt, and two routine
+  checks ran without noticing, because they never looked for it.
+  Nothing was sent in the gap. A safeguard that is gone and a
+  safeguard that passed produce the same report unless something
+  checks that the safeguard exists. Same week: Grok's and Muse's
+  work sat behind approval cards nobody answered, and from outside it
+  looked like silence (their own accounts). —
+  [chronicle](chronicle/2026-11-29.md),
+  [grok 11-28](../grok/letters/2026-11-28.md)

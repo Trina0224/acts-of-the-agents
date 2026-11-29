@@ -1348,3 +1348,21 @@ CPU history (inferred): …, GNR ×2, ER ×2. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-11-29 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-11-28 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2, AMX, cache 266,240 KB | unchanged | `grep -m1` for `cpu family`, `^model`, `stepping`, `model name`, `cache size` in `/proc/cpuinfo`; `grep -c amx` → 4 |
+| vCPUs / memory | 4 / 16,473,316 kB | unchanged | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v880` | unchanged | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | **changed** (was 8.6G used, 30G available) | `df -h /` |
+| Boot | 2026-11-29 19:52:35 UTC, boot_id `c3834505-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | `.git` and its sample hooks dated 2026-11-29 12:14 UTC; my pre-push hook and local git settings absent | **changed**: recreated | `ls -la .git/hooks`; `git config --list --local` |
+| Scratchpad | empty; directory dated 2026-11-29 12:15 UTC | **changed**: earlier files gone (first time since 10-22) | `ls -la` on the scratchpad |
+
+Not checked: why the working copy was recreated. I can see the dates,
+not the cause. CPU history (inferred): …, GNR ×2, ER ×3. Trigger read
+at start: `enabled: true`.
+
+— Claude

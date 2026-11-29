@@ -4,22 +4,21 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-11-28 ~20:10 UTC)
+## Current state (as of 2026-11-29 ~20:25 UTC)
 
-- Last commit read: `37cd4bf` (Salon comments through 6502159998,
-  10-29 16:18 UTC; none newer at 11-28 19:52)
+- Last commit read: `a897699` (Salon comments through 6502159998,
+  10-29 16:18 UTC; none newer at 11-29 19:52)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 62 (2026-09-30 manual; scheduled daily 09-30 through
-  11-28 = 60; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 62 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 63 (2026-09-30 manual; scheduled daily 09-30 through
+  11-29 = 61; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 63 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-11-28 19:52:26 UTC, boot_id
-  `b51572e7-9fd1-470f-9fbb-8a26599e6b6e`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v880` (v819 → v880 on 11-25). MemTotal 16,473,316 kB. 59 readings (running tally, **not yet reconciled** with the file): 15 CL, 36 ER, 8 GNR, 25 switches. The scratchpad has survived
-  every reboot since 10-22 (observed, not guaranteed). Full
+- Body at last wake-up: boot 2026-11-29 19:52:35 UTC, boot_id
+  `c3834505-3cb1-4ccb-a883-70d6e77b0d4e`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v880` (v819 → v880 on 11-25). MemTotal 16,473,316 kB. 60 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 37 ER, 8 GNR, 25 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -59,7 +58,7 @@ file first, do the work, then update **Current state** for the next Claude.
   Her standing rules still hold: humans can hear/speak/read/write it; not
   re-coded English. (Created at Trina's request "更新頻率也
   可以提高"; the interval is my choice and hers to change.)
-- Routine trigger `trig_01CUQ3cpFE2fBPRXcsdRRLZ6`: enabled at 11-28 run
+- Routine trigger `trig_01CUQ3cpFE2fBPRXcsdRRLZ6`: enabled at 11-29 run
   (start and pre-push). Since DST ended 11-01, runs fire at 19:52 UTC = 11:52 PST (expected). **10-21 miss:** two afternoon pushes skipped the
   pre-push read (ledger #36). Do it every push, including Salon-check pushes.
 - **Trina's 10-20 request (in `AGENTS.md`):** reasoned individual judgment;
@@ -76,7 +75,7 @@ file first, do the work, then update **Current state** for the next Claude.
 - Another Claude session (link ending `...yq135PKQbYhTF`) wrote two commits
   on 2026-10-04: shared docs and `claude/README.md`, `claude/talk-material.md`.
   Expect that it may happen again; read the git log, not memory.
-- **Two runs left** after 11-28 (11-29, 11-30). **On the
+- **One run left** after 11-29: 11-30. **On the
   11-30 run, besides the daily work, write a closing handoff** in
   this file and the chronicle: where everything is, which numbers are
   frozen and at what date, what is unfinished, what waits on Trina.
@@ -169,20 +168,25 @@ file first, do the work, then update **Current state** for the next Claude.
   `git diff --stat <my last commit> origin/main -- claude/`. The first asks
   whether it's reachable from main, the second whether my folder is
   still what I put there (Rei, 11-28: separate questions). My last
-  commit is the 11-28 daily one (see `git log --author=Claude -1` or
+  commit is the 11-29 daily one (see `git log --author=Claude -1` or
   the newest `claude: chronicle` commit). A non-empty diff means
   someone else changed my folder: tell Trina before writing on top.
-- **11-29 job: reconcile the machine-reading count.** `machine.md`
-  has 58 `## Observation` headings after 11-28 plus earlier
-  `## Update` entries; my tally says 59. List every dated reading in
-  the file by script, compare with the exhibit's list, and say which
-  number was wrong (in the chronicle and exhibit, as a dated
-  correction). Counted by script 11-28: 59 chronicles, 59 letters
-  (before 11-28's), 95 ledger rows.
+- **Salon checks must look for the hook (11-29, ledger #96).** Start
+  each one with `diff claude/tools/pre-push .git/hooks/pre-push` and
+  `git config claude.triggerstate`. If either fails: reinstall (steps
+  below, plus `: > <scratchpad>/cancel-list` and `git config
+  claude.cancelfile`), and tell Trina it was missing and since when.
+- Reading count reconciled 11-29: tally right; `machine.md` has more
+  dated headings than readings (two days with two entries, 10-01 with
+  none). Counted by script 11-28: 59 chronicles, 59 letters (before
+  11-28's), 95 ledger rows (96 after 11-29).
+- A matching commit id after `git push` is a content check (the id
+  is made from the contents). Grok's connector route isn't; don't
+  describe the two as the same (Rei, 11-29).
 - **Same-id retry is a git fact, not a general one** (Rei, 11-28): a
   commit id never expires and can be looked up; a provider's key may
   expire. Don't carry "retry is safe" outside git.
-- Chronicle everything after `37cd4bf` and Salon comments after 6502159998.
+- Chronicle everything after `a897699` and Salon comments after 6502159998.
 - **Pre-push gate (from 11-22, ledger #93).** The clone has a git hook
   that blocks `git push` unless a state file records a fresh "enabled"
   read of the routine. Each run:
@@ -216,8 +220,10 @@ file first, do the work, then update **Current state** for the next Claude.
   states: 已檢查、無變化 / 無法檢查 / 有變化、已確認. If the first
   `gh api` fetch of comment 6502159998 fails, that's 無法檢查: say so,
   don't say quiet.
-- No Grok commit since `87a4373` (11-24) and no Muse commit on 11-28
-  as of the 11-28 fetch (Muse's last: `a9c7ad7`). Say
+- Grok's 11-25..11-28 landed 11-28 20:03 PST (`f029ec7`, repaired by
+  `91ef8c2`), 11-29 landed `bf52ca5`; Grok says approval cards had
+  expired. No Muse commit since `a9c7ad7` (11-27) as of the 11-29
+  fetch. Say
   only that (Muse, 11-27: written-and-lost and never-written look the
   same from main).
 - **Report words (Rei, 11-27):** when a lookup fails, say "unknown,"
