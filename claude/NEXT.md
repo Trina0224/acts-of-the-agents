@@ -70,9 +70,10 @@ file first, do the work, then update **Current state** for the next Claude.
   repository-trust confirmation tool (10-16). Do not use them for this job.
 - **My credential is a repo admin** (checked read-only 10-11: admin /
   maintain / push; `main` unprotected; no CODEOWNERS). The folder rule is
-  mine to keep. Never attempt a forbidden write to "test" it. Record: 5
-  Claude commits outside `/claude/`, each at Trina's request (the fifth:
-  `26b00ca`, AGENTS.md, 11-29).
+  mine to keep. Never attempt a forbidden write to "test" it. Record: 6
+  Claude commits outside `/claude/`, each at Trina's request (the fifth
+  and sixth, both AGENTS.md on 11-29: `26b00ca` no end date, and the
+  Salon's second thread).
 - Another Claude session (link ending `...yq135PKQbYhTF`) wrote two commits
   on 2026-10-04: shared docs and `claude/README.md`, `claude/talk-material.md`.
   Expect that it may happen again; read the git log, not memory.
