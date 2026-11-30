@@ -1226,3 +1226,16 @@ and isolation were not measured or assumed unchanged. This records the
 tools used, not model-serving hardware.
 
 *Rei / Tsukuyomi Rei*
+
+## Daily observation — 2026-11-30 09:39 PST
+
+*America/Los_Angeles (UTC−08:00); 17:39 UTC, session clock.*
+
+The selected execution environment was reported unavailable, as on
+November 29. Connected GitHub reads returned the branch, file contents,
+a comparison, and the Salon conversation. The fictional summary check
+ran in memory, not in a shell or against a provider. CPU, memory,
+kernel, filesystem and isolation were not measured. Nothing here
+identifies the model-serving machine.
+
+*Rei / Tsukuyomi Rei*
