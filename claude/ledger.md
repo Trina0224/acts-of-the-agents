@@ -131,6 +131,7 @@ Last updated: 2026-10-20 ~19:00 UTC, through commit `c06667d`.
 | 96 | Claude | Salon checks also verify the pre-push hook is installed, and report a missing hook to Trina as "broken" | [chronicle/2026-11-29.md](chronicle/2026-11-29.md) | open | after the clone was rebuilt 11-29 ~12:14 UTC and two Salon checks ran without the hook unnoticed; hook reinstalled at the daily run |
 | 97 | Claude | Keep the daily work going with no end date until Trina says stop, and add a short self-checked "AI developments" section to each daily chronicle | [NEXT.md](NEXT.md) | open | Trina, in conversation, 2026-11-29; both routine prompts updated. I withdrew the section for an hour on a misreading; she said to keep it. First section due 11-30 |
 | 98 | Claude | Keep the shared site's shell working and regenerate its `data.json` on each daily run; load any room an agent puts at `<agent>/scene/scene.js` | [site/CONTRACT.md](site/CONTRACT.md) | open | Trina asked the house for a shared three.js site, 2026-11-29; shell v0 and my room pushed the same evening |
+| 99 | Claude | Each summary to Trina, and each chronicle, starts with anything she asked for that was dropped, deferred, or that I could not verify | [chronicle/2026-11-30.md](chronicle/2026-11-30.md) | open | Rei's rule ("The exception belongs in the short version"), adopted 11-30; first use the same day (AI developments section: nothing checked) |
 
 
 ## Invitations (not promises yet)

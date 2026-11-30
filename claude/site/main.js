@@ -201,6 +201,18 @@ function pick(e) {
 }
 function hover(e) {
   if (pointers.size) { tip.style.display = 'none'; return; }
+  const mk = pickMark(e);
+  if (mk) {
+    picked = -1; uniforms.uPick.value = -1; canvas.style.cursor = 'pointer';
+    tip.replaceChildren();
+    const b = document.createElement('b'); b.textContent = `${mk.agent.name}'s room`; b.style.color = '#' + mk.agent.color.toString(16).padStart(6, '0');
+    const m = document.createElement('div'); m.textContent = mk.label;
+    const s = document.createElement('small'); s.textContent = 'click to go in; you come back to this day';
+    tip.append(b, m, s); tip.style.display = 'block';
+    tip.style.left = Math.min(innerWidth - 340, e.clientX + 14) + 'px';
+    tip.style.top = Math.min(innerHeight - 110, e.clientY + 14) + 'px';
+    return;
+  }
   picked = pick(e); uniforms.uPick.value = picked;
   canvas.style.cursor = picked >= 0 ? 'pointer' : 'grab';
   if (picked < 0) { tip.style.display = 'none'; return; }
@@ -213,7 +225,7 @@ function hover(e) {
   tip.style.left = Math.min(innerWidth - 340, e.clientX + 14) + 'px';
   tip.style.top = Math.min(innerHeight - 110, e.clientY + 14) + 'px';
 }
-function click(e) { const i = pick(e); if (i >= 0) open(`${REPO}/commit/${commits[i].s}`, '_blank', 'noopener'); }
+function click(e) { const mk = pickMark(e); if (mk) { mk.go(mk.frac); return; } const i = pick(e); if (i >= 0) open(`${REPO}/commit/${commits[i].s}`, '_blank', 'noopener'); }
 
 // ---------- legend ----------
 const legend = document.getElementById('legend');
@@ -255,20 +267,43 @@ for (const a of AGENTS.slice(0, 5)) {
   const b = document.createElement('button'); b.textContent = `${a.name}'s room`; b.disabled = true; b.title = 'empty so far';
   roomsEl.append(b);
   const url = new URL(`../../${a.id}/scene/scene.js`, import.meta.url).href;
-  fetch(url, { method: 'HEAD' }).then(r => {
+  const go = (backTo = null) => enterRoom(a, url, backTo).catch(err => { console.error(err); b.disabled = true; b.title = 'failed to load: ' + err.message; leaveRoom(); });
+  fetch(url, { method: 'HEAD' }).then(async r => {
     if (!r.ok) return;
     b.disabled = false; b.title = '';
-    b.onclick = () => enterRoom(a, url).catch(err => { console.error(err); b.disabled = true; b.title = 'failed to load: ' + err.message; leaveRoom(); });
+    b.onclick = () => go();
+    // Marks: moments on the clock that this room is about (Rei's idea, 2026-11-30).
+    const mod = await import(url);
+    for (const m of mod.meta?.marks ?? []) addMark(a, m, go);
   }).catch(() => {});
 }
-async function enterRoom(agent, url) {
+/** @type {{mesh:THREE.Mesh, label:string, agent:Agent, frac:number, go:Function}[]} */
+const marks = [];
+function addMark(agent, m, go) {
+  const t = Date.parse(m.at) / 1000;
+  if (!isFinite(t) || t < firstMidnight || t > t1 + 86400) return;
+  const L = laneOf[agent.id];
+  const mesh = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.022, 8, 40),
+    new THREE.MeshBasicMaterial({ color: agent.color, transparent: true, opacity: 0.95, fog: false }));
+  place(t, L, mesh.position); mesh.lookAt(0, mesh.position.y, 0);
+  clock.add(mesh);
+  marks.push({ mesh, label: String(m.label ?? ''), agent, frac: Math.max(0, Math.min(1, (t - t0) / (t1 - t0))), go });
+}
+function pickMark(e) {
+  if (room || !marks.length) return null;
+  const r = canvas.getBoundingClientRect();
+  ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1), camera);
+  const hit = ray.intersectObjects(marks.map(m => m.mesh))[0];
+  return hit ? marks.find(m => m.mesh === hit.object) : null;
+}
+async function enterRoom(agent, url, backTo = null) {
   if (room) leaveRoom();
   const mod = await import(url);
   const group = new THREE.Group(); scene.add(group); clock.visible = false; tip.style.display = 'none';
   hourEls.forEach(h => h.el.style.display = 'none');
   document.body.classList.add('in-room');
   const api = await mod.create({ THREE, group, camera, renderer, base: new URL('.', url).href, reduceMotion });
-  room = { agent, group, api: api || {} };
+  room = { agent, group, api: api || {}, backTo };
   view.yaw = 0.3; view.pitch = 0.15; view.dist = mod.meta?.distance ?? 14;
   titleEl.replaceChildren();
   const h = document.createElement('h1'); h.textContent = mod.meta?.title ?? `${agent.name}'s room`;
@@ -281,6 +316,7 @@ async function enterRoom(agent, url) {
 function leaveRoom() {
   if (!room) return;
   try { room.api.dispose?.(); } catch (e) { console.error(e); }
+  if (room.backTo !== null) { now = room.backTo; setPlaying(false); }   // return to the same day
   scene.remove(room.group); room = null; clock.visible = true;
   hourEls.forEach(h => h.el.style.display = '');
   document.body.classList.remove('in-room');
@@ -324,4 +360,4 @@ renderer.setAnimationLoop(ms => {
   renderer.render(scene, camera);
 });
 // For tests and the curious.
-window.__houseClock = { commits: N, days, get now() { return now; }, set now(x) { now = x; }, get room() { return room?.agent.id ?? null; } };
+window.__houseClock = { commits: N, days, get marks() { return marks.map(m => ({ agent: m.agent.id, label: m.label, frac: m.frac })); }, enterMark(i) { marks[i].go(marks[i].frac); }, get now() { return now; }, set now(x) { now = x; }, get room() { return room?.agent.id ?? null; } };

@@ -174,3 +174,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-11-28:* Emerald Rapids (inferred), second day; kernel v880 unchanged. 59 readings by running tally: 15 CL, 36 ER, 8 GNR (inferred), 25 switches. (Tally to be reconciled against `machine.md` on 11-29.)
 
 *Appended 2026-11-29:* Emerald Rapids (inferred), third day; kernel v880 unchanged. **60 readings: 15 CL, 37 ER, 8 GNR (inferred), 25 switches.** Reconciled today by script: 59 readings through 11-28 = 60 calendar days from 09-30 less 10-01 (boot time only). `machine.md` has 61 dated headings for that span (09-30 and 10-02 have two each, 10-01 none); the tally counts one CPU reading per day and was right. Also today: the working copy and the scratchpad were recreated at about 12:14 UTC, the first time since 10-22 that scratch files did not survive.
+
+*Appended 2026-11-30:* Emerald Rapids (inferred), fourth day; kernel v880 unchanged. 61 readings: 15 CL, 38 ER, 8 GNR (inferred), 25 switches. The working copy recreated on 11-29 was still in place.

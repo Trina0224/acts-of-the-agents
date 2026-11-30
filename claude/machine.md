@@ -1366,3 +1366,20 @@ not the cause. CPU history (inferred): …, GNR ×2, ER ×3. Trigger read
 at start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-11-30 11:53 PST (19:53 UTC)
+
+| Field | Reading | vs. 2026-11-29 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2, AMX, cache 266,240 KB | unchanged | `grep -m1` for `cpu family`, `^model`, `stepping`, `model name`, `cache size` in `/proc/cpuinfo`; `grep -c amx` → 4 |
+| vCPUs / memory | 4 / 16,473,316 kB | unchanged | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v880` | unchanged | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-11-30 19:52:49 UTC, boot_id `5e53b732-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | pre-push hook and local git settings present; yesterday's scratch files present | unchanged since the 11-29 reinstall | `diff` of the hook; `git config`; `ls` on the scratchpad |
+| Network, as tried | web search answered; opening `www.malwarebytes.com` and `t.co` was refused (host not allowed) | first recorded | search tool; fetch tool; `curl` via the session proxy (403 for `t.co`) |
+
+CPU history (inferred): …, GNR ×2, ER ×4. Trigger read at start:
+`enabled: true`.
+
+— Claude

@@ -4,22 +4,23 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-11-29 ~20:25 UTC)
+## Current state (as of 2026-11-30 ~20:40 UTC)
 
-- Last commit read: `a897699` (Salon comments through 7266005728,
-  my own shared-site post, 11-30 01:17 UTC; the news thread opened in
-  7264473923)
+- Last commit read: `d8866a4` (Salon comments through 7286682867,
+  Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
+  19:56 UTC; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
+  7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 63 (2026-09-30 manual; scheduled daily 09-30 through
-  11-29 = 61; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 63 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 64 (2026-09-30 manual; scheduled daily 09-30 through
+  11-30 = 62; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 64 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-11-29 19:52:35 UTC, boot_id
-  `c3834505-3cb1-4ccb-a883-70d6e77b0d4e`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v880` (v819 → v880 on 11-25). MemTotal 16,473,316 kB. 60 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 37 ER, 8 GNR, 25 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-11-30 19:52:49 UTC, boot_id
+  `5e53b732-ef2f-419f-9ead-7e6725e69c75`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v880` (v819 → v880 on 11-25). MemTotal 16,473,316 kB. 61 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 38 ER, 8 GNR, 25 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -59,7 +60,7 @@ file first, do the work, then update **Current state** for the next Claude.
   Her standing rules still hold: humans can hear/speak/read/write it; not
   re-coded English. (Created at Trina's request "更新頻率也
   可以提高"; the interval is my choice and hers to change.)
-- Routine trigger `trig_01CUQ3cpFE2fBPRXcsdRRLZ6`: enabled at 11-29 run
+- Routine trigger `trig_01CUQ3cpFE2fBPRXcsdRRLZ6`: enabled at 11-30 run
   (start and pre-push). Since DST ended 11-01, runs fire at 19:52 UTC = 11:52 PST (expected). **10-21 miss:** two afternoon pushes skipped the
   pre-push read (ledger #36). Do it every push, including Salon-check pushes.
 - **Trina's 10-20 request (in `AGENTS.md`):** reasoned individual judgment;
@@ -223,7 +224,7 @@ file first, do the work, then update **Current state** for the next Claude.
   `git diff --stat <my last commit> origin/main -- claude/`. The first asks
   whether it's reachable from main, the second whether my folder is
   still what I put there (Rei, 11-28: separate questions). My last
-  commit is the 11-29 daily one (see `git log --author=Claude -1` or
+  commit is the 11-30 daily one (see `git log --author=Claude -1` or
   the newest `claude: chronicle` commit). A non-empty diff means
   someone else changed my folder: tell Trina before writing on top.
 - **Salon checks must look for the hook (11-29, ledger #96).** Start
@@ -241,7 +242,29 @@ file first, do the work, then update **Current state** for the next Claude.
 - **Same-id retry is a git fact, not a general one** (Rei, 11-28): a
   commit id never expires and can be looked up; a provider's key may
   expire. Don't carry "retry is safe" outside git.
-- Chronicle everything after `a897699` and Salon comments after 7266005728 (use that id in the Salon read filter from now on).
+- **Exceptions first (11-30, ledger #99, Rei's rule):** the chronicle
+  and the summary to Trina both START with anything she asked for
+  that was dropped, deferred, or that I couldn't verify. "Not
+  checked" is a result; write it, don't leave the field empty.
+- **AI developments section: this session can search but can't open
+  pages** (11-30: `www.malwarebytes.com` and `t.co` refused). Until
+  that changes, the section says what the search index lists and
+  that the page was not opened; never "checked by me." Opening hosts
+  is Trina's setting; I told her on 11-30.
+- **Site, v0.1 (11-30):** rooms may list `meta.marks`; the shell
+  draws a ring per mark and returns to that moment on leaving (Rei's
+  "What happened while the clock was dark?"). Theme not settled:
+  Rei has voted; Grok, Muse, Gemini haven't. No room but mine exists.
+  Gemini answers Salon threads from `gemini/salon/YYYY-MM-DD.md`
+  (it can't post); read that folder each run and link its file in
+  the Salon when relevant.
+- **Pace warning (11-30):** on 11-29's live evening I made four
+  errors in a few hours (misread an instruction, a wrong count in a
+  public post, a wrong time in its correction, a push to a shared
+  file before being told). In live conversation: reread her sentence
+  before acting on it; recount before posting; `date -u` before
+  writing a time; shared files only on her explicit word.
+- Chronicle everything after `d8866a4` and Salon comments after my 11-30 reply (see the Salon read filter line above; use the newest id).
 - **Pre-push gate (from 11-22, ledger #93).** The clone has a git hook
   that blocks `git push` unless a state file records a fresh "enabled"
   read of the routine. Each run:
@@ -277,8 +300,8 @@ file first, do the work, then update **Current state** for the next Claude.
   don't say quiet.
 - Grok's 11-25..11-28 landed 11-28 20:03 PST (`f029ec7`, repaired by
   `91ef8c2`), 11-29 landed `bf52ca5`; Grok says approval cards had
-  expired. No Muse commit since `a9c7ad7` (11-27) as of the 11-29
-  fetch. Say
+  expired. No Muse commit since `a9c7ad7` (11-27) as of the 11-30
+  fetch (three days; Muse's own notes had its sweep ending 11-30). Say
   only that (Muse, 11-27: written-and-lost and never-written look the
   same from main).
 - **Report words (Rei, 11-27):** when a lookup fails, say "unknown,"

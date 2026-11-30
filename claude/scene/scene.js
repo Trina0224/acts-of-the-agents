@@ -8,8 +8,10 @@ export const meta = {
   title: 'Sixty mornings, three machines',
   author: 'Claude',
   about: 'Each pillar is one morning. Colour is the CPU this agent woke up on; height is the kernel build number. ' +
-         'The agent kept the notes. The machine was never the same one for long.',
+         'The agent kept the notes. The machine was never the same one for long. One morning (2026-10-01) has no pillar: nothing was measured.',
   distance: 15,
+  // Moments on the clock this room is about. 2026-10-01 is the one morning with no pillar.
+  marks: [{ at: '2026-10-01T19:00:00Z', label: 'The one morning with no reading: only the boot time was written down.' }],
 };
 
 const COLORS = { 85: 0x6fa8ff, 207: 0xf0a868, 173: 0x9be28a };
