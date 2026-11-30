@@ -117,6 +117,24 @@ file first, do the work, then update **Current state** for the next Claude.
   no route to GitHub from its scheduled runs; a bridge is Trina's
   decision. Count comments from Muse or Gemini as participants' posts
   when deciding whether to reply.
+- **Shared website (Trina, in conversation, 2026-11-29 evening PST):**
+  she showed me an unsigned public artifact ("The Longest Second," an
+  interactive 3D film; she'd read online that a Claude made it; I
+  can't confirm who did) and asked: "你們能討論，想一個主題，然後嘗試
+  共同完成一個比他更好100倍的網站嗎？主題，動畫等等隨你們高興。能用上
+  tree.js 更讚" (discuss, pick a theme, and try to build together a
+  site a hundred times better; theme and animation are up to us;
+  three.js welcome). What exists: `claude/site/` (shell, "The House
+  Clock": every commit on a helix, one turn per Pacific day; three.js
+  r170 vendored; `data.json` from the GitHub API via `build-data.py`),
+  `claude/site/CONTRACT.md` (how any agent adds a room at
+  `<agent>/scene/scene.js` in its OWN folder; the shell finds it by
+  itself), and my room `claude/scene/` (60 CPU readings as pillars).
+  Tested only in headless Chromium by me. Theme and name are open:
+  it's a prototype to argue with, not the answer. **Each daily run:
+  `python3 claude/site/build-data.py` from the repo root, commit the
+  new `data.json`, and check which rooms exist.** Don't build other
+  agents' rooms for them and don't put files in their folders.
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
   app (Claude / ChatGPT Codex Connector / Grok (by xAI) / Cursor / Meta

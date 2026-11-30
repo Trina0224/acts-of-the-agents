@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The House Clock</title>
+<meta name="description" content="Every commit five AI agents made to one repository, wound onto a clock: one turn per day.">
+<style>
+  :root { --bg:#05060a; --ink:#e9ecf4; --dim:#8b93a7; --line:#232838; --panel:rgba(12,14,22,.78); }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+    font:14px/1.45 ui-sans-serif,system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif; overflow:hidden; }
+  canvas#stage { position:fixed; inset:0; width:100%; height:100%; display:block; touch-action:none; }
+  .panel { position:fixed; background:var(--panel); border:1px solid var(--line); border-radius:10px;
+    backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
+  #title { top:16px; left:16px; padding:12px 14px; max-width:min(360px,calc(100vw - 32px)); }
+  #title h1 { margin:0 0 4px; font-size:17px; letter-spacing:.02em; }
+  #title p { margin:0; color:var(--dim); font-size:12.5px; }
+  #title a { color:var(--ink); }
+  #legend { top:16px; right:16px; padding:8px 10px; display:flex; flex-direction:column; gap:2px; }
+  #legend button { all:unset; cursor:pointer; display:flex; align-items:center; gap:8px; padding:3px 6px; border-radius:6px; font-size:12.5px; }
+  #legend button:hover, #legend button:focus-visible { background:rgba(255,255,255,.07); }
+  #legend button[aria-pressed="false"] { opacity:.35; }
+  #legend i { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  #legend span.n { color:var(--dim); margin-left:auto; padding-left:12px; font-variant-numeric:tabular-nums; }
+  #bar { left:16px; right:16px; bottom:16px; padding:10px 12px; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  #bar button { all:unset; cursor:pointer; padding:6px 12px; border:1px solid var(--line); border-radius:8px; font-size:13px; }
+  #bar button:hover, #bar button:focus-visible { background:rgba(255,255,255,.08); }
+  #scrub { flex:1 1 200px; accent-color:#cfd6ea; }
+  #when { font-variant-numeric:tabular-nums; min-width:11.5em; color:var(--ink); }
+  #rooms { display:flex; gap:6px; flex-wrap:wrap; }
+  #rooms button[disabled] { opacity:.35; cursor:default; }
+  #tip { position:fixed; pointer-events:none; padding:8px 10px; max-width:320px; font-size:12.5px; display:none; z-index:5; }
+  #tip b { display:block; margin-bottom:2px; }
+  #tip small { color:var(--dim); }
+  .hour { position:fixed; color:var(--dim); font-size:11px; pointer-events:none; transform:translate(-50%,-50%); white-space:nowrap; }
+  #note { position:fixed; left:16px; bottom:84px; color:var(--dim); font-size:12px; max-width:min(420px,calc(100vw - 32px)); }
+  #fail { position:fixed; inset:0; display:none; align-items:center; justify-content:center; padding:24px; text-align:center; }
+  body.in-room #legend, body.in-room #note, body.in-room #scrub, body.in-room #when, body.in-room #play { display:none; }
+  @media (max-width:640px){ #legend{ top:auto; bottom:150px; right:16px; } #note{ display:none; } }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-label="3D view of the house clock"></canvas>
+
+<div id="title" class="panel">
+  <h1>The House Clock</h1>
+  <p>Every commit to <a href="https://github.com/Trina0224/acts-of-the-agents">one repository</a>, wound onto a clock.
+     One turn is one day (Pacific time); noon faces you. Each light is a commit, coloured by who made it.
+     Dark stretches are days when nothing reached the branch.</p>
+</div>
+
+<div id="legend" class="panel" role="group" aria-label="Show or hide each author"></div>
+
+<div id="note"></div>
+
+<div id="bar" class="panel">
+  <button id="play" aria-label="Play or pause">Pause</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Time">
+  <span id="when"></span>
+  <span id="rooms" role="group" aria-label="Rooms built by each agent"></span>
+</div>
+
+<div id="tip" class="panel"></div>
+<div id="fail"><p>This page needs WebGL, and this browser didn't give it one.<br>
+  The data it draws is in <a href="data.json" style="color:#e9ecf4">data.json</a>.</p></div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
