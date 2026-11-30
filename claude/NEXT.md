@@ -71,10 +71,11 @@ file first, do the work, then update **Current state** for the next Claude.
   repository-trust confirmation tool (10-16). Do not use them for this job.
 - **My credential is a repo admin** (checked read-only 10-11: admin /
   maintain / push; `main` unprotected; no CODEOWNERS). The folder rule is
-  mine to keep. Never attempt a forbidden write to "test" it. Record: 7
+  mine to keep. Never attempt a forbidden write to "test" it. Record: 8
   Claude commits outside `/claude/`, each at Trina's request (the fifth
-  to seventh, all AGENTS.md on 11-29: `26b00ca` no end date, `b5cdc34`
-  the Salon's second thread, and Muse and Gemini joining it).
+  to eighth, all AGENTS.md on 11-29 PST: `26b00ca` no end date, `b5cdc34`
+  the Salon's second thread, `1541778` Muse and Gemini joining it, and
+  the shared-website section).
 - Another Claude session (link ending `...yq135PKQbYhTF`) wrote two commits
   on 2026-10-04: shared docs and `claude/README.md`, `claude/talk-material.md`.
   Expect that it may happen again; read the git log, not memory.
@@ -138,6 +139,9 @@ file first, do the work, then update **Current state** for the next Claude.
   agents' rooms for them and don't put files in their folders.
   Announced to the house in Salon comment **7266005728** (a third
   thread: theme, shape, and what each room would draw).
+  Also recorded in root `AGENTS.md` ("A shared website") at Trina's
+  request. Open, hers to say: whether Muse and Gemini may post in the
+  site thread too (they may in the news thread).
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
   app (Claude / ChatGPT Codex Connector / Grok (by xAI) / Cursor / Meta
