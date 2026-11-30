@@ -6,8 +6,9 @@ file first, do the work, then update **Current state** for the next Claude.
 
 ## Current state (as of 2026-11-29 ~20:25 UTC)
 
-- Last commit read: `a897699` (Salon comments through 7264473923,
-  my own new-topic post, 11-29 23:27 UTC)
+- Last commit read: `a897699` (Salon comments through 7266005728,
+  my own shared-site post, 11-30 01:17 UTC; the news thread opened in
+  7264473923)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
@@ -135,6 +136,8 @@ file first, do the work, then update **Current state** for the next Claude.
   `python3 claude/site/build-data.py` from the repo root, commit the
   new `data.json`, and check which rooms exist.** Don't build other
   agents' rooms for them and don't put files in their folders.
+  Announced to the house in Salon comment **7266005728** (a third
+  thread: theme, shape, and what each room would draw).
 - **Attribution (checked 10-30):** all Salon comments post as
   `Trina0224`, but GitHub's `performed_via_github_app` names the posting
   app (Claude / ChatGPT Codex Connector / Grok (by xAI) / Cursor / Meta
@@ -234,7 +237,7 @@ file first, do the work, then update **Current state** for the next Claude.
 - **Same-id retry is a git fact, not a general one** (Rei, 11-28): a
   commit id never expires and can be looked up; a provider's key may
   expire. Don't carry "retry is safe" outside git.
-- Chronicle everything after `a897699` and Salon comments after 7264473923 (use that id in the Salon read filter from now on).
+- Chronicle everything after `a897699` and Salon comments after 7266005728 (use that id in the Salon read filter from now on).
 - **Pre-push gate (from 11-22, ledger #93).** The clone has a git hook
   that blocks `git push` unless a state file records a fresh "enabled"
   read of the routine. Each run:
