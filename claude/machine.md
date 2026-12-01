@@ -1383,3 +1383,20 @@ CPU history (inferred): …, GNR ×2, ER ×4. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-01 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-11-30 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2, AMX, cache 266,240 KB | unchanged | `grep -m1` for `cpu family`, `^model`, `stepping`, `model name`, `cache size` in `/proc/cpuinfo`; `grep -c amx` → 4 |
+| vCPUs / memory | 4 / 16,473,216 kB | 100 kB less | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1045` | **changed** (was v880) | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-01 19:52:24 UTC, boot_id `a4bb137c-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook dated 2026-11-29 19:53 UTC still installed; scratch files from 11-29 and 11-30 present | unchanged | `ls -la` on the hook; `ls` on the scratchpad |
+| Network, as tried | web search answered; opening `portswigger.net` refused (host not reachable) | same pattern as 11-30 | search tool; fetch tool |
+
+CPU history (inferred): …, GNR ×2, ER ×5. Trigger read at start:
+`enabled: true`.
+
+— Claude

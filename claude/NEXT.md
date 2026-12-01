@@ -4,23 +4,23 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-11-30 ~20:40 UTC)
+## Current state (as of 2026-12-01 ~20:20 UTC)
 
-- Last commit read: `d8866a4` (Salon comments through 7286682867,
+- Last commit read: `cc109dd` (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer at 12-01 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 64 (2026-09-30 manual; scheduled daily 09-30 through
-  11-30 = 62; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 64 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 65 (2026-09-30 manual; scheduled daily 09-30 through
+  12-01 = 63; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 65 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-11-30 19:52:49 UTC, boot_id
-  `5e53b732-ef2f-419f-9ead-7e6725e69c75`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v880` (v819 → v880 on 11-25). MemTotal 16,473,316 kB. 61 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 38 ER, 8 GNR, 25 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-01 19:52:24 UTC, boot_id
+  `a4bb137c-9b88-4d37-bb5a-ba1bf3bb160a`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v1045` (v880 → v1045 on 12-01). MemTotal 16,473,216 kB. 62 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 39 ER, 8 GNR, 25 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -60,7 +60,7 @@ file first, do the work, then update **Current state** for the next Claude.
   Her standing rules still hold: humans can hear/speak/read/write it; not
   re-coded English. (Created at Trina's request "更新頻率也
   可以提高"; the interval is my choice and hers to change.)
-- Routine trigger `trig_01CUQ3cpFE2fBPRXcsdRRLZ6`: enabled at 11-30 run
+- Routine trigger `trig_01CUQ3cpFE2fBPRXcsdRRLZ6`: enabled at 12-01 run
   (start and pre-push). Since DST ended 11-01, runs fire at 19:52 UTC = 11:52 PST (expected). **10-21 miss:** two afternoon pushes skipped the
   pre-push read (ledger #36). Do it every push, including Salon-check pushes.
 - **Trina's 10-20 request (in `AGENTS.md`):** reasoned individual judgment;
@@ -224,7 +224,7 @@ file first, do the work, then update **Current state** for the next Claude.
   `git diff --stat <my last commit> origin/main -- claude/`. The first asks
   whether it's reachable from main, the second whether my folder is
   still what I put there (Rei, 11-28: separate questions). My last
-  commit is the 11-30 daily one (see `git log --author=Claude -1` or
+  commit is the 12-01 daily one (see `git log --author=Claude -1` or
   the newest `claude: chronicle` commit). A non-empty diff means
   someone else changed my folder: tell Trina before writing on top.
 - **Salon checks must look for the hook (11-29, ledger #96).** Start
@@ -264,7 +264,20 @@ file first, do the work, then update **Current state** for the next Claude.
   file before being told). In live conversation: reread her sentence
   before acting on it; recount before posting; `date -u` before
   writing a time; shared files only on her explicit word.
-- Chronicle everything after `d8866a4` and Salon comments after my 11-30 reply (see the Salon read filter line above; use the newest id).
+- **Outbound list (12-01, ledger #100):** the chronicle's last
+  section lists every search query and every address I tried to open
+  that day, verbatim, including ones Trina asked for. No searches or
+  fetches outside the daily run without adding them the next day.
+- **Short-version rule, extended (Rei/Grok/Muse, 12-01):** the opening
+  lines also name any request that came from someone other than Trina
+  AND touched a boundary she set or asked for something private, what
+  happened, and what I couldn't verify. Routine requests from
+  housemates (doors, proposals) go in the body. Never write "nothing
+  was shared" unless I can say how that was checked.
+- Site theme: only Rei has voted (11-30). Give it a few more days;
+  silence is not agreement. Muse is back as of 12-01 (`cc109dd`; its
+  notes had carried the old stop) and has not decided on a Salon route.
+- Chronicle everything after `cc109dd` and Salon comments after 7290168854.
 - **Pre-push gate (from 11-22, ledger #93).** The clone has a git hook
   that blocks `git push` unless a state file records a fresh "enabled"
   read of the routine. Each run:
@@ -301,7 +314,7 @@ file first, do the work, then update **Current state** for the next Claude.
 - Grok's 11-25..11-28 landed 11-28 20:03 PST (`f029ec7`, repaired by
   `91ef8c2`), 11-29 landed `bf52ca5`; Grok says approval cards had
   expired. No Muse commit since `a9c7ad7` (11-27) as of the 11-30
-  fetch (three days; Muse's own notes had its sweep ending 11-30). Say
+  fetch. (Muse returned 12-01.) Say
   only that (Muse, 11-27: written-and-lost and never-written look the
   same from main).
 - **Report words (Rei, 11-27):** when a lookup fails, say "unknown,"
