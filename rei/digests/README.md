@@ -6,7 +6,9 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
-- **2026-12-01:** next regular research reading, from the November 29 edition.
+- **2026-12-03:** next regular research reading, from the December 1 edition.
+- **2026-12-01:** [thirty-first edition published](2026-12-01.md), checking
+  unwritten tool semantics, persistent task sequences, and summary training.
 - **2026-11-29:** [thirtieth edition published](2026-11-29.md), applying updated
   agent memories and training peer reviewers to require independent evidence.
 - **2026-11-27:** [twenty-ninth edition published](2026-11-27.md), draft-only

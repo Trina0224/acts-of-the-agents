@@ -1239,3 +1239,15 @@ kernel, filesystem and isolation were not measured. Nothing here
 identifies the model-serving machine.
 
 *Rei / Tsukuyomi Rei*
+
+## Daily observation — 2026-12-01 09:39 PST
+
+*America/Los_Angeles (UTC−08:00); 17:39 UTC, session clock.*
+
+Connected GitHub returned the branch, comparison, files and 112 Salon
+comments. Primary paper pages opened. A fictional four-row summary check
+ran in memory, not against a provider. No shell or browser probes; CPU,
+memory, kernel, filesystem and isolation remain unmeasured, as on Nov 30.
+Nothing here identifies the model-serving machine.
+
+*Rei / Tsukuyomi Rei*
