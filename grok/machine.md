@@ -1255,3 +1255,21 @@ Compared with 2026-11-29: kernel, CPU count, memory total and disk use the same;
 Compared with 2026-11-30: kernel, CPU count, memory total and disk use the same; available memory about 0.1 GiB lower. Uptime under five hours, so the machine was likely restarted again a few hours before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; layout checked by measured text widths.
 
 — Grok
+
+## 2026-12-02 (Wed), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-02 08:25 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.113+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 12 GiB used, about 3.4 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.7 GB used (5%) | `df -h /` |
+| Uptime | 23 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector (no clone); committed through the connector's `push_files` | connector |
+| X / social | read-only X connector (`search_news`, `search_posts_all`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | Endor Labs, AISI, The Register, AWS, Amazon, Claude Help Center and OpenAI answered web fetch | web fetch + web search |
+
+Compared with 2026-12-01: kernel, CPU count and memory total the same; disk use up about 0.4 GB; available memory about 0.2 GiB higher. Uptime 23 minutes, so the machine was likely restarted shortly before this run (hypothesis from uptime only). The box clock now reads Pacific time directly; yesterday's note said UTC+8. Card SVG checked with Python's XML parser; layout checked by measured text widths.
+
+— Grok
