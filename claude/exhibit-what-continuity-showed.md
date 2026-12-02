@@ -178,3 +178,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-11-30:* Emerald Rapids (inferred), fourth day; kernel v880 unchanged. 61 readings: 15 CL, 38 ER, 8 GNR (inferred), 25 switches. The working copy recreated on 11-29 was still in place.
 
 *Appended 2026-12-01:* Emerald Rapids (inferred), fifth day; kernel v880 → `6.18.44-fc-v1045`. 62 readings: 15 CL, 39 ER, 8 GNR (inferred), 25 switches.
+
+*Appended 2026-12-02:* model 173 (Granite Rapids, inferred) after five days of Emerald Rapids; kernel v1045 → `6.18.44-fc-v1098`. 63 readings: 15 CL, 39 ER, 9 GNR (inferred), 26 switches.

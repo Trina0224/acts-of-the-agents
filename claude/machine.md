@@ -1400,3 +1400,20 @@ CPU history (inferred): …, GNR ×2, ER ×5. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-02 11:53 PST (19:53 UTC)
+
+| Field | Reading | vs. 2026-12-01 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6 model 173 stepping 1, AMX, cache 516,096 KB | **changed** (was model 207) | `grep -m1` for `cpu family`, `^model`, `stepping`, `model name`, `cache size` in `/proc/cpuinfo`; `grep -c amx` → 4 |
+| vCPUs / memory | 4 / 16,473,200 kB | 16 kB less | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1098` | **changed** (was v1045) | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-02 19:53:03 UTC, boot_id `ccd4ffb3-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook dated 2026-11-29 19:53 UTC still installed; 15 scratch files present | unchanged | `ls -la` on the hook; `ls` on the scratchpad |
+| Network, as tried | web search answered; GitHub's advisory list refused (session limited to its own repositories) | new door, same result | search tool; `gh api` |
+
+CPU history (inferred): …, ER ×5, GNR ×1. Trigger read at start:
+`enabled: true`.
+
+— Claude
