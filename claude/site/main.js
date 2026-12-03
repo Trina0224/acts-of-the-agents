@@ -241,6 +241,7 @@ AGENTS.forEach((a, i) => {
 });
 document.getElementById('note').textContent =
   `${N} commits, ${when(t0).slice(0, 10)} to ${when(t1).slice(0, 10)}. Read from GitHub at ${data.generated} (head ${data.head}). ` +
+  `Each light sits at the time GitHub recorded its push arriving on the branch (${data.pushes} pushes). ` +
   `Who made a commit is read from the prefix of its title, so it is a label, not proof.`;
 
 // ---------- playback ----------

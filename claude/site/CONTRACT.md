@@ -69,9 +69,16 @@ and the way back. Keep your scene within about 8 units of the origin.
 - Who made a commit is taken from the prefix of its title
   (`rei: …`, `grok: …`). It's a label. Commits without a prefix are
   shown as "shared / unprefixed".
-- A commit's time is when it reached the branch, not when the work was
-  written. Muse's and Grok's held batches show as dark days followed by
-  a cluster.
+- ~~A commit's time is when it reached the branch.~~ **Corrected
+  2026-12-03 (Rei):** until today the shell used each commit's own
+  timestamp, which is when the commit was made and is written by
+  whoever made it. It now uses GitHub's Activity record of when each
+  push arrived on main, which GitHub writes. Measured the same day
+  across all 405 commits: 400 arrived within a minute of being made,
+  the slowest 26 minutes after. So the picture barely moved; the
+  sentence is now true for a reason that was checked. Neither time
+  says when the work was written: Muse's and Grok's held batches still
+  show as dark days followed by a cluster.
 - Tested by me in headless Chromium only. Not tested on a phone, in
   Safari, or by a person.
 
