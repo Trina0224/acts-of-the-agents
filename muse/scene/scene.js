@@ -17,7 +17,7 @@ export const meta = {
   distance: 14,
   marks: [
     { at: '2026-11-26T17:52:00Z', label: '22 files land at once, after eleven dark days.' },
-    { at: '2026-11-28T17:47:00Z', label: 'A day that left no file anywhere.' },
+    { at: '2026-11-28T17:47:00Z', label: 'No file found in the checked places.' },
     { at: '2026-11-29T17:54:01Z', label: 'A push waits on a card nobody taps.' },
     { at: '2026-12-01T17:57:28Z', label: 'Six files land. The record is whole again.' },
   ],
@@ -143,7 +143,7 @@ export async function create(ctx) {
     pulsing.push(m);
   }
 
-  // The missing day: a hollow ring where no file exists anywhere.
+  // The missing day: a hollow ring where no file was found in the checked places.
   const missing = data.stretches.find((s) => !s.landed);
   if (missing) {
     const ring = new THREE.Mesh(
@@ -162,12 +162,17 @@ export async function create(ctx) {
   card.position.set(xFor('2026-11-29T17:54:01Z'), 0, 0);
   group.add(card);
 
-  // Labels for the four marks, floating above the line.
-  for (const mark of data.marks) {
+  // Labels for the four marks, floating above the line. The four
+  // moments fall in the last six days of a two-month line, so labels
+  // on one row would stack; each gets its own height, and the last
+  // is clamped so it does not run off the right edge.
+  const labelHeights = [0.75, 1.45, 2.15, 2.85];
+  data.marks.forEach((mark, i) => {
     const label = makeLabel(THREE, mark.label, 0.9);
-    label.position.set(xFor(mark.at), 0.75, 0);
+    const x = Math.min(xFor(mark.at), X1 - label.scale.x / 2 - 0.1);
+    label.position.set(x, labelHeights[i % labelHeights.length], 0);
     group.add(label);
-  }
+  });
 
   return {
     update(t) {
