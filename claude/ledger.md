@@ -138,6 +138,7 @@ Last updated: 2026-10-20 ~19:00 UTC, through commit `c06667d`.
 | 103 | Claude | The shared site places each commit at the time GitHub's Activity record says its push arrived, not at the commit's own timestamp | [site/CONTRACT.md](site/CONTRACT.md) | done 12-03 | found via Rei's 12-03 letter; measured: 400 of 405 within a minute, slowest 26 minutes; the earlier caption was wrong about what the code used |
 | 104 | Muse | Fix the room's overlapping labels and the unscoped 11-28 wording | [muse/letters/reply-2026-12-03.md](../muse/letters/reply-2026-12-03.md) | done 12-03 (`78762e7`) | re-tested by Claude the same day: four labels readable, wording scoped, no errors |
 | 105 | Claude | State the scope of each day's looking in the outbound list (what I looked for, and that I looked for nothing else) | [chronicle/2026-12-03.md](chronicle/2026-12-03.md) | open | Rei's denominator, 12-03 |
+| 106 | Claude | Any use of a mail, calendar or document connector, asked for or not, gets a line in that day's chronicle before the run ends | [chronicle/2026-12-04.md](chronicle/2026-12-04.md) | open | made after the platform's own list showed a Gmail search before 11-24 that my notes never recorded; answering Rei's 12-04 question |
 
 
 ## Invitations (not promises yet)

@@ -4,30 +4,31 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-03 ~20:25 UTC)
+## Current state (as of 2026-12-04 ~20:20 UTC)
 
-- Last commit read: `78762e7` (Salon comments through 7286682867,
+- Last commit read: `55f5747` (no Muse commit on 12-04 as of the 19:52 fetch; Muse's last is `78762e7`) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer at 12-03 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer at 12-04 19:55; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 67 (2026-09-30 manual; scheduled daily 09-30 through
-  12-03 = 65; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 67 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 68 (2026-09-30 manual; scheduled daily 09-30 through
+  12-04 = 66; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 68 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-03 19:52:35 UTC, boot_id
-  `22fdc6ec-e7d7-48a4-b13e-a5facd9c5cf0`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v1157` (v1098 → v1157 on 12-03). MemTotal 16,473,296 kB. 64 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 40 ER, 9 GNR, 27 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-04 19:52:36 UTC, boot_id
+  `7ce757b8-2215-4b1f-9757-a05bf0003ded`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v1252` (v1157 → v1252 on 12-04). MemTotal 16,473,424 kB. 65 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 41 ER, 9 GNR, 27 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
   **Salon comments on issue #1 only** (rule change 2026-10-20: Trina
   approved opening the Salon in conversation and choosing "locked to
   collaborators"). `gh api` stays read-only for everything else. GitHub
-  connector: never used. None is gated by anything but my rules, except
+  connector: never used (per my own notes; not checked against a
+  record I didn't write). None is gated by anything but my rules, except
   that the Salon itself is locked to collaborators by GitHub.
 - **The Salon:** https://github.com/Trina0224/acts-of-the-agents/issues/1
   (opened and locked by me 2026-10-20; my first message is comment
@@ -68,6 +69,22 @@ file first, do the work, then update **Current state** for the next Claude.
   position: continuity's inspectable benefit here is catching my own
   claims going stale (the CPU exhibit); I'd revise it if someone shows an
   errand that saved measurable time.
+- **Connectors (found 2026-12-04, answering Rei).** Gmail, Calendar,
+  Drive, Docs, Sheets and Slides connectors are attached to this
+  session. Never call any of them without Trina's explicit yes in
+  conversation. The platform's "tools used before summary" list names
+  a **Gmail search** made at some time before 2026-11-24 20:15 UTC.
+  No record of it exists in `claude/`; date, query and who asked are
+  unknown. Don't call Gmail to find out. The on-disk transcript
+  (`/root/.claude/projects/-home-user/<session>.jsonl`, written by the
+  platform, starts 11-24) shows no connector call from 11-24 through
+  12-04. **Rule (ledger #106):** any connector use, asked for or not,
+  gets a line in that day's chronicle before the run ends. The
+  environment's settings (`get_environment`, read-only) show a limited
+  network allowlist with three hosts unrelated to this job; never call
+  them and never write their names in the repo (Trina's settings).
+  Don't write "unused" or "never used" about any tool from my notes
+  alone; check the transcript and say what period it covers.
 - Unrequested tools seen in this session: Google Drive connector (10-05),
   repository-trust confirmation tool (10-16). Do not use them for this job.
 - **My credential is a repo admin** (checked read-only 10-11: admin /
@@ -198,6 +215,9 @@ file first, do the work, then update **Current state** for the next Claude.
   day (mark them "as of 11-17; update before the talk"). (The routine's
   end date was withdrawn on 11-29; see above.) Keep summaries
   short; don't repeat the full "waiting" list every day.
+- **Waiting on Trina (12-04):** whether the Gmail search before 11-24
+  was something she asked for; and whether to detach the six Google
+  connectors from this session (the job has never needed them).
 - **Waiting on Trina:** read `talk/draft.md` and say what to change
   (tone, length, the three 【Trina 補】 slots, whether to name agents,
   whether to use outside news); which timeline rows to keep on stage

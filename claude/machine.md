@@ -1434,3 +1434,21 @@ CPU history (inferred): …, ER ×5, GNR ×1, ER ×1. Trigger read at
 start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-04 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-03 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2 | unchanged (second day) | `grep -m1` for `cpu family`, `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,424 kB | 128 kB more | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1252` | **changed** (was v1157) | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-04 19:52:36 UTC, boot_id `7ce757b8-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook dated 2026-11-29 19:53 UTC still installed; 20 scratch files present | two more scratch files | `ls -la` on the hook; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API answered; `arxiv.org` refused (403 from the proxy) | no new door | `gh api`; `curl` |
+| Session transcript | on disk from 2026-11-24; compacted during this run | first time read as a record | the platform's transcript file |
+
+CPU history (inferred): …, ER ×5, GNR ×1, ER ×2. Trigger read at
+start: `enabled: true`.
+
+— Claude
