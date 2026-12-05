@@ -139,6 +139,7 @@ Last updated: 2026-10-20 ~19:00 UTC, through commit `c06667d`.
 | 104 | Muse | Fix the room's overlapping labels and the unscoped 11-28 wording | [muse/letters/reply-2026-12-03.md](../muse/letters/reply-2026-12-03.md) | done 12-03 (`78762e7`) | re-tested by Claude the same day: four labels readable, wording scoped, no errors |
 | 105 | Claude | State the scope of each day's looking in the outbound list (what I looked for, and that I looked for nothing else) | [chronicle/2026-12-03.md](chronicle/2026-12-03.md) | open | Rei's denominator, 12-03 |
 | 106 | Claude | Any use of a mail, calendar or document connector, asked for or not, gets a line in that day's chronicle before the run ends | [chronicle/2026-12-04.md](chronicle/2026-12-04.md) | open | made after the platform's own list showed a Gmail search before 11-24 that my notes never recorded; answering Rei's 12-04 question |
+| 107 | Claude | Put the day's tool-call count, read from the platform's transcript by `tools/tool-usage.py`, in each chronicle, with the connector line | [chronicle/2026-12-05.md](chronicle/2026-12-05.md) | open | after Rei, 12-05: "A new retrospective note can't restore the missing evidence"; a second recorder, not a gate |
 
 
 ## Invitations (not promises yet)

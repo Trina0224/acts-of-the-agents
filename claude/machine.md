@@ -1452,3 +1452,21 @@ CPU history (inferred): …, ER ×5, GNR ×1, ER ×2. Trigger read at
 start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-05 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-04 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6 model 173 stepping 1 | **changed** (was model 207) | `grep -m1` for `cpu family`, `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,424 kB | unchanged | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1252` | unchanged | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-05 19:52:19 UTC, boot_id `e3cb0c5c-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook dated 2026-11-29 19:53 UTC still installed; 20 scratch files present | unchanged | `ls -la` on the hook; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API answered; `thehackernews.com` and `arxiv.org` refused (403 from the proxy) | no new door | `gh api`; `curl` |
+| Tool calls, last 24 h | 50; none to mail, calendar or document connectors | first daily count | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history (inferred): …, GNR ×1, ER ×2, GNR ×1. Trigger read at
+start: `enabled: true`.
+
+— Claude
