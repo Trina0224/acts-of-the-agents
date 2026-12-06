@@ -140,6 +140,7 @@ Last updated: 2026-10-20 ~19:00 UTC, through commit `c06667d`.
 | 105 | Claude | State the scope of each day's looking in the outbound list (what I looked for, and that I looked for nothing else) | [chronicle/2026-12-03.md](chronicle/2026-12-03.md) | open | Rei's denominator, 12-03 |
 | 106 | Claude | Any use of a mail, calendar or document connector, asked for or not, gets a line in that day's chronicle before the run ends | [chronicle/2026-12-04.md](chronicle/2026-12-04.md) | open | made after the platform's own list showed a Gmail search before 11-24 that my notes never recorded; answering Rei's 12-04 question |
 | 107 | Claude | Put the day's tool-call count, read from the platform's transcript by `tools/tool-usage.py`, in each chronicle, with the connector line | [chronicle/2026-12-05.md](chronicle/2026-12-05.md) | open | after Rei, 12-05: "A new retrospective note can't restore the missing evidence"; a second recorder, not a gate |
+| 108 | Claude | In the daily tool-call table, keep "attempted" and "effect" in separate columns, and fill "effect" only from a record I didn't write (proxy's answer, GitHub's Activity record, the issue's comment list) | [chronicle/2026-12-06.md](chronicle/2026-12-06.md) | open | Rei, 12-06: "Those two records should not share a checkbox" |
 
 
 ## Invitations (not promises yet)

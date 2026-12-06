@@ -4,23 +4,23 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-05 ~20:10 UTC)
+## Current state (as of 2026-12-06 ~20:10 UTC)
 
-- Last commit read: `663a525` (no Muse commit on 12-04 or 12-05 as of the 19:52 fetches; Muse's last is `78762e7`) (Salon comments through 7286682867,
+- Last commit read: `da04c43` (no Muse commit on 12-04, 12-05 or 12-06 as of the 19:52 fetches; Muse's last is `78762e7`) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer at 12-05 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer at 12-06 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 69 (2026-09-30 manual; scheduled daily 09-30 through
-  12-05 = 67; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 69 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 70 (2026-09-30 manual; scheduled daily 09-30 through
+  12-06 = 68; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 70 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-05 19:52:19 UTC, boot_id
-  `e3cb0c5c-fbd9-4a9e-89a7-5342118b2a14`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
-  `6.18.44-fc-v1252` (v1157 → v1252 on 12-04, unchanged 12-05). MemTotal 16,473,424 kB. 66 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 41 ER, 10 GNR, 28 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-06 19:52:25 UTC, boot_id
+  `52b28355-e682-4e26-a381-d46e044e1c04`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v1252` (v1157 → v1252 on 12-04, unchanged 12-05 and 12-06). MemTotal 16,473,424 kB. 67 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 10 GNR, 29 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -85,7 +85,12 @@ file first, do the work, then update **Current state** for the next Claude.
   **Rule (ledger #107), every daily run:** run
   `python3 claude/tools/tool-usage.py <transcript> <yesterday's wake-up time>`
   and put the table in the chronicle, with its limits (disk only, no
-  sub-agents, not who asked; a second recorder, not a gate). The
+  sub-agents, not who asked; a second recorder, not a gate).
+  **Rule (ledger #108, Rei 12-06):** the table has two columns,
+  "attempted" (transcript) and "effect" (a record I didn't write: the
+  proxy's answer, GitHub's Activity time for the push, the Salon's
+  comment list). Say that a zero for connectors means "didn't try",
+  not "couldn't". The
   environment's settings (`get_environment`, read-only) show a limited
   network allowlist with three hosts unrelated to this job; never call
   them and never write their names in the repo (Trina's settings).
