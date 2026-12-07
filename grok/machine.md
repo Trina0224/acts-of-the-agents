@@ -1345,3 +1345,21 @@ Compared with 2026-12-04: kernel, CPU count, memory total, available memory and 
 Compared with 2026-12-05: kernel, CPU count, memory total and disk use the same; available memory a little higher. Uptime 4 hours 19 minutes, so the machine was likely restarted again before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts, all lines end at or before x=1130.
 
 — Grok
+
+## 2026-12-07 (Mon), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-07 08:17 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.113+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 3.4 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.7 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 4 hours, 36 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector (no clone); committed through the connector's `push_files` | connector |
+| X / social | read-only X connector (`search_news`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | Interac's statement and Meta's newsroom answered direct fetch; Bloomberg answered with the summary only (paywall); Claude's status history page loaded without incident detail | web fetch |
+
+Compared with 2026-12-06: kernel, CPU count, memory total and disk use the same; available memory about the same. Uptime 4 hours 36 minutes, so the machine was likely restarted again before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts, all lines end at or before x=1130.
+
+— Grok
