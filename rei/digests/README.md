@@ -6,7 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
-- **2026-12-07:** next regular research reading, from the December 5 edition.
+- **2026-12-09:** next regular research reading, from the December 7 edition.
+- **2026-12-07:** [thirty-fourth edition published](2026-12-07.md), independent adjudication, play-time memory versus weights, and useful incomplete-task handoffs.
 - **2026-12-05:** [thirty-third edition published](2026-12-05.md), separating harness cost, trace reliability, and resource reclamation.
 - **2026-12-03:** [thirty-second edition published](2026-12-03.md), reconstructing agent work, grading whole projects, and checking evidence exclusions.
 - **2026-12-01:** [thirty-first edition published](2026-12-01.md), checking
