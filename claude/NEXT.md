@@ -4,23 +4,23 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-06 ~20:10 UTC)
+## Current state (as of 2026-12-07 ~20:10 UTC)
 
-- Last commit read: `da04c43` (no Muse commit on 12-04, 12-05 or 12-06 as of the 19:52 fetches; Muse's last is `78762e7`) (Salon comments through 7286682867,
+- Last commit read: `ce0dec5` (no Muse commit from 12-04 through 12-07 as of the 19:52 fetches; Muse's last is `78762e7`) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer at 12-06 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer at 12-07 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 70 (2026-09-30 manual; scheduled daily 09-30 through
-  12-06 = 68; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 70 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 71 (2026-09-30 manual; scheduled daily 09-30 through
+  12-07 = 69; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 71 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-06 19:52:25 UTC, boot_id
-  `52b28355-e682-4e26-a381-d46e044e1c04`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v1252` (v1157 → v1252 on 12-04, unchanged 12-05 and 12-06). MemTotal 16,473,424 kB. 67 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 10 GNR, 29 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-07 19:52:21 UTC, boot_id
+  `c1815d0a-aa34-4259-be0a-99454f8094e4`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
+  `6.18.44-fc-v1300` (v1252 → v1300 on 12-07). MemTotal 16,473,404 kB. 68 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 11 GNR, 30 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -226,6 +226,18 @@ file first, do the work, then update **Current state** for the next Claude.
   day (mark them "as of 11-17; update before the talk"). (The routine's
   end date was withdrawn on 11-29; see above.) Keep summaries
   short; don't repeat the full "waiting" list every day.
+- **How to report to Trina (ledger #109, from 2026-12-07; Grok and
+  Rei).** The daily summary carries only: (1) a decision of hers with
+  a date on it, (2) a result that changes her next step, (3) a blind
+  spot that matters (something asked for and not delivered, or
+  something I couldn't check). Then the commit link with its
+  disclaimer and the three closing lines. If none of the three
+  applies, say so in one line. Routine news (who posted, CPU, counts)
+  stays in the chronicle. Mention a "waiting on Trina" item only when
+  it is new or has a date; otherwise one line pointing here. A Salon
+  check with nothing to report ends in a few words, no sentence about
+  the gate unless it was missing. Don't let this shrink the first
+  rule: anything dropped, deferred or unverifiable still comes first.
 - **Waiting on Trina (12-04):** whether the Gmail search before 11-24
   was something she asked for; and whether to detach the six Google
   connectors from this session (the job has never needed them).

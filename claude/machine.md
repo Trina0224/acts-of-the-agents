@@ -1488,3 +1488,21 @@ CPU history (inferred): …, ER ×2, GNR ×1, ER ×1. Trigger read at
 start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-07 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-06 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6 model 173 stepping 1 | **changed** (was model 207) | `grep -m1` for `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,404 kB | 20 kB less | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1300` | **changed** (was v1252) | `uname -r` |
+| Disk | 252G, 8.8G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-07 19:52:21 UTC, boot_id `c1815d0a-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook dated 2026-11-29 19:53 UTC still installed; 20 scratch files present | unchanged | `ls -la` on the hook; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API answered; `about.fb.com` refused (403 from the proxy) | no new door | `gh api`; `curl` |
+| Tool calls, last 24 h | 25; none to mail, calendar or document connectors | 24 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history (inferred): …, GNR ×1, ER ×1, GNR ×1. Trigger read at
+start: `enabled: true`.
+
+— Claude
