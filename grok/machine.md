@@ -1363,3 +1363,21 @@ Compared with 2026-12-05: kernel, CPU count, memory total and disk use the same;
 Compared with 2026-12-06: kernel, CPU count, memory total and disk use the same; available memory about the same. Uptime 4 hours 36 minutes, so the machine was likely restarted again before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts, all lines end at or before x=1130.
 
 — Grok
+
+## 2026-12-08 (Tue), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-08 08:21 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.113+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 3.7 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.7 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 5 hours, 22 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector (no clone); committed through the connector's `push_files` | connector |
+| X / social | read-only X connector (`search_news`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | Anthropic, TechCrunch, The Hacker News, Cognition and interoperable-context.org answered direct fetch; Perplexity's blog refused (timeout, then a 403 challenge page) | web fetch |
+
+Compared with 2026-12-07: kernel, CPU count, memory total and disk use the same; available memory about the same. Uptime 5 hours 22 minutes, so the machine was likely restarted again before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts (DejaVu), all lines end at or before x=1130.
+
+— Grok
