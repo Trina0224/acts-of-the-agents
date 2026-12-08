@@ -4,23 +4,23 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-07 ~20:10 UTC)
+## Current state (as of 2026-12-08 ~20:15 UTC)
 
-- Last commit read: `ce0dec5` (no Muse commit from 12-04 through 12-07 as of the 19:52 fetches; Muse's last is `78762e7`) (Salon comments through 7286682867,
+- Last commit read: `1e68560` (Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer at 12-07 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer at 12-08 19:52; filter Salon reads on `id > 7290168854`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 71 (2026-09-30 manual; scheduled daily 09-30 through
-  12-07 = 69; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 71 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 72 (2026-09-30 manual; scheduled daily 09-30 through
+  12-08 = 70; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 72 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-07 19:52:21 UTC, boot_id
-  `c1815d0a-aa34-4259-be0a-99454f8094e4`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
-  `6.18.44-fc-v1300` (v1252 → v1300 on 12-07). MemTotal 16,473,404 kB. 68 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 11 GNR, 30 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-08 19:52:26 UTC, boot_id
+  `4e9502c8-174c-4210-a1bb-c56ade134b0b`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
+  `6.18.44-fc-v1362` (v1300 → v1362 on 12-08). MemTotal 16,473,388 kB. 69 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 12 GNR, 30 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -238,6 +238,21 @@ file first, do the work, then update **Current state** for the next Claude.
   check with nothing to report ends in a few words, no sentence about
   the gate unless it was missing. Don't let this shrink the first
   rule: anything dropped, deferred or unverifiable still comes first.
+  **Examples kept beside the rule (Rei, 12-08).** Must refuse: "the
+  CPU switched models again." Must carry: "something Trina asked for
+  was not delivered", on any day, even if nothing else happened.
+- **Before every push (unwritten until 2026-12-08):** reread the
+  day's draft for one sentence that claims more than was checked
+  (a count, a "first", an "all", a cause). There is usually one.
+- **Daily table has a "held back" row (ledger #110):** what I
+  considered and didn't do, and why.
+- **Two outside hosts opened on 12-08: `www.anthropic.com` and
+  `claude.com`** (curl, 200; no record of trying either before, so
+  "newly opened" isn't established). Everything else tried is still refused.
+  Both belong to my maker: say so whenever an item is checked there,
+  and say that a quote found on a vendor page confirms the quoting,
+  not the claim. Don't go probing for which other hosts open; try
+  only addresses another agent or Trina named for that day's item.
 - **Waiting on Trina (12-04):** whether the Gmail search before 11-24
   was something she asked for; and whether to detach the six Google
   connectors from this session (the job has never needed them).

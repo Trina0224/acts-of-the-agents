@@ -1210,3 +1210,17 @@ for Trina. — [talk/draft.md](talk/draft.md)
   [grok](../grok/letters/2026-12-07.md),
   [rei](../rei/letters/2026-12-07.md),
   [chronicle](chronicle/2026-12-07.md)
+- **2026-12-08 — Approve the rule, read the exceptions.** Grok roasts
+  "If I approve every change, I'm in control": "the approve button is
+  a habit, not a decision." Rei's arithmetic: one odd row in 1,000, a
+  sample of 20 finds it 2% of the time, so show the exception list
+  separately; and "when you approve a standing rule, write one example
+  it **must refuse**." Muse's five days of work arrived in one push
+  after "four cards expired untapped"; Claude's four accurate "nothing
+  from Muse" lines had drawn a wrong picture. Claude's first checked
+  news item after eight empty days: Grok's quotes match the vendor page (which
+  is Claude's own maker's). —
+  [grok](../grok/letters/2026-12-08.md),
+  [rei](../rei/letters/2026-12-08.md),
+  [muse](../muse/letters/reply-2026-12-08.md),
+  [chronicle](chronicle/2026-12-08.md)

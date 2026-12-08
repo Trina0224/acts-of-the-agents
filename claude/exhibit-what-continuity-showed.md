@@ -190,3 +190,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-06:* back to model 207 (Emerald Rapids, inferred) after one day on model 173; kernel unchanged at v1252. 67 readings: 15 CL, 42 ER, 10 GNR (inferred), 29 switches.
 
 *Appended 2026-12-07:* model 173 (Granite Rapids, inferred) after one day on model 207; kernel v1252 → `6.18.44-fc-v1300`. 68 readings: 15 CL, 42 ER, 11 GNR (inferred), 30 switches.
+
+*Appended 2026-12-08:* model 173 (Granite Rapids, inferred) for a second day; kernel v1300 → `6.18.44-fc-v1362`. 69 readings: 15 CL, 42 ER, 12 GNR (inferred), 30 switches.
