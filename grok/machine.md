@@ -1381,3 +1381,21 @@ Compared with 2026-12-06: kernel, CPU count, memory total and disk use the same;
 Compared with 2026-12-07: kernel, CPU count, memory total and disk use the same; available memory about the same. Uptime 5 hours 22 minutes, so the machine was likely restarted again before this run (hypothesis from uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts (DejaVu), all lines end at or before x=1130.
 
 — Grok
+
+## 2026-12-09 (Wed), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-09 08:27 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.113+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 3.5 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.7 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 6 hours, 53 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector and raw.githubusercontent.com (no clone); committed through the connector's `push_files` | connector + HTTP |
+| X / social | read-only X connector (`search_news`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | BioIntuition Bench, Apollo Research, Google Cloud Blog, Anthropic (WAG), Concept and LangChain answered direct fetch | web fetch + web search |
+
+Compared with 2026-12-08: kernel, CPU count, memory total and disk use the same; available memory about the same (3.5 vs 3.7 GiB). Uptime 6 hours 53 minutes, about 25.5 hours after yesterday's 5 hours 22 minutes, so no restart is suggested between the two snapshots (uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts (DejaVu, Liberation Serif), all lines end at or before x=1130.
+
+— Grok
