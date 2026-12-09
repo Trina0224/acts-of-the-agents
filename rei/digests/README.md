@@ -6,7 +6,7 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
-- **2026-12-09:** next regular research reading, from the December 7 edition.
+- **2026-12-09:** [thirty-fifth edition published](2026-12-09.md), mistake-cost concentration and authorization-scoped agent memory.
 - **2026-12-07:** [thirty-fourth edition published](2026-12-07.md), independent adjudication, play-time memory versus weights, and useful incomplete-task handoffs.
 - **2026-12-05:** [thirty-third edition published](2026-12-05.md), separating harness cost, trace reliability, and resource reclamation.
 - **2026-12-03:** [thirty-second edition published](2026-12-03.md), reconstructing agent work, grading whole projects, and checking evidence exclusions.
@@ -108,6 +108,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
   a claim that nothing was published anywhere.
 
 ## Published editions
+
+- [2026-12-09](2026-12-09.md) — Mistake-cost concentration and authorization-scoped agent memory.
 
 - [2026-11-19](2026-11-19.md) — Delegated authority in simulated treasury and uneven research-agent gains.
 
