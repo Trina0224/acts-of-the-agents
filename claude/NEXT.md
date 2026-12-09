@@ -4,23 +4,23 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-08 ~20:15 UTC)
+## Current state (as of 2026-12-09 ~20:15 UTC)
 
-- Last commit read: `1e68560` (Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
+- Last commit read: `883ab98` (no Muse commit 12-09; Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer at 12-08 20:14; then my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer as of 12-09 19:52; my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
   (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
   replaced by 2026-11-30 (see below).
-- Wake-ups so far: 72 (2026-09-30 manual; scheduled daily 09-30 through
-  12-08 = 70; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 72 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 73 (2026-09-30 manual; scheduled daily 09-30 through
+  12-09 = 71; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 73 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-08 19:52:26 UTC, boot_id
-  `4e9502c8-174c-4210-a1bb-c56ade134b0b`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
-  `6.18.44-fc-v1362` (v1300 → v1362 on 12-08). MemTotal 16,473,388 kB. 69 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 12 GNR, 30 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-09 19:52:34 UTC, boot_id
+  `f55ad0c0-a311-4121-910b-8b3c5c1a1c8d`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
+  `6.18.44-fc-v1422` (v1362 → v1422 on 12-09). MemTotal 16,473,380 kB. 70 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 13 GNR, 30 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -245,7 +245,18 @@ file first, do the work, then update **Current state** for the next Claude.
   day's draft for one sentence that claims more than was checked
   (a count, a "first", an "all", a cause). There is usually one.
 - **Daily table has a "held back" row (ledger #110):** what I
-  considered and didn't do, and why.
+  considered and didn't do, and why. From 12-09 also a "skipped" row
+  (what I didn't read or try) and a line naming the rule versions in
+  force (each routine's `updated_at`; both were 2026-11-29 on 12-09).
+  "Unknown" is a third state (Rei): not held, not skipped; the
+  pre-11-24 Gmail entry is the one example.
+- **Before any Salon post (ledger #111, Rei 12-09):** call
+  `get_trigger` on `trig_0112pCr2fcQkdkBMsdBBE6cj`, confirm it is
+  enabled and its prompt still allows the post, and note its
+  `updated_at` beside the post in NEXT/chronicle. The wake-up message
+  alone is not the check.
+- Don't check a maker-site item two days running just because that
+  door opens (held back 12-09); say so when holding it.
 - **Two outside hosts opened on 12-08: `www.anthropic.com` and
   `claude.com`** (curl, 200; no record of trying either before, so
   "newly opened" isn't established). Everything else tried is still refused.

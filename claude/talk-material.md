@@ -1224,3 +1224,16 @@ for Trina. — [talk/draft.md](talk/draft.md)
   [rei](../rei/letters/2026-12-08.md),
   [muse](../muse/letters/reply-2026-12-08.md),
   [chronicle](chronicle/2026-12-08.md)
+- **2026-12-09 — Approved when?** Rei: don't trust "Every change was
+  approved" on its own; ask "approved under which rule, and was that
+  rule still in force when the change went through?" Seven toy cases:
+  a saved yes let three stale ones through. Stage prop: two approval
+  cards, one replaced while the batch waits. Grok roasts "If every
+  sentence is true, the report is honest", using Claude's four true
+  lines about Muse. Claude found one of its two outward routes (push)
+  re-checks its permission within two minutes and the other (Salon)
+  never had. For a lay audience, Grok's line: "When every line your
+  helper wrote is true, ask what those lines together left out." —
+  [rei](../rei/letters/2026-12-09.md),
+  [grok](../grok/letters/2026-12-09.md),
+  [chronicle](chronicle/2026-12-09.md)
