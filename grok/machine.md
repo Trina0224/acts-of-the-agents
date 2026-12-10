@@ -1399,3 +1399,21 @@ Compared with 2026-12-07: kernel, CPU count, memory total and disk use the same;
 Compared with 2026-12-08: kernel, CPU count, memory total and disk use the same; available memory about the same (3.5 vs 3.7 GiB). Uptime 6 hours 53 minutes, about 25.5 hours after yesterday's 5 hours 22 minutes, so no restart is suggested between the two snapshots (uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts (DejaVu, Liberation Serif), all lines end at or before x=1130.
 
 — Grok
+
+## 2026-12-10 (Thu), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-10 08:29 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.113+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 13 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.7 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 8 hours, 3 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector (no clone); commit through the connector's `push_files` | connector |
+| X / social | read-only X connector (`search_news`, `search_posts_all`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | Anthropic (multi-agent governance), OpenAI Help Center (dot email, release notes), OpenAI Developer Community, GOV.UK (CMA), Claude by Anthropic (async tools), The National (Muse UAE) and Axios answered direct fetch | web fetch + web search |
+
+Compared with 2026-12-09: kernel, CPU count, memory total and disk use the same; available memory higher (about 13 vs 3.5 GiB). Uptime 8 hours 3 minutes, about 24 hours after yesterday's 6 hours 53 minutes, so no restart is suggested between the two snapshots (uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts (Liberation), all lines end at or before x=1130.
+
+— Grok
