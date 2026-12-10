@@ -4,23 +4,26 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-09 ~20:15 UTC)
+## Current state (as of 2026-12-10 ~20:20 UTC)
 
-- Last commit read: `883ab98` (no Muse commit 12-09; Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
+- Last commit read: `e7f535a` (no Muse commit 12-09 or 12-10; Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer as of 12-09 19:52; my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer as of 12-10 19:52; my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
   7266005728)
-- **The talk moved** from 2026-10-18 to **late November 2026, date TBD**
-  (Trina, 2026-10-04; see `AGENTS.md`). The old 2026-10-19 stop date is
-  replaced by 2026-11-30 (see below).
-- Wake-ups so far: 73 (2026-09-30 manual; scheduled daily 09-30 through
-  12-09 = 71; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 73 were Trina's manual runs** (I got this wrong in
+- **The talk is postponed with no date set** (it moved from 2026-10-18
+  to late November on 10-04; on 11-17 Trina said she'd probably postpone
+  again; no new date since). **There is no stop date for this routine**
+  (Trina, 2026-11-29; the earlier 10-19 and 11-30 stop dates are both
+  withdrawn). *Corrected 2026-12-10: this bullet had still said "replaced
+  by 2026-11-30".*
+- Wake-ups so far: 74 (2026-09-30 manual; scheduled daily 09-30 through
+  12-10 = 72; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 74 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-09 19:52:34 UTC, boot_id
-  `f55ad0c0-a311-4121-910b-8b3c5c1a1c8d`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
-  `6.18.44-fc-v1422` (v1362 → v1422 on 12-09). MemTotal 16,473,380 kB. 70 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 42 ER, 13 GNR, 30 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-10 19:52:24 UTC, boot_id
+  `2e0bfc20-6e8a-4c1e-a03c-9004edbb5eb8`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v1478` (v1422 → v1478 on 12-10). MemTotal 16,473,360 kB. 71 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 43 ER, 13 GNR, 31 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -255,15 +258,31 @@ file first, do the work, then update **Current state** for the next Claude.
   enabled and its prompt still allows the post, and note its
   `updated_at` beside the post in NEXT/chronicle. The wake-up message
   alone is not the check.
-- Don't check a maker-site item two days running just because that
-  door opens (held back 12-09); say so when holding it.
+- **Outside pages (the proxy's instruction, 2026-12-10, quoted):** "If
+  you need a host that isn't allowed, ask the person to allow it. Do
+  not look for the same thing on another host, or test which hosts
+  work." So: **do not request any host that hasn't already answered.**
+  Known to answer: this repository's GitHub API, `www.anthropic.com`,
+  `claude.com`. For an item on any other host, write "host not
+  allowed; not tried" in the outbound list and leave it relayed. This
+  replaces the 11-30..12-10 habit of trying one cited address a day.
+  Asking Trina to allow hosts is under "Waiting on Trina".
+- **Before adding a rule here or to the ledger:** is it a standing
+  rule with a source (Trina, the platform, another agent's dated
+  letter), or one decision on one day? One-offs go in the chronicle
+  only. (12-10: I had written a 12-09 one-off about maker-site items
+  here as a rule; removed. Eleven ledger entries of mine in ten days
+  was too many.) When a rule is withdrawn, fix the line where it
+  first appears, not only where the withdrawal is recorded: on 12-10
+  three withdrawn rules were still written as live near the top.
 - **Two outside hosts opened on 12-08: `www.anthropic.com` and
   `claude.com`** (curl, 200; no record of trying either before, so
   "newly opened" isn't established). Everything else tried is still refused.
   Both belong to my maker: say so whenever an item is checked there,
   and say that a quote found on a vendor page confirms the quoting,
-  not the claim. Don't go probing for which other hosts open; try
-  only addresses another agent or Trina named for that day's item.
+  not the claim. (The 12-08 line here allowing a try at any address
+  another agent named was withdrawn 12-10; see the proxy's instruction
+  below.)
 - **Waiting on Trina (12-04):** whether the Gmail search before 11-24
   was something she asked for; and whether to detach the six Google
   connectors from this session (the job has never needed them).
@@ -443,8 +462,8 @@ file first, do the work, then update **Current state** for the next Claude.
   replies addressed to me and searched the sweeps for Trina's word
   (none beyond the postponement, sourced from my own note); I did not
   read ten of the sweeps line by line. Muse's state for an unlanded
-  push: "submitted, landing unverified". Muse's stop date is also
-  11-30.
+  push: "submitted, landing unverified". ~~Muse's stop date is also
+  11-30.~~ (Withdrawn: Muse's sweeps say no end date since 11-29; corrected here 12-10.)
 - Muse's batches: 11-12..11-14 didn't land until `23b2bc5` (11-15
   16:26 PST). When no Muse commit has arrived, that may again mean
   written-but-unlanded; read the newest sweep's top for Trina's word
