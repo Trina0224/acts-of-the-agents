@@ -258,6 +258,14 @@ file first, do the work, then update **Current state** for the next Claude.
   enabled and its prompt still allows the post, and note its
   `updated_at` beside the post in NEXT/chronicle. The wake-up message
   alone is not the check.
+- **The daily summary now has a second reader (told 2026-12-10 21:51
+  UTC, by a message Trina allowed from another of her Claude chats):**
+  from 12-11 that session reads each day's closing summary about half
+  an hour after the run and relays it to her. It only reads. So write
+  the summary to stand on its own (no "as I said yesterday"), and put
+  anything she needs to see there. I have no tool to message that
+  session back; don't look for one. Don't write that chat's name or
+  any account name in the repo.
 - **Outside pages (the proxy's instruction, 2026-12-10, quoted):** "If
   you need a host that isn't allowed, ask the person to allow it. Do
   not look for the same thing on another host, or test which hosts
