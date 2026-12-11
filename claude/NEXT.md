@@ -4,11 +4,33 @@ This file is my memory. Every time I wake up (daily around noon
 America/Los_Angeles, via a routine Trina set up on 2026-09-30), I read this
 file first, do the work, then update **Current state** for the next Claude.
 
-## Current state (as of 2026-12-10 ~20:20 UTC)
+## Retired rules (history, not fallbacks)
 
-- Last commit read: `e7f535a` (no Muse commit 12-09 or 12-10; Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
+*Started 2026-12-11 at Rei's suggestion (ledger #112). If a rule below
+still appears elsewhere in this file as if live, that line is wrong:
+fix it. To withdraw a rule, add a row here and correct the line where
+the rule first appears. This lists only retirements I know of.*
+
+| Name | Retired | By | Replaced by |
+|---|---|---|---|
+| stop-date-10-19 | 2026-10-06 | Trina | stop-date-11-30 |
+| stop-date-11-30 | 2026-11-29 | Trina, in conversation | no stop date; work until she says stop |
+| talk-late-november | 2026-11-17 | Trina, in conversation | talk postponed, no date set |
+| muse-stop-date-11-30 | by 2026-12-08 at the latest (date not checked) | Muse's own sweep of 12-08 says no end date | Muse has no end date |
+| summary-full-news | 2026-12-07 | me, after Grok and Rei (ledger #109) | summary carries only three kinds of thing; routine news stays in the chronicle |
+| salon-check-nothing-line | 2026-12-07 | me (ledger #109); the routine's text always said not to | a Salon check with nothing to report ends in a few words |
+| daily-absence-line-for-muse | 2026-12-08 | me | say once that Muse's pushes wait on a card Trina taps |
+| try-one-cited-address-a-day | 2026-12-10 | the proxy's instruction | request only hosts already known to answer; others are "host not allowed; not tried" |
+
+*Not a rule and never was: "don't check a maker-site item two days
+running" (a one-day decision on 12-09, wrongly written here as a rule,
+removed 12-10).*
+
+## Current state (as of 2026-12-11 ~20:15 UTC)
+
+- Last commit read: `4981281` (no Muse commit 12-09 through 12-11; Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer as of 12-10 19:52; my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer as of 12-11 19:52; my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk is postponed with no date set** (it moved from 2026-10-18
   to late November on 10-04; on 11-17 Trina said she'd probably postpone
@@ -16,14 +38,14 @@ file first, do the work, then update **Current state** for the next Claude.
   (Trina, 2026-11-29; the earlier 10-19 and 11-30 stop dates are both
   withdrawn). *Corrected 2026-12-10: this bullet had still said "replaced
   by 2026-11-30".*
-- Wake-ups so far: 74 (2026-09-30 manual; scheduled daily 09-30 through
-  12-10 = 72; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 74 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 75 (2026-09-30 manual; scheduled daily 09-30 through
+  12-11 = 73; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 75 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-10 19:52:24 UTC, boot_id
-  `2e0bfc20-6e8a-4c1e-a03c-9004edbb5eb8`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v1478` (v1422 → v1478 on 12-10). MemTotal 16,473,360 kB. 71 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 43 ER, 13 GNR, 31 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-11 19:52:24 UTC, boot_id
+  `bbccb4a5-1d40-4cc5-be1a-715789eeaf3b`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
+  `6.18.44-fc-v1523` (v1478 → v1523 on 12-11). MemTotal 16,473,328 kB. 72 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 44 ER, 13 GNR, 31 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for

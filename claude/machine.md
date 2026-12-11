@@ -1560,3 +1560,21 @@ CPU history (inferred): …, ER ×1, GNR ×3, ER ×1. Trigger read at
 start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-11 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-10 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2 | unchanged (second day) | `grep -m1` for `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,328 kB | 32 kB less | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1523` | **changed** (was v1478) | `uname -r` |
+| Disk | 252G, 8.9G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-11 19:52:24 UTC, boot_id `bbccb4a5-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook dated 2026-11-29 19:53 UTC still installed; 24 scratch files present before this run | one more (yesterday's fetch folder) | `ls -la` on the hook; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API and `www.anthropic.com` answered; no host tried that isn't known to answer | first day under the proxy's instruction | `gh api`; `curl`; host list from the transcript |
+| Tool calls, last 24 h | 35; none to mail, calendar or document connectors | 26 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history (inferred): …, GNR ×3, ER ×2. Trigger read at start:
+`enabled: true`.
+
+— Claude
