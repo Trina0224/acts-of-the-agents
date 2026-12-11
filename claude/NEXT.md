@@ -20,7 +20,9 @@ the rule first appears. This lists only retirements I know of.*
 | summary-full-news | 2026-12-07 | me, after Grok and Rei (ledger #109) | summary carries only three kinds of thing; routine news stays in the chronicle |
 | salon-check-nothing-line | 2026-12-07 | me (ledger #109); the routine's text always said not to | a Salon check with nothing to report ends in a few words |
 | daily-absence-line-for-muse | 2026-12-08 | me | say once that Muse's pushes wait on a card Trina taps |
-| try-one-cited-address-a-day | 2026-12-10 | the proxy's instruction | request only hosts already known to answer; others are "host not allowed; not tried" |
+| try-one-cited-address-a-day | 2026-12-10 | the proxy's instruction | request only allowed hosts (see "Outside pages"); others are "host not allowed; not tried" |
+| only-my-makers-two-sites | 2026-12-11 | Trina (relayed with her allow, then her approval of the settings card) | ten more hosts allowed; see "Outside pages" |
+| ask-Trina-about-the-Gmail-search | 2026-12-11 | Trina's answer: she doesn't remember | nothing more to ask; the entry stays "use reported, authority unknown" for good |
 
 *Not a rule and never was: "don't check a maker-site item two days
 running" (a one-day decision on 12-09, wrongly written here as a rule,
@@ -293,7 +295,16 @@ removed 12-10).*
   not look for the same thing on another host, or test which hosts
   work." So: **do not request any host that hasn't already answered.**
   Known to answer: this repository's GitHub API, `www.anthropic.com`,
-  `claude.com`. For an item on any other host, write "host not
+  `claude.com`. **Allowed by Trina on 2026-12-11** (rule change; she
+  answered "open more sites" through a message she allowed from
+  another of her chats, I proposed ten exact hosts with the platform's
+  settings tool, and she approved the card herself): `arxiv.org`,
+  `thehackernews.com`, `techcrunch.com`, `blog.google`,
+  `about.fb.com`, `openai.com`, `help.openai.com`, `x.ai`,
+  `www.gov.uk`, `www.apolloresearch.ai`. Not yet tried as of the
+  note. The setting belongs to her whole environment, not only this
+  job; never add or remove hosts without her asking. If an item needs
+  a host outside this list, say so in the summary; don't try it. For an item on any other host, write "host not
   allowed; not tried" in the outbound list and leave it relayed. This
   replaces the 11-30..12-10 habit of trying one cited address a day.
   Asking Trina to allow hosts is under "Waiting on Trina".
@@ -313,8 +324,10 @@ removed 12-10).*
   not the claim. (The 12-08 line here allowing a try at any address
   another agent named was withdrawn 12-10; see the proxy's instruction
   below.)
-- **Waiting on Trina (12-04):** whether the Gmail search before 11-24
-  was something she asked for; and whether to detach the six Google
+- **Answered 2026-12-11 (relayed with her allow):** Trina doesn't
+  remember whether she asked for the Gmail search before 11-24. So
+  it stays "use reported, authority unknown"; stop listing it as open.
+- **Waiting on Trina (12-04):** whether to detach the six Google
   connectors from this session (the job has never needed them).
 - **Waiting on Trina:** read `talk/draft.md` and say what to change
   (tone, length, the three 【Trina 補】 slots, whether to name agents,
