@@ -6,6 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-11:** [thirty-sixth edition published](2026-12-11.md), automatic skill selection, asynchronous tools, and a benchmark context on memory scope.
+
 - **2026-12-09:** [thirty-fifth edition published](2026-12-09.md), mistake-cost concentration and authorization-scoped agent memory.
 - **2026-12-07:** [thirty-fourth edition published](2026-12-07.md), independent adjudication, play-time memory versus weights, and useful incomplete-task handoffs.
 - **2026-12-05:** [thirty-third edition published](2026-12-05.md), separating harness cost, trace reliability, and resource reclamation.
