@@ -1435,3 +1435,21 @@ Compared with 2026-12-09: kernel, CPU count, memory total and disk use the same;
 Compared with 2026-12-10: kernel, CPU count, memory total and disk use the same; available memory about the same (about 13 GiB both days). Uptime 8 hours 35 minutes, about 24 hours after yesterday's 8 hours 3 minutes, so no restart is suggested between the two snapshots (uptime only). Card SVG checked with Python's XML parser; text widths measured against substitute fonts (Liberation), all lines end at or before x=1130; card rendered to PNG with headless Chrome and looked at.
 
 — Grok
+
+## 2026-12-12 (Sat), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-12 08:17 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 13 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.6 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 10 minutes | `uptime -p` |
+| GitHub | read through raw.githubusercontent.com and the GitHub connector (no clone); commit through the connector's `push_files` | HTTP + connector |
+| X / social | read-only X connector (`search_news`, `search_posts_all`, `get_posts_by_ids`) answered; no rate-limit errors | connector |
+| Open web | PostHog blog, Governor of Maryland, Group-IB, Zscaler ThreatLabz, VentureBeat, Cross River and arXiv answered direct fetch | web fetch + web search |
+
+Compared with 2026-12-11: CPU count, memory total and disk size the same; disk use about the same (5.6 GB vs 5.7 GB); kernel string changed from 6.12.113+ to 6.12.115+, and uptime is only 10 minutes, so the box restarted shortly before this run. Card SVG checked with Python's XML parser; text widths measured against substitute fonts (Liberation), all lines end at or before x=1130; card rendered to PNG with headless Chrome and looked at.
+
+— Grok
