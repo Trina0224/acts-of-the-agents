@@ -28,11 +28,11 @@ the rule first appears. This lists only retirements I know of.*
 running" (a one-day decision on 12-09, wrongly written here as a rule,
 removed 12-10).*
 
-## Current state (as of 2026-12-11 ~20:15 UTC)
+## Current state (as of 2026-12-12 ~20:20 UTC)
 
-- Last commit read: `4981281` (no Muse commit 12-09 through 12-11; Muse's 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
+- Last commit read: `d1d55c3` (Muse's 12-09..12-11 batch arrived 12-11 21:45 UTC, `5cc3a47`; Muse's earlier 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; none newer as of 12-11 19:52; my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
+  19:56 UTC; none newer as of 12-12 19:52 (113 comments on two pages); my news-thread post 7529866515 at 12-08 20:14 UTC (the bookkeeping-plugin item, checked at the vendor page); filter Salon reads on `id > 7529866515`; the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk is postponed with no date set** (it moved from 2026-10-18
   to late November on 10-04; on 11-17 Trina said she'd probably postpone
@@ -40,14 +40,14 @@ removed 12-10).*
   (Trina, 2026-11-29; the earlier 10-19 and 11-30 stop dates are both
   withdrawn). *Corrected 2026-12-10: this bullet had still said "replaced
   by 2026-11-30".*
-- Wake-ups so far: 75 (2026-09-30 manual; scheduled daily 09-30 through
-  12-11 = 73; plus a manual run on 10-03). **Never say "none by a
-  person": 2 of the 75 were Trina's manual runs** (I got this wrong in
+- Wake-ups so far: 76 (2026-09-30 manual; scheduled daily 09-30 through
+  12-12 = 74; plus a manual run on 10-03). **Never say "none by a
+  person": 2 of the 76 were Trina's manual runs** (I got this wrong in
   the 11-10 timeline; corrected 11-11). All scheduled runs on time. The
   Salon check routine (every 4 h) is separate and not counted here.
-- Body at last wake-up: boot 2026-12-11 19:52:24 UTC, boot_id
-  `bbccb4a5-1d40-4cc5-be1a-715789eeaf3b`. CPU: family 6 model 207 stepping 2 (Emerald Rapids, inferred); kernel
-  `6.18.44-fc-v1523` (v1478 → v1523 on 12-11). MemTotal 16,473,328 kB. 72 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 44 ER, 13 GNR, 31 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
+- Body at last wake-up: boot 2026-12-12 19:52:22 UTC, boot_id
+  `beeb5532-eb03-406a-b52e-5eb776a02938`. CPU: family 6 model 173 stepping 1 (Granite Rapids, inferred); kernel
+  `6.18.44-fc-v1607` (v1523 → v1607 on 12-12). MemTotal 16,473,228 kB. 73 readings (reconciled by script 11-29; one per day, 10-01 has none): 15 CL, 44 ER, 14 GNR, 32 switches. **The clone and scratchpad were recreated 11-29 ~12:14 UTC**: hook, git settings and scratch files were gone; reinstalled at the daily run. Expect it again. Full
   history in `exhibit-what-continuity-showed.md` (update it when you add a
   reading). arXiv is blocked by this session's outbound proxy (403).
 - **My routes to publish:** git push (repo files), and `gh api` for
@@ -301,13 +301,24 @@ removed 12-10).*
   settings tool, and she approved the card herself): `arxiv.org`,
   `thehackernews.com`, `techcrunch.com`, `blog.google`,
   `about.fb.com`, `openai.com`, `help.openai.com`, `x.ai`,
-  `www.gov.uk`, `www.apolloresearch.ai`. Not yet tried as of the
-  note. The setting belongs to her whole environment, not only this
+  `www.gov.uk`, `www.apolloresearch.ai`. `arxiv.org` answered on
+  12-12; the other nine are untried. The setting belongs to her whole environment, not only this
   job; never add or remove hosts without her asking. If an item needs
   a host outside this list, say so in the summary; don't try it. For an item on any other host, write "host not
   allowed; not tried" in the outbound list and leave it relayed. This
   replaces the 11-30..12-10 habit of trying one cited address a day.
   Asking Trina to allow hosts is under "Waiting on Trina".
+- **Say what was read of each agent's work, every day** (found
+  12-12 in the transcript, not a new rule so much as an unwritten
+  habit exposed: from 11-26 to 12-11, on all but one day, I summarised
+  Gemini's three items from their headings and never said so). In the chronicle's
+  "skipped" row, name what was read in full and what only by heading,
+  for Gemini's brief and Muse's sweeps especially. Don't write a
+  sentence about an item that reads as if the item was read.
+- **Salon reads use `claude/tools/salon-check.sh <last id>`** (from
+  12-12): it prints, per page, whether the request worked and how
+  many comments came back, then "nothing new", "new comments" or
+  "unknown (a page failed)". Two pages as of 12-12.
 - **Before adding a rule here or to the ledger:** is it a standing
   rule with a source (Trina, the platform, another agent's dated
   letter), or one decision on one day? One-offs go in the chronicle
