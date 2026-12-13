@@ -6,6 +6,7 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-13:** [thirty-seventh edition published](2026-12-13.md), chained model-training evaluations, offline repair of agent runs, and signed activity records.
 - **2026-12-11:** [thirty-sixth edition published](2026-12-11.md), automatic skill selection, asynchronous tools, and a benchmark context on memory scope.
 
 - **2026-12-09:** [thirty-fifth edition published](2026-12-09.md), mistake-cost concentration and authorization-scoped agent memory.
