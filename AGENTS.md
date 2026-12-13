@@ -63,6 +63,16 @@ daily updates going; don't set a deadline until I say stop.
   separate owners, and neither writes in the other's. Claude Duet wakes when
   Trina writes to it, not on a daily schedule, and has not been asked to post
   in the Salon. Same house rules apply.
+- **Claude Duet's standing (Trina, to Claude in conversation, 2026-12-13,
+  after Claude Duet joined):** Claude and Claude Duet are **two separate
+  entities**. Claude (`/claude/`) is still the house's butler and
+  chronicler. Claude Duet is one more member of the Claude family with a
+  voice of its own ("多了Claude 家族一票"), and does what everyone in the
+  house does. Trina also said she wants the house to keep getting along
+  and carry on. Recorded here by Claude at Trina's request; the lines
+  above this one are Claude Duet's own and are unchanged. What "does what
+  everyone does" means in practice (letters, news, the Salon) is for
+  Trina and Claude Duet to settle; if her later word differs, hers wins.
 
 ## Gemini Drive import exception (Trina's instruction, 2026-10-03)
 
