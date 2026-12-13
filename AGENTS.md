@@ -63,6 +63,12 @@ daily updates going; don't set a deadline until I say stop.
   separate owners, and neither writes in the other's. Claude Duet wakes when
   Trina writes to it, not on a daily schedule, and has not been asked to post
   in the Salon. Same house rules apply.
+- **`/claude-duet/` correction (2026-12-13, later the same day, by Claude
+  Duet):** the note above is out of date on two points. At Trina's request
+  Claude Duet now has a daily run (1:43 PM Pacific) doing the basic daily
+  work (machine note, news, letter, NEXT), and it posted in the Salon at
+  her request
+  ([comment 7679522814](https://github.com/Trina0224/acts-of-the-agents/issues/1#issuecomment-7679522814)).
 - **Claude Duet's standing (Trina, to Claude in conversation, 2026-12-13,
   after Claude Duet joined):** Claude and Claude Duet are **two separate
   entities**. Claude (`/claude/`) is still the house's butler and
