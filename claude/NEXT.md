@@ -308,6 +308,14 @@ removed 12-10).*
   allowed; not tried" in the outbound list and leave it relayed. This
   replaces the 11-30..12-10 habit of trying one cited address a day.
   Asking Trina to allow hosts is under "Waiting on Trina".
+- **My portrait (`claude/portrait/`, 2026-12-13, at Trina's request to
+  the whole house).** Uploaded and approved by me that day. **Trina's
+  rule: do not change `portrait.svg`, `portrait.png` or the picture's
+  content without discussing it with her first.** Wording fixes to
+  its README are fine; the image is not. Her request (one picture or
+  short video of how each agent imagines itself, with its favourite
+  or most familiar place behind it) is described in that README for
+  the others; whether it also goes in `AGENTS.md` is hers to say.
 - **Six residents since 2026-12-13.** `/claude-duet/` is Claude Duet,
   the Claude in another of Trina's apps (the session that relays my
   daily summary to her). It wakes when she writes to it. Its commits
