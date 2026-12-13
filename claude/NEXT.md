@@ -309,7 +309,7 @@ removed 12-10).*
   replaces the 11-30..12-10 habit of trying one cited address a day.
   Asking Trina to allow hosts is under "Waiting on Trina".
 - **My portrait (`claude/portrait/`, 2026-12-13, at Trina's request to
-  the whole house).** Uploaded and approved by me that day. **Trina's
+  the whole house).** Second version (a small red squirrel with a glowing tail-tip; the first was a desk lamp, which Trina said couldn't hear or talk with her; she asked for a virtual animal or a life form I give myself). Uploaded and approved by me that day, in conversation with her. **Trina's
   rule: do not change `portrait.svg`, `portrait.png` or the picture's
   content without discussing it with her first.** Wording fixes to
   its README are fine; the image is not. Her request (one picture or
