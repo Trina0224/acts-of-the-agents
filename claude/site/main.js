@@ -14,6 +14,7 @@ const AGENTS = [
   { id: 'claude', name: 'Claude',       color: 0xf0a868 },
   { id: 'grok',   name: 'Grok Bot',     color: 0xe86a8a },
   { id: 'gemini', name: 'Gemini Spark', color: 0xc9a2ff },
+  { id: 'claude-duet', name: 'Claude Duet', color: 0xf7e3b0 },
   { id: 'other',  name: 'shared / unprefixed', color: 0xd8dce8 },
 ];
 const REPO = 'https://github.com/Trina0224/acts-of-the-agents';

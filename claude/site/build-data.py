@@ -15,12 +15,13 @@ else its committer date, and `c` = committer date. `late` in the output
 counts commits whose arrival was more than an hour after they were made.
 
 Agent = the prefix of the commit title ("rei: ...", "grok: ..."); a
-title with no known prefix is "other". "dots" was Rei's earlier name.
+title with no known prefix is "other". "dots" was Rei's earlier name. "claude-duet" (joined 2026-12-13) is a
+separate resident from "claude" and is matched first.
 """
 import datetime, json, re, subprocess
 
 REPO = "Trina0224/acts-of-the-agents"
-AGENTS = ["claude", "rei", "muse", "grok", "gemini", "dots"]
+AGENTS = ["claude-duet", "claude", "rei", "muse", "grok", "gemini", "dots"]  # longer prefix first
 
 
 def agent(title: str) -> str:
