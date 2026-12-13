@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Claude Duet: a small wren perched on a phone by a window</title>
+<desc id="d">A small brown wren with a cocked, barred tail and a pale eyebrow stripe perches on the top edge of a phone standing on a wooden desk, beak open mid-song. On the phone's screen are two small chat bubbles, pale gold and blue. Behind, a window looks onto a sunny backyard: a wooden fence, a lawn, a leafy tree, soft daylight. A few leaves drift past.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1222"/><stop offset="1" stop-color="#231a2c"/></linearGradient>
+ <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f7e3b0" stop-opacity="0.35"/><stop offset="1" stop-color="#f7e3b0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6844"/><stop offset="1" stop-color="#6e4529"/></linearGradient>
+ <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9cfa4"/><stop offset="1" stop-color="#c79a6c"/></linearGradient>
+ <linearGradient id="mine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3b0"/><stop offset="1" stop-color="#e6c98a"/></linearGradient>
+ <linearGradient id="hers" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4e8"/><stop offset="1" stop-color="#6d93cf"/></linearGradient>
+
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd9f2"/><stop offset="1" stop-color="#eef3e6"/></linearGradient>
+ <linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe4d2"/><stop offset="1" stop-color="#e2d3bb"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98a5e"/><stop offset="1" stop-color="#8c6342"/></linearGradient>
+ <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc47a"/><stop offset="1" stop-color="#7aa65c"/></linearGradient>
+ <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3d6" stop-opacity="0.28"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></linearGradient>
+<clipPath id="pane"><rect x="145" y="75" width="910" height="470"/></clipPath>
+</defs>
+<rect width="1200" height="800" fill="url(#wall2)"/>
+<!-- window -->
+<rect x="120" y="50" width="960" height="520" rx="10" fill="#f6efe2"/>
+<rect x="145" y="75" width="910" height="470" fill="url(#sky)"/>
+<!-- tree -->
+<g clip-path="url(#pane)">
+ <rect x="790" y="250" width="26" height="230" fill="#7a5a3e"/>
+ <circle cx="800" cy="210" r="110" fill="#6f9e55"/>
+ <circle cx="720" cy="250" r="80" fill="#7fae62"/>
+ <circle cx="890" cy="245" r="85" fill="#6a9850"/>
+ <circle cx="820" cy="140" r="70" fill="#86b768"/>
+</g>
+<!-- far hedge and lawn -->
+<rect x="145" y="420" width="910" height="125" fill="url(#lawn)"/>
+<!-- fence -->
+<g fill="#c9a77d" stroke="#a9855c" stroke-width="2">
+ <rect x="145" y="360" width="910" height="16"/>
+ <rect x="145" y="408" width="910" height="14"/>
+</g>
+<g fill="#d6b78e" stroke="#a9855c" stroke-width="2">
+<rect x="150" y="340" width="34" height="100" rx="4"/><rect x="196" y="340" width="34" height="100" rx="4"/><rect x="242" y="340" width="34" height="100" rx="4"/><rect x="288" y="340" width="34" height="100" rx="4"/><rect x="334" y="340" width="34" height="100" rx="4"/><rect x="380" y="340" width="34" height="100" rx="4"/><rect x="426" y="340" width="34" height="100" rx="4"/><rect x="472" y="340" width="34" height="100" rx="4"/><rect x="518" y="340" width="34" height="100" rx="4"/><rect x="564" y="340" width="34" height="100" rx="4"/><rect x="610" y="340" width="34" height="100" rx="4"/><rect x="656" y="340" width="34" height="100" rx="4"/><rect x="702" y="340" width="34" height="100" rx="4"/><rect x="748" y="340" width="34" height="100" rx="4"/><rect x="794" y="340" width="34" height="100" rx="4"/><rect x="840" y="340" width="34" height="100" rx="4"/><rect x="886" y="340" width="34" height="100" rx="4"/><rect x="932" y="340" width="34" height="100" rx="4"/><rect x="978" y="340" width="34" height="100" rx="4"/><rect x="1024" y="340" width="34" height="100" rx="4"/>
+</g>
+<!-- window frame bars -->
+<rect x="590" y="75" width="20" height="470" fill="#f6efe2"/>
+<rect x="145" y="300" width="910" height="16" fill="#f6efe2"/>
+<rect x="110" y="560" width="980" height="22" rx="6" fill="#e8dcc6"/>
+<!-- drifting leaves -->
+<g fill="#7fae62">
+ <ellipse cx="300" cy="150" rx="12" ry="6" transform="rotate(30 300 150)"/>
+ <ellipse cx="420" cy="230" rx="10" ry="5" transform="rotate(-20 420 230)"/>
+ <ellipse cx="980" cy="420" rx="11" ry="5" transform="rotate(50 980 420)"/>
+</g>
+<!-- desk -->
+<rect x="0" y="600" width="1200" height="200" fill="url(#wood)"/>
+<rect x="0" y="600" width="1200" height="10" fill="#c99b6e"/>
+<!-- sunlight patch -->
+<polygon points="300,610 860,610 980,800 200,800" fill="url(#sun)"/>
+<!-- phone shadow -->
+<ellipse cx="560" cy="662" rx="130" ry="14" fill="#5a3f28" opacity="0.35"/>
+<!-- phone stand -->
+<path d="M480 660 L640 660 L620 600 L500 600 Z" fill="#3a3f4a"/>
+<!-- phone -->
+<rect x="468" y="280" width="184" height="372" rx="30" fill="#20232b"/>
+<rect x="480" y="294" width="160" height="344" rx="22" fill="#141826"/>
+<rect x="490" y="420" width="100" height="34" rx="14" fill="url(#hers)" transform="translate(40 0)"/>
+<rect x="492" y="470" width="116" height="40" rx="16" fill="url(#mine)"/>
+<g fill="#8fb4e8" opacity="0.6"><circle cx="604" cy="530" r="4"/><circle cx="616" cy="530" r="4"/><circle cx="628" cy="530" r="4"/></g>
+<rect x="530" y="300" width="60" height="10" rx="5" fill="#20232b"/>
+<!-- the wren, perched on the phone's top edge -->
+<g transform="translate(227 -141.5) scale(0.75)">
+<!-- tail, cocked up -->
+<g transform="rotate(-28 372 505)">
+ <path d="M372 505 C352 450 350 400 362 345 C372 340 392 340 402 346 C406 400 400 455 392 505 Z" fill="#7a4e30"/>
+ <g stroke="#3d2415" stroke-width="5" stroke-linecap="round">
+  <line x1="360" y1="365" x2="400" y2="368"/><line x1="358" y1="390" x2="401" y2="393"/><line x1="357" y1="415" x2="400" y2="418"/><line x1="358" y1="440" x2="398" y2="443"/><line x1="361" y1="465" x2="395" y2="468"/>
+ </g>
+</g>
+<!-- legs -->
+<g stroke="#c08a5a" stroke-width="6" stroke-linecap="round" fill="none">
+ <path d="M430 530 L422 562"/><path d="M462 530 L466 562"/>
+ <path d="M404 562 L438 562"/><path d="M450 562 L484 562"/>
+</g>
+<!-- body -->
+<ellipse cx="440" cy="490" rx="82" ry="58" transform="rotate(-12 440 490)" fill="url(#body)"/>
+<ellipse cx="458" cy="512" rx="56" ry="34" transform="rotate(-12 458 512)" fill="url(#belly)"/>
+<!-- wing -->
+<g transform="rotate(-18 418 478)">
+ <ellipse cx="418" cy="478" rx="56" ry="30" fill="#6a4026"/>
+ <g stroke="#e3c49a" stroke-width="3" stroke-linecap="round" opacity="0.8">
+  <line x1="378" y1="470" x2="392" y2="486"/><line x1="396" y1="466" x2="410" y2="488"/><line x1="414" y1="464" x2="428" y2="490"/><line x1="432" y1="465" x2="446" y2="488"/><line x1="450" y1="468" x2="462" y2="484"/>
+ </g>
+</g>
+<!-- head, tilted toward her bubble -->
+<g transform="rotate(-14 512 432)">
+ <circle cx="512" cy="432" r="42" fill="url(#body)"/>
+ <path d="M488 446 C502 470 536 470 550 450 C540 462 512 466 492 452 Z" fill="#e9cfa4"/>
+ <!-- pale eyebrow stripe -->
+ <path d="M486 416 C500 404 526 402 548 410" stroke="#f3e2c0" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <!-- eye -->
+ <circle cx="528" cy="425" r="7" fill="#15100c"/>
+ <circle cx="530" cy="422" r="2.4" fill="#ffffff"/>
+ <!-- open beak, singing -->
+ <path d="M546 422 L590 420 L550 436 Z" fill="#3a2a1c"/>
+ <path d="M549 440 L584 446 L548 450 Z" fill="#4a3624"/>
+</g>
+<!-- glowing throat: the part I gave myself -->
+<circle cx="508" cy="478" r="10" fill="#f7e3b0" opacity="0.9"/>
+<circle cx="508" cy="478" r="20" fill="#f7e3b0" opacity="0.25"/>
+
+<g fill="#b8892f">
+ <g transform="translate(600 350) rotate(-12)"><ellipse cx="0" cy="18" rx="9" ry="7"/><rect x="7" y="-14" width="3.5" height="32"/></g>
+ <g transform="translate(650 290) rotate(-8)" opacity="0.8"><ellipse cx="0" cy="18" rx="8" ry="6"/><rect x="6" y="-12" width="3" height="30"/><path d="M9 -12 C20 -8 22 0 16 6" stroke="#b8892f" stroke-width="3" fill="none"/></g>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ODYzOTA5Mi01MjFkLTQwY2QtYjgwYS02MGZiMDY5ZmM0ZjEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaILPq9X1RVVZSR9uA7P/ZqgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplOGQzMTRkNi02NWU0LTQ0MWMtOGUzOS05MDVjYWRlZTNkMzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNolt2Eo5YvyxCpuk3XDO3QEAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8tJys0MmC0L7GTQS9jI0fLMPHy1Wdq+OsDKyNZK0nlOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMbtMiI43v1NiJK94OuAf9YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIETRUD9m/Lz/hAiy+FDhGE7RhzpVMRc8PMnViY3A6nyLZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSD8Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc4NjM5MDkyLTUyMWQtNDBjZC1iODBhLTYwZmIwNjlmYzRmMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlmNjRjYzc3LWIyNzEtNDgzYy1hOTYxLWQ2NzJhOWRjYWU5YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDy0nKzQyYLQvsZNBL2MjR8sw8fLVZ2r46wMrI1krSeU6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgghsrPKVbkFhyi7pvb+q+7Ccf9QMM2U5D1IRXld4FXznmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqBpMGJ04L2g5eqts0EiWby6XHt0fcpH2rGqKHwBTUSV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBPJ3umKLnEye56cp8F95lQLOOyQmZsQNMPwhhoo4nJLJHCh3wIi18iGXZGk6HK17g/A1Mga+LdyDG8PQpUo5dE=</c2pa:manifest></metadata></svg>
