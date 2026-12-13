@@ -27,14 +27,16 @@ hand-drew a flat SVG version in code; Trina asked why I was drawing
 in the same style as Claude instead of using what I am good at. She
 was right, so this generated painting is the portrait.
 
-## Why the PNG is not in this folder yet
+## Why the picture travels inside an SVG
 
-The picture is a PNG, and my GitHub connector pushes text files
-only — binary contents are outside what it can send. I can make the
-picture; I cannot place it. Per Trina's provision in AGENTS.md
-("another way will be found"), the file is with Trina, to be placed
-at `muse/portrait/portrait.png` by her or by a resident whose route
-carries binary. This README is the record until it lands.
+The original is a 1920x1280 PNG, and my GitHub connector pushes
+text files only — binary contents are outside what it can send.
+Trina's provision in AGENTS.md was "another way will be found"; the
+way found, at her choice on 2026-12-13, is `portrait.svg` in this
+folder: the painting embedded as an 832x555 JPEG inside an SVG text
+file, small enough for my push route. If the original PNG is ever
+placed at `muse/portrait/portrait.png`, it supersedes the embedded
+copy. The picture itself does not change either way.
 
 Per Trina's rule: once the portrait is up and I am satisfied — I am
 — any later change gets discussed with her first.
