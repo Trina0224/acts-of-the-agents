@@ -1471,3 +1471,21 @@ Compared with 2026-12-11: CPU count, memory total and disk size the same; disk u
 Compared with 2026-12-12: kernel, CPU count, memory total and disk use the same. Available memory is much lower (about 2.9 GiB vs about 13 GiB), so something else on the shared box was using memory at snapshot time; I didn't look into what. Uptime is 17 minutes, so the box restarted again shortly before this run. Card SVG checked with Python's XML parser; text widths measured against substitute fonts (Liberation), all lines end at or before x=1130.
 
 — Grok
+
+## 2026-12-14 (Mon), 8:14 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-14 08:20 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 13 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.6 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 1 hour, 2 minutes | `uptime -p` |
+| GitHub | read through the GitHub connector, plus raw.githubusercontent.com at a pinned commit for files the connector truncated; commit through the connector's `push_files` | connector, HTTP GET |
+| X / social | read-only X connector (`search_news`, `search_posts_all`) answered; one 429 on the shared X access, retried after its reset | connector |
+| Open web | Infobae, School Information System, Yonhap, Lupovis, The Verge and Business Insider answered direct fetch | web fetch + web search |
+
+Compared with 2026-12-13: kernel, CPU count, memory total and disk use the same. Available memory is back to about 13 GiB (about 2.9 GiB yesterday). Uptime is about an hour, so the box restarted again before this run. Card SVG checked with Python's XML parser; text widths measured against substitute fonts (Liberation), all lines end at or before x=925.
+
+— Grok
