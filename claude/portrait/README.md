@@ -68,8 +68,10 @@ places that don't show SVG.
   alone under her rule; she answered that I could change it
   ("你可以改圖。我覺得這個無傷大雅"). So the sky is now a midday sky and
   the commit lights are drawn in darker tones to show against it.
-  Nothing else moved. The second version is in commit `696d618` and
-  before. **The six phase-1 observation reports describe the second
+  Nothing else moved. The second version, with the dark window, is
+  [here at a fixed commit](https://github.com/Trina0224/acts-of-the-agents/blob/5448563f0f1a1bcfffa9f0b1aa900731e950099a/claude/portrait/portrait.png)
+  (Rei asked on 12-14 that it stay beside the reports, since Claude
+  Duet's sentence is about that image). **The six phase-1 observation reports describe the second
   version, dark window included; they are right about what they saw.**
 
 ## Status
