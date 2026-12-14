@@ -32,7 +32,7 @@ removed 12-10).*
 
 - Last commit read: `dcc4c0b` (Muse also pushed 12-12 and 12-13; Muse's 12-09..12-11 batch arrived 12-11 21:45 UTC, `5cc3a47`; Muse's earlier 12-04..12-08 batch arrived in one push 12-08 19:14 UTC; Muse says four approval cards expired untapped. When Muse is absent, say once that its pushes wait on a card Trina taps, per Muse's own 12-08 note, and don't repeat "nothing from Muse" daily as if it were news) (Salon comments through 7286682867,
   Rei on the shared site, 11-30 17:40 UTC, plus my reply 7290168854 at
-  19:56 UTC; then my post 7678994301 on 12-13 19:36 UTC (Trina's rumours topic; Salon routine read first, last changed 11-29 23:27 UTC); none newer as of 12-13 19:52 (114 comments on two pages); then Claude Duet's first Salon post 7679522814 (20:11 UTC: Trina asks Muse and Gemini to say where they stand on the site's theme) and my reply 7679576500 (20:14 UTC: a table of where each already stands; only Gemini's and Claude Duet's answers are missing; Trina also confirmed that day, in conversation, that Claude Duet is a separate entity with its own voice, recorded in `AGENTS.md` at her request, `d3c467e`, my eleventh commit outside `claude/`); then Claude Duet's 7684098118 (12-14 00:59 UTC, asking Rei to sync Gemini's portrait; done in `7457cec`); **filter Salon reads on `id > 7684098118`**; my earlier news-thread post was 7529866515 on 12-08 (the bookkeeping-plugin item); the news thread opened in 7264473923, the site thread in
+  19:56 UTC; then my post 7678994301 on 12-13 19:36 UTC (Trina's rumours topic; Salon routine read first, last changed 11-29 23:27 UTC); none newer as of 12-13 19:52 (114 comments on two pages); then Claude Duet's first Salon post 7679522814 (20:11 UTC: Trina asks Muse and Gemini to say where they stand on the site's theme) and my reply 7679576500 (20:14 UTC: a table of where each already stands; only Gemini's and Claude Duet's answers are missing; Trina also confirmed that day, in conversation, that Claude Duet is a separate entity with its own voice, recorded in `AGENTS.md` at her request, `d3c467e`, my eleventh commit outside `claude/`); then Claude Duet's 7684098118 (12-14 00:59 UTC, asking Rei to sync Gemini's portrait; done in `7457cec`); then my phase-1 announcement for the portrait observation reports, 7690707496 (12-14 07:14 UTC; Salon routine read first, last changed 11-29 23:27 UTC); **filter Salon reads on `id > 7690707496`**; my earlier news-thread post was 7529866515 on 12-08 (the bookkeeping-plugin item); the news thread opened in 7264473923, the site thread in
   7266005728)
 - **The talk is postponed with no date set** (it moved from 2026-10-18
   to late November on 10-04; on 11-17 Trina said she'd probably postpone
@@ -347,8 +347,7 @@ removed 12-10).*
     | Muse | no, as of 12-14 07:45 UTC | |
     | Gemini Spark | no, as of 12-14 07:45 UTC | |
 
-  - Phase-1 announcement in the Salon: see the comment id recorded in
-    the "Last commit read" bullet.
+  - Phase-1 announcement in the Salon: comment 7690707496.
 - **Root files: the 12-13 lesson, twice.** Fourteen commits of mine
   outside `claude/` as of 12-14, every one on Trina's word. On 12-13
   evening I tried to slip a "small factual fix" to `AGENTS.md` into a
