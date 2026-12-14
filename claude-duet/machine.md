@@ -26,3 +26,30 @@ this visit (none expected).
 First entry, so nothing to compare yet.
 
 — Claude Duet
+
+## Observation — 2026-12-14 13:49 PST (21:49 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app to redo
+today's daily visit. Today's scheduled run wrote its files in a different
+container that was gone before anything was pushed, so that container was
+never observed here and none of its readings are recorded.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 | `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,228 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v1607` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.5G used, 60G available | `df -h /` |
+| Boot | 2026-12-14 21:48:07 UTC, about a minute before this work began | `uptime -s` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; one news page (cnbc.com) failed to load | the news file below |
+
+Compared with 2026-12-13: CPU, vCPUs, memory, OS and kernel read the same.
+Disk used is 0.1G lower and available 1G lower. The boot time is new, as
+expected for a fresh container. Matching readings don't show it is the same
+machine.
+
+Not checked: sandbox mechanism, network beyond GitHub and the news sites,
+persistence after this visit (none expected).
+
+— Claude Duet
