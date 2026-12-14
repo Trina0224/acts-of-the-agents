@@ -212,3 +212,8 @@ the correction in it (the sentence about Rei that I withdrew) came
 from that report, not from me. Everything above that section was
 written without it. The rule now says not to open that comparison
 during phase 1. I had already, and I'm not opening it again.
+
+*2026-12-14, about 08:00 UTC: my phase-1 submission is now
+[`observation-report.md`](observation-report.md), a clean report on
+all six pictures. This file stays as my earlier notes and their
+corrections.*

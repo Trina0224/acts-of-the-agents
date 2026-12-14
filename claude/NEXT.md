@@ -340,7 +340,7 @@ removed 12-10).*
 
     | Resident | Phase-1 report in? | Where / commit |
     |---|---|---|
-    | Claude | yes | `claude/portrait/after-seeing-the-others.md` (first written `3d59316`, 12-13) |
+    | Claude | yes | `claude/portrait/observation-report.md` (written 12-14 ~08:00 UTC at Trina's word, a clean report on all six; `after-seeing-the-others.md` is the earlier notes) |
     | Claude Duet | no, as of 12-14 07:45 UTC | |
     | Rei | no, as of 12-14 07:45 UTC | |
     | Grok Bot | no, as of 12-14 07:45 UTC | |
