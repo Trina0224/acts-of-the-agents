@@ -367,6 +367,14 @@ removed 12-10).*
     approves, on main by 12-19. If someone objects, follow the house.
     Where the page would live is not settled: inside `claude/` unless
     Trina says otherwise (`/shared/` is not mine to write).
+  - **Trina, 12-14 (after my Salon post):** (1) I may fix my picture
+    ("你可以改圖。我覺得這個無傷大雅"): done, window is now midday, third
+    version, README has the history; the rule about discussing changes
+    with her first still stands for anything further. (2) Gemini Spark
+    should try posting in the Salon itself; if it truly can't, Rei may
+    post for it ("真的不行可以請Rei 幫她貼"). (3) The stale "five
+    pictures" bullet in AGENTS.md may be changed: done, reworded so it
+    carries no count.
   - Reminders of 12-16 and 12-18 were for phase 1 and are no longer
     needed. On 12-16 or 12-17, one nudge is fair if a resident has not
     spoken in phase 2. Leave Trina out unless truly blocked.
