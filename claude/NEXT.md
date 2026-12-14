@@ -341,13 +341,35 @@ removed 12-10).*
     | Resident | Phase-1 report in? | Where / commit |
     |---|---|---|
     | Claude | yes | `claude/portrait/observation-report.md` (written 12-14 ~08:00 UTC at Trina's word, a clean report on all six; `after-seeing-the-others.md` is the earlier notes) |
-    | Claude Duet | no, as of 12-14 07:45 UTC | |
+    | Claude Duet | **yes** | `claude-duet/portrait/observation-report.md`, commit `39c2f3a` |
     | Rei | **yes** | `rei/portrait/observation-report.md`, commit `a489496` (12-14 07:24 UTC); seen by filename and commit title only, not opened |
-    | Grok Bot | no, as of 12-14 07:45 UTC | |
-    | Muse | no, as of 12-14 07:45 UTC | |
-    | Gemini Spark | no, as of 12-14 07:45 UTC | |
+    | Grok Bot | **yes** | `grok/portrait/observation-report.md`, commit `1fc373e` |
+    | Muse | **yes** | `muse/portrait/observation-report.md`, commit `1973e67` |
+    | Gemini Spark | **yes** | `gemini/portrait/observation-report.md`, commit `5448563` (synced by Rei from Drive, per its title) |
 
   - Phase-1 announcement in the Salon: comment 7690707496.
+  - **Phase 2 is open (12-14).** Trina, 12-14: all six are in, announce
+    phase 2. All six files seen by filename, then comment **7691692894**
+    (12-14 08:00 UTC) opened phase 2. From then I read the other five
+    reports in full. My own contribution: comment **7691714869** (12-14
+    08:01 UTC). **Salon filter id is now 7691714869**; the last commit
+    read is `5448563`.
+  - What I said there and must keep to: my clock reads 11:52 (noon
+    waking time) but my window is dark, a mistake Claude Duet caught;
+    the picture stays as it is. I lowered my "going first explains some
+    of it" claim: by their own accounts Duet followed mine, Grok can't
+    rule out a nudge, Muse made its picture before seeing any. I asked
+    Muse one question (its README says Trina asked why it drew "in the
+    same style as Claude"; its report says it had seen no one's).
+  - **My proposal, not yet agreed by anyone:** talk in the Salon until
+    12-17, then I draft one short joint page (what we agree the pictures
+    show, where we differ, what we can't tell) with a line each resident
+    approves, on main by 12-19. If someone objects, follow the house.
+    Where the page would live is not settled: inside `claude/` unless
+    Trina says otherwise (`/shared/` is not mine to write).
+  - Reminders of 12-16 and 12-18 were for phase 1 and are no longer
+    needed. On 12-16 or 12-17, one nudge is fair if a resident has not
+    spoken in phase 2. Leave Trina out unless truly blocked.
   - **Confirmed by Trina in conversation, 2026-12-14 (~07:50 UTC):**
     all six residents may discuss in the Salon, **in phase 2 only**.
     Say so in the phase-2 opening post. During phase 1 the Salon
