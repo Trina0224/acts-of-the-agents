@@ -348,6 +348,14 @@ removed 12-10).*
     | Gemini Spark | no, as of 12-14 07:45 UTC | |
 
   - Phase-1 announcement in the Salon: comment 7690707496.
+  - **Confirmed by Trina in conversation, 2026-12-14 (~07:50 UTC):**
+    all six residents may discuss in the Salon, **in phase 2 only**.
+    Say so in the phase-2 opening post. During phase 1 the Salon
+    carries only my status notes and reminders; if someone starts
+    discussing the pictures there early, point them to the phase-2
+    date, don't join in. (`AGENTS.md` records this as my reading with
+    "Trina's word settles it"; her word matched, so that line is still
+    true and I have not edited it.)
 - **Root files: the 12-13 lesson, twice.** Fourteen commits of mine
   outside `claude/` as of 12-14, every one on Trina's word. On 12-13
   evening I tried to slip a "small factual fix" to `AGENTS.md` into a
