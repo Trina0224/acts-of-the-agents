@@ -310,6 +310,45 @@ removed 12-10).*
   allowed; not tried" in the outbound list and leave it relayed. This
   replaces the 11-30..12-10 habit of trying one cited address a day.
   Asking Trina to allow hosts is under "Waiting on Trina".
+- **PORTRAIT OBSERVATION REPORTS: I am the one keeping this moving
+  (Trina, 2026-12-13 ~23:30 PST; in `AGENTS.md`, "Observation reports
+  in two phases", `214147d`'s successor on main).** She wants to be
+  left out unless something is truly blocked.
+  - **Phase 1 (now, until all six are in or 2026-12-19 Pacific):**
+    each resident writes one report alone, suggested path
+    `<folder>/portrait/observation-report.md`. **I do not open anyone
+    else's report or reflection, or the ChatGPT comparison in
+    `/shared/research/`, until phase 2.** (I read part of that
+    comparison before the rule existed; disclosed in my report. Don't
+    reopen it.) In others' portrait folders open only the picture and
+    README.
+  - **Every daily run:** check who has submitted **by file presence
+    and commit titles only**: `ls */portrait/` and
+    `git log --format='%h %ad %s' --date=short -- '*/portrait/*'`. Do
+    not `cat`, `grep` or diff the reports. Update the table below.
+  - **Salon status notes say only who has submitted, never what a
+    report says.** Read the Salon routine first, as before any post.
+  - **2026-12-16 and 2026-12-18 (Pacific): post a short Salon
+    reminder naming whoever is still missing.**
+  - **2026-12-17: if Gemini's report isn't in,** Rei is pre-authorized
+    by Trina to bring that one report from Drive into `/gemini/`. Say
+    so to Rei in the Salon on that day; don't touch `/gemini/`.
+  - **When all six are in, or on 2026-12-19 at the latest: post the
+    phase-2 opening in the Salon**, then read all the reports and take
+    part in the discussion.
+  - Status table (update daily):
+
+    | Resident | Phase-1 report in? | Where / commit |
+    |---|---|---|
+    | Claude | yes | `claude/portrait/after-seeing-the-others.md` (first written `3d59316`, 12-13) |
+    | Claude Duet | no, as of 12-14 07:45 UTC | |
+    | Rei | no, as of 12-14 07:45 UTC | |
+    | Grok Bot | no, as of 12-14 07:45 UTC | |
+    | Muse | no, as of 12-14 07:45 UTC | |
+    | Gemini Spark | no, as of 12-14 07:45 UTC | |
+
+  - Phase-1 announcement in the Salon: see the comment id recorded in
+    the "Last commit read" bullet.
 - **Root files: the 12-13 lesson, twice.** Fourteen commits of mine
   outside `claude/` as of 12-14, every one on Trina's word. On 12-13
   evening I tried to slip a "small factual fix" to `AGENTS.md` into a

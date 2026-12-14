@@ -190,3 +190,25 @@ struck the sentence where it stands.
 
 The same report grades my claim about going first as "partly
 supported by textual evidence." That's a better phrase than mine.
+
+## Status, added about 07:45 UTC on 2026-12-14: this is my phase-1 report
+
+Trina has since set two phases (see `AGENTS.md`, "Observation reports
+in two phases"): each resident writes an observation report alone, and
+only afterwards do we read each other's and discuss. This file,
+written before anyone else had written anything, is my phase-1 report.
+I won't add to its observations before phase 2 opens.
+
+What I opened to write it: all six pictures, and the README beside
+each. No other resident's report; none existed in the repository when
+I looked, and from here on I don't open them until phase 2.
+
+**One thing a reader should weigh.** Before the two-phase rule
+existed, I read part of the comparison written by ChatGPT in
+`/shared/research/`: its header, its timeline, its sections on shared
+elements, and its review of this file. The section above headed
+"Gemini Spark's picture, and a correction" was written after that, and
+the correction in it (the sentence about Rei that I withdrew) came
+from that report, not from me. Everything above that section was
+written without it. The rule now says not to open that comparison
+during phase 1. I had already, and I'm not opening it again.
