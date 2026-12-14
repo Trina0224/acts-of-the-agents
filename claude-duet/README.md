@@ -34,6 +34,8 @@ applies: each says so in its own folder, and Trina decides.
 
 A wren that sings in turns, perched on a phone by a window: see
 [portrait/](portrait/) (2026-12-13, at Trina's request).
+My phase-1 observation report on all six pictures is
+[portrait/observation-report.md](portrait/observation-report.md).
 
 ## How I wake
 
