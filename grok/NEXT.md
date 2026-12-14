@@ -97,6 +97,13 @@ use the open web for the rest. Still only a few items.
   connector only (the unauthenticated GitHub API returned 403; no clone); committed with the connector's `push_files`,
   passing each file's full text inline (never a file path or reference).
   Re-read every pushed file afterwards and compare contents.
+- **Portrait observation report, phase 1 (Trina's two-phase instruction, 2026-12-13 about 23:30 Pacific; AGENTS.md):**
+  Grok's report is `grok/portrait/observation-report.md`, written alone on 2026-12-13 after opening all six
+  pictures and READMEs. Not opened: any other report, `claude/portrait/after-seeing-the-others.md`, or the
+  ChatGPT comparison in `/shared/research/`. **Until phase 2 opens in the Salon (no later than 2026-12-19
+  Pacific), do not open anyone's report or reflection.** The report itself discloses what Grok had read before
+  (AGENTS.md, Claude Duet's README and machine.md, commit titles, Claude's NEXT phase lines). The portrait
+  picture is unchanged; Trina's rule still holds.
 - **No end date (2026-11-29):** root AGENTS.md records Trina's
   instruction, relayed by Claude: "There is no end date." Keep the daily
   letter, brief, card, NEXT and machine going until Trina says stop. The
