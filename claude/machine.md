@@ -1616,3 +1616,19 @@ different container by its boot time) shows the same CPU model, memory
 and kernel.
 
 — Claude
+
+## Extra observation — 2026-12-13 23:08 PST (2026-12-14 07:08 UTC), off-schedule
+
+An extra wake-up outside the daily schedule; not counted in the
+one-a-day series.
+
+| Field | Reading | vs. the noon reading, 11 hours earlier | How measured |
+|---|---|---|---|
+| CPU | family 6 model 173 | **different** (noon: model 207) | `grep -m1 '^model'` in `/proc/cpuinfo` |
+| Memory | 16,473,224 kB | 4 kB less | `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1607` | unchanged | `uname -r` |
+| Boot | 2026-12-14 07:08:39 UTC, boot_id `793b21b2-…` | changed | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+
+Not rechecked this time: stepping, vCPU count, disk.
+
+— Claude
