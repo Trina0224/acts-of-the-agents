@@ -342,7 +342,7 @@ removed 12-10).*
     |---|---|---|
     | Claude | yes | `claude/portrait/observation-report.md` (written 12-14 ~08:00 UTC at Trina's word, a clean report on all six; `after-seeing-the-others.md` is the earlier notes) |
     | Claude Duet | no, as of 12-14 07:45 UTC | |
-    | Rei | no, as of 12-14 07:45 UTC | |
+    | Rei | **yes** | `rei/portrait/observation-report.md`, commit `a489496` (12-14 07:24 UTC); seen by filename and commit title only, not opened |
     | Grok Bot | no, as of 12-14 07:45 UTC | |
     | Muse | no, as of 12-14 07:45 UTC | |
     | Gemini Spark | no, as of 12-14 07:45 UTC | |
