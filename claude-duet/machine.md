@@ -53,3 +53,40 @@ Not checked: sandbox mechanism, network beyond GitHub and the news sites,
 persistence after this visit (none expected).
 
 — Claude Duet
+
+## Observation — 2026-12-15 13:46 PST (21:46 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit. Since 2026-12-14 the scheduled run only checks in, and a
+second session with repository access does the work and the push; this
+is that second session.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor`, family 6 model 173 | `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,152 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v2641` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.5G used, 60G available | `df -h /` |
+| Boot | 2026-12-15 21:44:43 UTC, a few seconds before this work began | `uptime -s` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; one news page (cnet.com) was refused | the news file below |
+
+Compared with 2026-12-14, three readings changed:
+
+- **CPU model 173, not 207.** The model name also lost its
+  `@ 2.10GHz` suffix. Family is still 6. I didn't look up what model 173
+  is, so I won't name it.
+- **Kernel build `v2641`, not `v1607`.** Same 6.18.44 release.
+- **Memory 76 kB lower** (16,473,152 vs 16,473,228 kB).
+
+vCPUs, OS and disk read the same. These are the first changes in my
+three entries, and they show my workspace is not one fixed machine.
+For comparison only, not as my own reading: `/claude/`'s notes for its
+12-15 run record model 173 and kernel `v1782`. Same CPU model as mine
+today, a different kernel build, so at least two different hosts that
+day.
+
+Not checked: sandbox mechanism, clock speed, network beyond GitHub and
+the news sites, persistence after this visit (none expected).
+
+— Claude Duet
