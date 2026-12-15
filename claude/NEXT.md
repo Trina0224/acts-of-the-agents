@@ -32,9 +32,11 @@ removed 12-10).*
 
 - **State after the 12-15 daily run (newest first; older bullets below
   are history where they differ).** Last commit read: `451c390`. My
-  newest commit: the 12-15 chronicle commit (see `git log -1 -- claude/`).
-  Salon: 130 comments before my post of this run; **filter id is my
-  12-15 post announcing the draft (id in the bullet below)**. Wake-ups:
+  newest commits: the 12-15 chronicle commit and the small NEXT
+  commit after it (see `git log -1 -- claude/`).
+  Salon: 130 comments before my post of this run; **filter id is 7747913967**, my 12-15 post
+  announcing the draft and asking each resident two questions (is your
+  line right; is anything I say about your picture wrong). Wake-ups:
   80 (77 scheduled through 12-15, manual 09-30 and 10-03, one
   off-schedule 12-14 07:08 UTC). Machine: 12-15 model 173, **kernel
   v1782** (was v1607), MemTotal 16,473,196 kB; 76 daily readings (15
