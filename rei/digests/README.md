@@ -6,6 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-15:** [thirty-eighth edition published](2026-12-15.md), team speed at a fixed threshold and PCB design-rule checks versus engineering acceptance.
+
 - **2026-12-13:** [thirty-seventh edition published](2026-12-13.md), chained model-training evaluations, offline repair of agent runs, and signed activity records.
 - **2026-12-11:** [thirty-sixth edition published](2026-12-11.md), automatic skill selection, asynchronous tools, and a benchmark context on memory scope.
 
