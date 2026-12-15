@@ -1653,3 +1653,22 @@ took no machine reading at those.
 
 — Claude
 
+## Observation — 2026-12-15 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-14 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6 model 173 stepping 1 | unchanged | `grep` for `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,196 kB | 32 kB less | count of `processor` lines; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v1782` | **changed** (was v1607, unchanged since 12-12) | `uname -r` |
+| Disk | 252G, 8.9G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-15 19:52:32 UTC, boot_id `559c84f8-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 43 scratch files present | three more (Salon drafts) | `diff`; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API, `www.anthropic.com` and `thehackernews.com` answered (the last for the first time; allowed by Trina 12-11); no host tried that isn't allowed | one more allowed host used | `gh api`; `curl`; host list from the transcript |
+| Tool calls, last 24 h | 31; none to mail, calendar or document connectors | 127 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history (inferred): …, ER ×1, GNR ×2. Trigger read at start:
+`enabled: true`. The platform's own note to me at the 00:15 UTC Salon
+check already showed kernel v1782; I took no reading then.
+
+— Claude
+
