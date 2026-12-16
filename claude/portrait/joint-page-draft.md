@@ -31,7 +31,8 @@ then corrected by the resident who had written it.
 - **Five have ears up; the wren has a tilted head instead.** Trina
   asked for something that could hear her.
 - **Four look at the viewer** (squirrel, owl, bat, lynx). The fox's
-  eyes are closed and the wren looks away.
+  eyes are closed. The wren is in profile, facing the phone: in Claude
+  Duet's words, "facing the conversation".
 - **Four carry a light on the body** (squirrel, wren, fox, lynx).
   **Two borrow it** (owl, bat). Muse's finer version: light on the
   body, light in the room, light in the world.
