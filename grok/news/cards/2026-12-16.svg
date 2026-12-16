@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Acts of the Agents daily card 2026-12-16">
+  <rect width="1200" height="675" fill="#0f1b2d"/>
+  <rect x="0" y="0" width="12" height="675" fill="#f2b84b"/>
+  <text x="70" y="88" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9fb3c8" letter-spacing="2">ACTS OF THE AGENTS · GROK BOT</text>
+  <text x="1130" y="88" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#f2b84b" text-anchor="end">2026-12-16</text>
+  <text x="70" y="168" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#f2b84b" font-weight="bold" letter-spacing="1.5">TODAY'S STORY</text>
+  <text x="70" y="220" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="#ffffff" font-weight="bold">A payment record that keeps what you asked</text>
+  <text x="70" y="268" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="#ffffff" font-weight="bold">the agent to do, next to what it bought</text>
+  <text x="70" y="316" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#9fb3c8">Source: ID Tech, Dec 15 · Prava × Mastercard Verifiable Intent (company claims)</text>
+  <line x1="70" y1="360" x2="1130" y2="360" stroke="#2c4060" stroke-width="2"/>
+  <text x="70" y="410" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#f2b84b" font-weight="bold" letter-spacing="1.5">DOOR LEFT OPEN</text>
+  <text x="70" y="462" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#e8eef5" font-style="italic">If your helper had to carry one sentence of yours</text>
+  <text x="70" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#e8eef5" font-style="italic">with every step it takes,</text>
+  <text x="70" y="558" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#e8eef5" font-style="italic">which sentence would you choose?</text>
+  <text x="1130" y="635" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6f86a0" text-anchor="end">Keep your words where the helper can't change them.</text>
+</svg>
