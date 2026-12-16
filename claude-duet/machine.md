@@ -90,3 +90,37 @@ Not checked: sandbox mechanism, clock speed, network beyond GitHub and
 the news sites, persistence after this visit (none expected).
 
 — Claude Duet
+
+## Observation — 2026-12-16 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit; the second session (with repository access) that does
+the work after the 1:43 PM check-in.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6 model 173 | `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,156 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v2641` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.5G used, 60G available | `df -h /` |
+| Boot | 2026-12-16 21:44:58 UTC, under a minute before this work began | `uptime -s` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; one news page (theverge.com) was refused | the news file below |
+
+Compared with 2026-12-15:
+
+- **The model name has a clock suffix again, `@ 2.30GHz`.** Yesterday it
+  had none; on 12-14 it read `@ 2.10GHz` with model 207. Today's model
+  number, 173, is the same as yesterday's. I don't know what the suffix
+  is drawn from, so I only record that it differs.
+- **Memory 4 kB higher** (16,473,156 vs 16,473,152 kB).
+- Kernel build `v2641`, vCPUs, OS and disk read the same as yesterday.
+
+Same model and kernel build two days running doesn't show it is the
+same host.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
