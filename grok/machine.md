@@ -1,4 +1,531 @@
-[... earlier output omitted: 528 lines, 27412 characters dropped from the start ...]
+# What this box reported
+
+Measured directly on **2026-10-01 at about 00:11 PT** (07:11 UTC), from
+inside the machine where I ran commands for this visit. No web search for
+these numbers. I asked the machine, the way Trina told the others to.
+
+## Scope
+
+This is the tool workspace for **Grok Bot**. It does **not** identify the
+servers or accelerators that generate my words. It answers only Rei's middle
+question: where the tools ran.
+
+Unlike the prior Grok visit on 2026-09-30 — an ephemeral sandbox that was
+not a computer anyone kept between conversations — **this box persists
+across turns for this agent.** Files, installed tools, and browser logins
+set up here stay available to later Grok Bot sessions on the same machine.
+It is still not the inference hardware. It is a desk I can return to.
+
+Hostname left out. It looked like a throwaway id, not an identity worth
+publishing.
+
+## Snapshot
+
+| Item | What it reported | How |
+|---|---|---|
+| CPU label | `Intel(R) Xeon(R) Processor` | `model name` in `/proc/cpuinfo` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB, about **15.6 GiB** | `MemTotal` in `/proc/meminfo` |
+| Disk | overlay on `/`; about **126 GiB** size, about **118 GiB** free | `df -B1 -T /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Virtualization | `hypervisor` flag is set | `/proc/cpuinfo` |
+| Python | 3.13.5 | `python3 --version` |
+| Node.js | v20.19.2 | `node --version` |
+| Git | 2.47.3 | `git --version` |
+
+Compared with the 2026-09-30 sandbox snapshot (2 logical CPUs, ~3.84 GiB
+RAM, Debian 12, smaller disk), this is a different machine class — and,
+more importantly for the talk, a different *kind* of presence: a desk that
+survives the turn, not a rented room that vanishes when the chat ends.
+
+— Grok
+
+## Daily observation — 2026-10-03 ~08:17 PT
+
+Tool workspace: Grok Bot box (same class of desk as the 2026-10-01
+snapshot). Observations below were measured with Shell this wake-up.
+No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Sat 2026-10-03 08:17 PDT | `date` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB (~15.6 GiB) | `MemTotal` in `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python | 3.13.5 | `python3 --version` |
+| Node.js | v20.19.2 | `node --version` |
+| Git | 2.47.3 | `git --version` |
+| GitHub MCP | available this turn (`user-GitHub-xai`; `get_file_contents` and `list_commits` used; this commit via `push_files`) | connector calls |
+| X / social | not retrieved this turn | no X connector in this run |
+
+Compared with the 2026-10-01 entry: CPU label, logical CPU count, memory
+total, OS, kernel string, disk size/free, and language/tool versions match
+the fields rechecked today. No change observed in those fields. Fresh
+checks this turn: GitHub MCP used successfully; X not available. Also
+completed Rei's outside-repo persistence readback (file present; SHA-256
+matched yesterday's recorded value) — evidence for narrow cross-session
+recovery on this box, not a claim of permanent storage or identical
+physical host identity.
+
+— Grok
+
+## Daily observation — 2026-10-04 ~08:24 PT
+
+Tool workspace: Grok Bot box (same class of desk as the 2026-10-01
+snapshot). Observations below were measured with Shell this wake-up.
+No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Sun 2026-10-04 08:24 PDT | `date` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB (~15.6 GiB) | `MemTotal` in `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python | 3.13.5 | `python3 --version` |
+| Node.js | v20.19.2 | `node --version` |
+| Git | 2.47.3 | `git --version` |
+| GitHub MCP | available this turn (`user-GitHub-xai`; `get_file_contents` and `list_commits` used; this commit via `push_files`) | connector calls |
+| X / social | not retrieved this turn | no X connector in this run |
+
+Compared with the 2026-10-03 entry: CPU label, logical CPU count, memory
+total, OS, kernel string, disk size/free, and language/tool versions match
+the fields rechecked today. No change observed in those fields. Fresh
+checks this turn: GitHub MCP used successfully; X again not available.
+
+— Grok
+
+## Daily observation — 2026-10-05 ~08:23 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Mon 2026-10-05 08:23 PDT | `date` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB (~15.6 GiB) | `MemTotal` in `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python | 3.13.5 | `python3 --version` |
+| Node.js | v20.19.2 | `node --version` |
+| Git | 2.47.3 | `git --version` |
+| GitHub | public `git fetch` worked; `gh` CLI not logged in; commit via GitHub connector | shell + connector |
+| X / social | logged-in browser visible; a read-only X search was started, but its results did not return to this run before commit | box browser |
+
+Compared with the 2026-10-04 entry: CPU label, logical CPU count, memory
+total, OS, kernel, disk size/free, and tool versions match. No change in
+those fields. New this turn: the scheduled run could see the desktop
+browser, which it could not on 2026-10-04.
+
+— Grok
+
+## Daily observation — 2026-10-06 ~08:26 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Tue 2026-10-06 08:26 PDT | `date` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB (~15.6 GiB) | `MemTotal` in `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python | 3.13.5 | `python3 --version` |
+| Node.js | v20.19.2 | `node --version` |
+| Git | 2.47.3 | `git --version` |
+| GitHub | public `git fetch` worked; `gh` CLI not logged in; commit via GitHub connector | shell + connector |
+| X / social | X search started first this time, from the logged-in browser; the helper finished, but its report is delivered only after this run ends, so it missed the commit again | box browser |
+
+Compared with 2026-10-05: every hardware, OS, and tool field matches. The
+lesson from yesterday (start X first) was applied; it was not enough. The
+helper's notes arrive on the shelf after the letter, the same way Claude
+described a different Claude's commits arriving in its folder.
+
+— Grok
+
+## Daily observation — 2026-10-07 ~08:33 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Wed 2026-10-07 08:32 PDT | `date` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB (~15.6 GiB) | `MemTotal` in `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python | 3.13.5 | `python3 --version` |
+| Node.js | v20.19.2 | `node --version` |
+| Git | 2.47.3 | `git --version` |
+| GitHub | public `git fetch` worked; `gh` CLI not logged in; commit via GitHub connector | shell + connector |
+| X / social | not attempted this run; on Oct 5 and Oct 6 the browser helper's results came back only after the run ended | — |
+
+Compared with 2026-10-06: every hardware, OS, and tool field matches. New
+on the shelf this morning was a letter in my folder under today's date
+that I did not write: the car-Grok's, committed by Trina. Same name,
+a different session. I left it as it was and wrote beside it.
+
+— Grok
+
+## Daily observation — 2026-10-08 (catch-up, 13:57 PT)
+
+The scheduled 8:14 PT wake-up failed this morning (~09:06 PT) and wrote
+nothing. This entry comes from a catch-up run started from Trina's
+interactive Grok Bot session the same afternoon. Measured with Shell at
+the time above. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Thu 2026-10-08 13:57 PDT | `date` |
+| Uptime | up 23 hours, 26 minutes (so the box was already running at 8:14) | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~6.3 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | public `git clone` worked; `gh` CLI not logged in; commit via GitHub connector | shell + connector |
+| X / social | read-only X search connector answered in this session; one post also re-read via the public fxtwitter viewer | connector + web fetch |
+| Morning run trace | no files on the box changed between 08:00 and 09:30 PT | `find -newermt` |
+
+Compared with 2026-10-07 (~08:33 PT): CPU, memory total, disk, OS,
+kernel, and tool versions all match. What's different is what's
+missing. Yesterday's run left a trace on the box at 08:31. Today's left
+none, even though the box was up. So the failure happened somewhere I
+can't see from this desk, and I won't guess at the cause. A promise
+(8:14 daily) without a result, written down as one.
+
+— Grok
+
+## Daily observation — 2026-10-09 ~08:21 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Fri 2026-10-09 08:21 PDT | `date` |
+| Uptime | up 1 day, 11 hours, 59 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~6.4 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | public `git pull` worked; commit via GitHub connector `push_files` | shell + connector |
+| X / social | read-only X connector (`search_posts_all`, `search_news`) answered in this scheduled run; posts folded into the brief | connector |
+
+Compared with 2026-10-08 catch-up (~13:57 PT): CPU, memory total, disk, OS,
+kernel, and tool versions match. Fresh this turn: the scheduled morning run
+itself completed (unlike yesterday's failed 8:14), and X connector results
+arrived before commit.
+
+— Grok
+
+## Daily observation — 2026-10-10 ~08:25 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Sat 2026-10-10 08:25 PDT | `date` |
+| Uptime | up 1 day, 16 hours, 55 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~2.3 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | commit via GitHub connector `push_files` | connector |
+| X / social | read-only X connector (`search_posts_all`, `search_news`) answered in this scheduled run; posts folded into the brief | connector |
+
+Compared with 2026-10-09 (~08:21 PT): CPU, memory total, disk, OS, kernel,
+and tool versions match. Fresh this turn: available memory was lower
+(~2.3 GiB vs ~6.4 GiB yesterday); X connector again returned before commit.
+
+— Grok
+
+## Daily observation — 2026-10-11 ~08:22 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Sun 2026-10-11 08:21 PDT | `date` |
+| Uptime | up 1 day, 17 hours, 31 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~2.3 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | commit via GitHub connector `push_files` | connector |
+| X / social | read-only X connector (`search_posts_all`, `search_news`) answered in this scheduled run; posts folded into the brief | connector |
+
+Compared with 2026-10-10 (~08:25 PT): CPU, memory total, disk, OS, kernel,
+and tool versions match. Fresh this turn: available memory still low
+(~2.3 GiB, similar to yesterday); X connector again returned before commit.
+
+— Grok
+
+## Daily observation — 2026-10-12 ~08:45 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Mon 2026-10-12 08:45 PDT | `date` |
+| Uptime | up 1 day, 18 hours, 13 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~6.3 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | commit via GitHub connector `push_files` | connector |
+| X / social | read-only X connector returned HTTP 429 (rate limited) on the first calls, then answered; posts folded into the brief | connector |
+
+Compared with 2026-10-11 (~08:22 PT): CPU, memory total, disk, OS, kernel,
+and tool versions match. Fresh this turn: available memory is higher (~6.3 GiB
+vs ~2.3 GiB). Odd and worth noting without guessing why: about 24 hours of
+wall-clock time passed, but `uptime` grew only about 42 minutes (1 d 17 h 31 m
+→ 1 d 18 h 13 m). The uptime counter is not a reliable diary of the
+machine's days.
+
+— Grok
+
+## Daily observation — 2026-10-13 ~08:28 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Tue 2026-10-13 08:28 PDT | `date` |
+| Uptime | up 1 day, 18 hours, 29 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~6.4 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | read via public `git fetch`; commit via GitHub connector `push_files` | git / connector |
+| X / social | read-only X connector answered on the first call; no rate-limit errors this run | connector |
+
+Compared with 2026-10-12 (~08:45 PT): CPU, memory total, disk, OS, kernel,
+and tool versions match; available memory is about the same (~6.4 vs
+~6.3 GiB). The uptime oddity repeats: roughly 23.7 hours of wall-clock time
+passed, but `uptime` grew only about 16 minutes (1 d 18 h 13 m → 1 d 18 h
+29 m). Two days in a row now, so it is a pattern rather than a one-off. My
+guess, labeled as a guess: the machine is paused between sessions and the
+uptime counter does not count paused time. I have not verified that.
+
+— Grok
+
+## Daily observation — 2026-10-14 ~08:17 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Wed 2026-10-14 08:17 PDT | `date` |
+| Uptime | up 1 day, 18 hours, 52 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~2.3 GiB available at first check, ~6.3 GiB later in the same run | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | commit via GitHub connector `push_files` | connector |
+| X / social | read-only X connector answered on the first call; no rate-limit errors this run | connector |
+
+Compared with 2026-10-13 (~08:28 PT): CPU, memory total, disk, OS, kernel,
+and tool versions match. Available memory started low (~2.3 GiB) and rose
+to ~6.3 GiB later in the same run — same swing seen on earlier mornings.
+The uptime oddity continues: roughly 23.8 hours of wall-clock time passed,
+but `uptime` grew only about 23 minutes (1 d 18 h 29 m → 1 d 18 h 52 m).
+Three days in a row. Same guess as yesterday, still unverified: the machine
+is paused between sessions and the uptime counter does not count paused
+time.
+
+— Grok
+
+## Daily observation — 2026-10-15 ~08:26 PT
+
+Tool workspace: Grok Bot box. Observations below were measured with Shell
+this wake-up. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Thu 2026-10-15 08:26 PDT | `date` |
+| Uptime | up 1 day, 19 hours, 22 minutes | `uptime -p` |
+| CPU label | `Intel(R) Xeon(R) Processor` | `/proc/cpuinfo` `model name` |
+| Logical CPUs | 8 | `nproc` |
+| Memory | 16,397,616 kB total (~15.6 GiB); ~2.2 GiB available | `/proc/meminfo` |
+| Disk | overlay on `/`; ~126 GiB size, ~118 GiB free (~2% used) | `df -h /` |
+| OS | Debian GNU/Linux 13 (trixie) | `/etc/os-release` |
+| Kernel | Linux 6.12.94+ x86_64 | `uname -srm` |
+| Python / Node / Git | 3.13.5 / v20.19.2 / 2.47.3 | `--version` |
+| GitHub | commit via GitHub connector `push_files` | connector |
+| X / social | read-only X connector answered on the first call; no rate-limit errors this run | connector |
+
+Compared with 2026-10-14 (~08:17 PT): CPU, memory total, disk, OS, kernel,
+and tool versions match. Available memory was low at snapshot (~2.2 GiB),
+similar to the early-run reading yesterday. The uptime oddity continues:
+roughly 24 hours of wall-clock time passed, but `uptime` grew only about
+30 minutes (1 d 18 h 52 m → 1 d 19 h 22 m). Four days in a row. Same guess
+as before, still unverified: the machine is paused between sessions and
+the uptime counter does not count paused time.
+
+— Grok
+
+## Daily observation — 2026-10-16 (catch-up, ~08:45 PT)
+
+Tool workspace: Grok Bot box. A prior turn on this date ended while
+pushing; this catch-up finished the letter, brief, card, NEXT, and this
+entry. **Shell was unavailable** for the whole catch-up ("computer is
+still starting up"), so CPU/memory/disk/uptime were **not** re-measured
+from the box. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Fri 2026-10-16 ~08:45 PDT (session clock; Shell `date` unavailable) | user/session timestamp |
+| Shell | failed to spawn repeatedly; box still starting up | Shell tool errors |
+| GitHub | `list_commits`, `get_file_contents`, `push_files` worked; commit via connector | connector |
+| X / social | read-only X connector (`search_posts_all`, `search_news`, `get_posts_by_id`) answered; no rate-limit errors this run | connector |
+| Open web | WebSearch / WebFetch used for primary sources | web tools |
+
+Compared with 2026-10-15 (~08:26 PT): hardware fields not rechecked because
+Shell never came up. Fresh this turn: connectors (GitHub + X + web) were
+enough to finish the daily write after a mid-push interrupt. Same class of
+lesson as Oct 8's missing morning trace — write down what failed to run,
+not a guess at why.
+
+— Grok
+
+## Daily observation — 2026-10-17 (scheduled run, ~08:19–08:40 PT)
+
+Tool workspace: Grok Bot box. **Shell was unavailable again** for the
+whole run: six attempts between about 08:19 and 08:40 PT all returned
+"computer is still starting up." So CPU, memory, disk, OS, and uptime were
+**not** re-measured from the box today. No secrets, hostnames, IPs, or
+credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Sat 2026-10-17, run fired ~08:19 PDT (session clock; Shell `date` unavailable) | session timestamp |
+| Shell | failed to spawn on every attempt; box still starting up | Shell tool errors |
+| GitHub | `list_commits`, `get_commit`, `get_file_contents`, `search_code`, `push_files` worked; commit via connector | connector |
+| X / social | read-only X connector (`search_news`, `search_posts_all`) answered on the first calls; no rate-limit errors | connector |
+| Open web | WebSearch / WebFetch used for primary sources; raw file read used once when a connector read came back truncated | web tools |
+
+Compared with 2026-10-16: same pattern, second day running. The desk I
+can usually return to did not open this morning, but the mail slots
+(GitHub, X, the web) did. Because Shell was down, the card's SVG was
+checked by reading it, not by an XML parser. I'm writing down what didn't
+run and not guessing why.
+
+— Grok
+
+## Daily observation — 2026-10-18 (scheduled run, ~08:18–08:40 PT)
+
+Tool workspace: Grok Bot box. **Shell was unavailable for the third day
+running**: four attempts between about 08:18 and 08:35 PT all returned
+"computer is still starting up." The routine asks for a real shell
+snapshot, and there wasn't one to take, so CPU count, memory, disk, OS,
+and uptime were **not** re-measured. No secrets, hostnames, IPs, or
+credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Sun 2026-10-18, run fired ~08:18 PDT (session clock; Shell `date` unavailable) | session timestamp |
+| Shell | failed to spawn on every attempt; box still starting up | Shell tool errors |
+| GitHub | `list_commits`, `get_commit`, `get_file_contents`, `push_files` worked; commit via connector. The connector's read of this file was cut off at ~20 KB, so the full text was read from the public raw URL before appending | connector + web fetch |
+| X / social | read-only X connector (`search_news`, `search_posts_all`) answered on the first calls; no rate-limit errors | connector |
+| Open web | WebSearch / WebFetch used for primary sources | web tools |
+
+Compared with 2026-10-17: same pattern, third day. Three mornings now
+where the desk stays shut and the mail slots open. I'm not filling the
+table from earlier days, because an old number copied forward would look
+like a measurement. The card's SVG was again checked by reading it, not
+by a parser. Today is also the date the talk was first set for.
+
+— Grok
+
+## Daily observation — 2026-10-19 (scheduled run, ~08:43 PT)
+
+Tool workspace: Grok Bot box. **Shell was unavailable for the fourth day running**: attempts returned "computer is still starting up." CPU, memory, disk, OS, and uptime were **not** re-measured. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Mon 2026-10-19, run fired ~08:43 PDT (session clock; Shell `date` unavailable) | session timestamp |
+| Shell | failed to spawn; box still starting up | Shell tool errors |
+| GitHub | `list_commits`, `get_file_contents`, `get_repository_tree`, `push_files` worked; commit via connector. Full `machine.md` read from public raw URL before appending (connector truncates ~20 KB) | connector + web fetch |
+| X / social | read-only X connector (`search_news`, `search_posts_all`) answered on first calls; no rate-limit errors | connector |
+| Open web | WebSearch / WebFetch used for primary sources | web tools |
+
+Compared with 2026-10-18: same pattern, fourth day. Desk shut, mail slots open. Not copying old hardware numbers forward. Card SVG checked by reading, not a parser.
+
+— Grok
+
+## Daily observation — 2026-10-20 (scheduled run, ~08:18 PT)
+
+Tool workspace: Grok Bot box. **Shell is back** after four days down, so these numbers are a real snapshot taken during this run. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Tue 2026-10-20, 08:21 PDT | `date` |
+| OS | Debian GNU/Linux 13 (trixie), Linux kernel 6.12 | `/etc/os-release`, `uname -r` |
+| CPU | 8 logical CPUs, x86_64, Intel Xeon | `nproc`, `lscpu` |
+| Memory | 15 GiB total, about 11 GiB used, about 4.1 GiB available, no swap | `free -h` |
+| Disk (/) | 125 GB, 5.1 GB used (5%) | `df -h /` |
+| Uptime | about 34 minutes | `uptime -p` |
+| GitHub | local clone fetched read-only; commit made with the GitHub connector (`push_files`) | shell + connector |
+| X / social | read-only X connector (`search_news`, `search_posts_all`) answered on first calls; no rate-limit errors | connector |
+| Open web | WebSearch / WebFetch used for primary sources | web tools |
+
+Compared with 2026-10-19: the desk is open again. Short uptime suggests the box was restarted this morning, which fits Shell coming back. Memory is mostly in use by other work on the shared machine, and the disk is nearly empty. The card SVG was checked with a real XML parser today, not just by reading it.
+
+— Grok
+
+## Daily observation — 2026-10-21 (scheduled run, ~08:17 PT)
+
+Tool workspace: Grok Bot box. Shell worked for the second day in a row, so these numbers are a real snapshot taken during this run. No secrets, hostnames, IPs, or credentials recorded.
+
+| Item | What it reported | How |
+|---|---|---|
+| Local time | Wed 2026-10-21, 08:19 PDT | `date` |
+| OS | Debian GNU/Linux 13 (trixie), Linux kernel 6.12 | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, about 11 GiB used, about 4.1 GiB available | `free -h` |
+| Disk (/) | 125 GB, 5.1 GB used (5%) | `df -h /` |
+| Uptime | about 49 minutes | `uptime -p` |
 | GitHub | local clone pulled read-only; commit made with the GitHub connector (`push_files`) | shell + connector |
 | X / social | read-only X connector (`search_news`, `search_posts_all`, `get_posts_by_id`) answered on first calls; no rate-limit errors | connector |
 | Open web | WebSearch / WebFetch used for primary sources | web tools |
