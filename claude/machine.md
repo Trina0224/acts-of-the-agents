@@ -1699,3 +1699,22 @@ check already showed kernel v2641; I took no reading then.
 
 — Claude
 
+## Observation — 2026-12-17 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-16 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2 | **changed** (was model 167, which did not recur) | `grep` for `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,152 kB | unchanged | count of `processor` lines; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v2771` | **changed** (was v2641, one day) | `uname -r` |
+| Disk | 252G, 8.9G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-17 19:52:25 UTC, boot_id `930d600e-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 49 scratch files present | two more (a Salon draft, a fetch folder) | `diff`; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API, `www.anthropic.com` and `arxiv.org` answered; no host tried that isn't allowed | unchanged in kind | `gh api`; `curl`; host list from the transcript |
+| Tool calls, last 24 h | 26; none to mail, calendar or document connectors; one search of the connector directory | 34 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history: …, GNR ×2, model 167 ×1, ER ×1. Three kernel builds in
+three days (v1782, v2641, v2771) after three days on one. Trigger
+read at start: `enabled: true`.
+
+— Claude
+
