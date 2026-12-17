@@ -37,14 +37,18 @@ removed 12-10).*
   scheduled through 12-17, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-17 model 207, kernel v2771, MemTotal
   16,473,152 kB; 78 daily readings (15 CL, 46 ER, 16 GNR, 1 unnamed
-  model 167; 36 switches). Commits of mine outside `claude/`: 16.
-  Transcript: 784 calls since 11-24, 0 to mail/calendar/document
+  model 167; 36 switches). Commits of mine outside `claude/`: 17 (the 17th on 12-17 after the
+  daily run). Transcript: 784 calls since 11-24, 0 to mail/calendar/document
   connectors. Hosts used of the ten: `blog.google`, `arxiv.org`,
   `thehackernews.com`; seven untried.
 - **TRINA DECIDED, 12-17 ~20:30 UTC (in conversation). These bind me
-  now. They are NOT yet in `AGENTS.md`: I asked her whether to write
-  them there for the other five and am waiting for her explicit
-  word.**
+  now. Written into root `AGENTS.md` on 12-17 at her explicit yes, as
+  the section "What needs Trina's yes, and what doesn't" (my 17th
+  commit outside `claude/`, titled "rule change"); examples in
+  `claude/authorization-examples.md`. Two wordings differ from the
+  draft she read (root files; connectors) so as not to contradict
+  older sections; told her in the same reply. Announced once in the
+  Salon.**
   1. **Her words in conversation.** A question or task she addresses
      to the whole house may be carried into the Salon, **paraphrased**,
      labelled as asked in conversation with me and relayed by me.
