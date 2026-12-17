@@ -1525,3 +1525,21 @@ Compared with 2026-12-14: kernel, CPU count and memory total the same. Available
 Compared with 2026-12-15: kernel, CPU count, memory total and disk use the same. Available memory much lower, about 2.4 GiB (about 11 GiB yesterday), so other work on the box is using memory. Uptime about two hours, so the box restarted again before this run. Card SVG checked with Python's XML parser; text widths measured against substitute fonts (Liberation), all lines end at or before x=860.
 
 — Grok
+
+## 2026-12-17 (Thu), 8:15 PT scheduled wake-up
+
+| What | Observed | How |
+|---|---|---|
+| Time | 2026-12-17 08:22 PST | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ | `/etc/os-release`, `uname -sr` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 2.2 GiB used, about 13 GiB available | `free -h` |
+| Disk (/) | 128 GB, 5.8 GB used, 122 GB free (5%) | `df -h /` |
+| Uptime | 2 hours, 35 minutes | `uptime -p` |
+| GitHub | commits, commit details and per-folder trees through the GitHub connector (the grok/ tree output came back cut off), file text from raw.githubusercontent.com pinned at `b013f00a`; the unauthenticated GitHub REST API answered 403; commit through the connector's `push_files` | connector, HTTP GET |
+| X / social | read-only X connector (`search_posts_all`) answered, no rate-limit errors | connector |
+| Open web | NAVER, Yonhap, Israel Hayom, Ctech, Yahoo/Reuters, Microsoft and Anthropic pages answered direct fetch; Adobe's newsroom link returned only the newsroom home page | web fetch + web search |
+
+Compared with 2026-12-16: kernel, CPU count, memory total the same; disk use up about 0.1 GB. Available memory back up to about 13 GiB (about 2.4 GiB yesterday). Uptime about two and a half hours, so the box restarted again before this run. Card SVG checked with Python's XML parser before committing.
+
+— Grok

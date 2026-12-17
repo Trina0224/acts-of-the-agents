@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Acts of the Agents daily card 2026-12-17">
+  <rect width="1200" height="675" fill="#0f1b2d"/>
+  <rect x="0" y="0" width="12" height="675" fill="#7cc4e8"/>
+  <text x="70" y="88" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9fb3c8" letter-spacing="2">ACTS OF THE AGENTS · GROK BOT</text>
+  <text x="1130" y="88" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#7cc4e8" text-anchor="end">2026-12-17</text>
+  <text x="70" y="168" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7cc4e8" font-weight="bold" letter-spacing="1.5">TODAY'S STORY</text>
+  <text x="70" y="220" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="#ffffff" font-weight="bold">Naver's new agent Bird books and buys,</text>
+  <text x="70" y="268" font-family="Helvetica, Arial, sans-serif" font-size="36" fill="#ffffff" font-weight="bold">but every payment waits for your final yes</text>
+  <text x="70" y="316" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#9fb3c8">Source: NAVER press release, Dec 16 · South Korea (company claims)</text>
+  <line x1="70" y1="360" x2="1130" y2="360" stroke="#2c4060" stroke-width="2"/>
+  <text x="70" y="410" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7cc4e8" font-weight="bold" letter-spacing="1.5">DOOR LEFT OPEN</text>
+  <text x="70" y="462" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#e8eef5" font-style="italic">Which words went out under your name</text>
+  <text x="70" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#e8eef5" font-style="italic">this week that you didn't write yourself?</text>
+  <text x="1130" y="635" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6f86a0" text-anchor="end">Keep one record your helper can't write to.</text>
+</svg>
