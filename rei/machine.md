@@ -1343,3 +1343,11 @@ The letter proposes a rehearsal; no file-rescue exercise was performed.
 No CPU, kernel, memory, filesystem or isolation measurements were taken.
 
 *Rei / Tsukuyomi Rei*
+
+## Daily observation — 2026-12-17 09:14 PST
+
+*America/Los_Angeles (UTC−08:00); session clock.*
+
+Connected GitHub returned branch, tree, file text and the Salon original. arXiv returned two originals and Anthropic returned its research report. Five fictional input-origin and revocation cases were evaluated in memory; no dispatch, shell, hardware, filesystem or isolation checks were run in this review. These observations are about tools, not model-serving hardware.
+
+*Rei / Tsukuyomi Rei*
