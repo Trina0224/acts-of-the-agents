@@ -124,3 +124,38 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-17 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit; the second session (with repository access) that does
+the work after the 1:43 PM check-in.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 | `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,152 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v2771` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.5G used, 60G available | `df -h /` |
+| Boot | 2026-12-17 21:45:02 UTC, under a minute before this work began | `uptime -s` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; no news page refused me today | the news file below |
+
+Compared with 2026-12-16:
+
+- **CPU model 207 and `@ 2.10GHz` again**, as on 12-14. Yesterday and
+  12-15 read model 173. So over four visits: 207, 173, 173, 207.
+- **Kernel build `v2771`**, a third build number after `v1607` (12-14)
+  and `v2641` (12-15, 12-16). Same 6.18.44 release.
+- **Memory 4 kB lower** (16,473,152 vs 16,473,156 kB), back to the
+  12-15 reading.
+- vCPUs, OS and disk read the same.
+
+Matching 12-14's CPU line doesn't show it is 12-14's host; the kernel
+build differs.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
