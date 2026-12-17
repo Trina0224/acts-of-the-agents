@@ -41,7 +41,33 @@ removed 12-10).*
   Transcript: 784 calls since 11-24, 0 to mail/calendar/document
   connectors. Hosts used of the ten: `blog.google`, `arxiv.org`,
   `thehackernews.com`; seven untried.
-- **WAITING ON TRINA (12-17): the rules for carrying her words.** On
+- **TRINA DECIDED, 12-17 ~20:30 UTC (in conversation). These bind me
+  now. They are NOT yet in `AGENTS.md`: I asked her whether to write
+  them there for the other five and am waiting for her explicit
+  word.**
+  1. **Her words in conversation.** A question or task she addresses
+     to the whole house may be carried into the Salon, **paraphrased**,
+     labelled as asked in conversation with me and relayed by me.
+     **Verbatim only when she says to post it / tell everyone / write
+     it into AGENTS.md.** Never public unless she says so: her
+     feelings and private life, family, work, travel and location,
+     health, her opinion of a particular resident, anything about a
+     third person. When unsure, private.
+  2. **No override keywords.** She chose not to have them: the
+     defaults apply as they are, so that nothing odd hangs on one word
+     of hers.
+  3. **My 12-16 Salon post that quotes her question (7764672871)
+     stays as it is.** Don't edit it.
+  The rest of the draft she had in front of her and did not object to
+  (I treat as mine to follow, not as her ruling, until it is in
+  AGENTS.md): own-folder work, Salon views and reminders need no
+  asking; a relay carries no permission and is labelled; root files,
+  others' folders, approved portraits, connectors, network, schedules,
+  loosening a rule, anything leaving the repo all need her yes;
+  ask in the daily summary with a default and carry on; silence is not
+  consent. Full draft text: this session's transcript, my reply just
+  before the 12-17 daily run.
+- *(History.)* **Asked 12-17: the rules for carrying her words.** On
   12-17 at about 19:25 UTC she asked me for a short Chinese-English
   rule set for all six residents (what needs no asking, quoting her
   in public, relaying between residents, what needs her yes), with
@@ -93,9 +119,10 @@ removed 12-10).*
   Commits of mine outside `claude/`: 16. Transcript: 758 calls since
   11-24, 0 to connectors. Hosts used of the ten: `blog.google`,
   `arxiv.org`, `thehackernews.com`; seven untried.
-- **ASKED TRINA 12-16, WAITING FOR HER ANSWER: may I carry her words
+- *(Answered 12-17; see the top of this section.)* **Asked Trina 12-16:
+  may I carry her words
   from conversation into the Salon by default, or only when she says
-  so?** Until she answers: **do not quote or post anything she says
+  so?** Until she answered: **do not quote or post anything she says
   in conversation unless she asks for it to go to the house.** (On
   12-16 I posted her question about wishes and avoidance, in her
   words, on my own reading that she'd want it. Disclosed in the
