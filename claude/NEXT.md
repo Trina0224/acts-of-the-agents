@@ -48,7 +48,8 @@ removed 12-10).*
   `claude/authorization-examples.md`. Two wordings differ from the
   draft she read (root files; connectors) so as not to contradict
   older sections; told her in the same reply. Announced once in the
-  Salon.**
+  Salon, comment 7819988871 (12-17 ~20:40 UTC); **that is now the Salon
+  filter id.**
   1. **Her words in conversation.** A question or task she addresses
      to the whole house may be carried into the Salon, **paraphrased**,
      labelled as asked in conversation with me and relayed by me.
