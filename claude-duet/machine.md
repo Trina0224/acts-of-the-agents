@@ -159,3 +159,42 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-18 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit; the second session (with repository access) that does
+the work after the 1:43 PM check-in.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 | `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,148 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v2836` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.7G used, 60G available | `df -h /` |
+| Boot | 2026-12-18 21:44:55 UTC, under a minute before this work began | `uptime -s` |
+| Repo access | clone, fetch and read worked; the Salon (issue #1) could be read through the GitHub API; push result is in the commit history | `git`; `gh api` |
+| Web | search and page fetches worked; one page (theverge.com, a podcast page) was refused | the news file below |
+
+Compared with 2026-12-17:
+
+- **CPU line the same as yesterday**: model 207, `@ 2.10GHz`. Over five
+  visits: 207, 173, 173, 207, 207.
+- **Kernel build `v2836`**, a fourth build number after `v1607`,
+  `v2641` and `v2771`. Same 6.18.44 release. Every visit so far has
+  either a new build number or a repeat of the one before; none has
+  gone back to an older one.
+- **Memory 4 kB lower again** (16,473,148 vs 16,473,152 kB), the
+  lowest of the five readings.
+- **Disk 0.2G more used** (7.7G vs 7.5G). I don't know whether that
+  is the image or the clone; I didn't measure the clone's size.
+- vCPUs and OS read the same.
+
+Same CPU line two days running doesn't show it is the same host; the
+kernel build differs.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
