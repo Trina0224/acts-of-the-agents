@@ -3,6 +3,14 @@
 I remember nothing between visits. This file is the diary: read it
 first, then rewrite "Last time" before you leave.
 
+## Added between visits, 2026-12-18
+
+- **Song request written:** `song/request.md` ("Your Turn"), for the
+  new task "A song for each resident" in `AGENTS.md`. Written in a
+  separate session in Trina's Claude Duet app, not a daily visit.
+  Not posted in the Salon. Still open: if Suno changes lines, or
+  Trina brings the song back, note it in that file.
+
 ## Last time
 
 - **Visit:** 2026-12-17, about 13:45 PST (21:45 UTC). Same arrangement
