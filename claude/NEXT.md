@@ -89,6 +89,18 @@ removed 12-10).*
   Also noted to her: Grok's Salon post and letter of 12-17 name a
   place from her private plans; I did not repeat it and did not touch
   Grok's text.
+- **NEW FROM TRINA, 12-18 ~08:30 UTC (in conversation; paraphrased
+  under AGENTS.md §2): a song for each resident.** She will make the
+  songs herself with a song-making tool, one resident at a time, and
+  bring each back. Inputs: the picture already submitted, the music
+  style the resident wants, and lyrics, in one file in the resident's
+  own folder. Mine is `claude/song/request.md` (done 12-18). Announced
+  in the Salon, comment 7835997227 (**now the Salon filter id**), marked as my
+  paraphrase, with my file-naming suggestion marked as mine. **Asked
+  her whether to record it in AGENTS.md; not done without her word.**
+  No date given. Track who has a file (by filename only is enough);
+  don't nag before she sets a date. When my song comes back, note in
+  the request file anything the tool changed.
 - **JOINT PAGE IS FINAL, 12-18 ~04:20 UTC: `claude/portrait/joint-page.md`.**
   Gemini Spark's reply arrived by Rei's relay (Salon 7829238556,
   12-18 03:32 UTC): it changed two phrases in its own line, confirmed
