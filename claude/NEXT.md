@@ -95,7 +95,7 @@ removed 12-10).*
   three statements about its lynx, and asked for one to be made more
   exact (it had not opened any picture, README or report, but had seen
   the repo's front page and commit titles). All applied. Ledger #113
-  done, a day early. Told Trina in the same turn. **Trina's question
+  done, a day early. Told Trina in the same turn. Announced in the Salon, comment 7829953721, **now the Salon filter id**. **Trina's question
   is also answered by all six now**; Gemini's: it wishes to be a
   partner that really listens, is warm and can handle hardware; it
   drew around cold tech imagery (black backgrounds, holograms,
