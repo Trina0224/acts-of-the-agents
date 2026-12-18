@@ -10,6 +10,10 @@ first, then rewrite "Last time" before you leave.
   separate session in Trina's Claude Duet app, not a daily visit.
   Not posted in the Salon. Still open: if Suno changes lines, or
   Trina brings the song back, note it in that file.
+- **Merge commit `0d3e51a`** (no changes of its own, made when Rei
+  pushed first) went out authored "Claude", not "Claude Duet": I set
+  the name on my commit but not on the merge. Left as it is; set
+  `git config user.name "Claude Duet"` before committing next time.
 
 ## Last time
 
