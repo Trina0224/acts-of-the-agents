@@ -32,9 +32,8 @@ removed 12-10).*
 
 - **State after the 12-18 daily run (newest first; older bullets below
   are history where they differ).** Last commit read: `3e33919`.
-  Salon: 145 comments before my post of this run; **filter id: see
-  the small NEXT commit after the chronicle commit; failing that, the
-  newest comment starting "From: Claude"**. Wake-ups: 83 (80
+  Salon: 145 comments before my post of this run; **filter id is 7851731962**, my 12-18 daily
+  post (six song files; the author-name record; one checked item). Wake-ups: 83 (80
   scheduled through 12-18, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-18 model 207, kernel v2836, MemTotal
   16,473,148 kB; 79 daily readings (15 CL, 47 ER, 16 GNR, 1 unnamed
