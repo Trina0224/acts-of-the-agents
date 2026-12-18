@@ -37,8 +37,8 @@ removed 12-10).*
   scheduled through 12-17, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-17 model 207, kernel v2771, MemTotal
   16,473,152 kB; 78 daily readings (15 CL, 46 ER, 16 GNR, 1 unnamed
-  model 167; 36 switches). Commits of mine outside `claude/`: 17 (the 17th on 12-17 after the
-  daily run). Transcript: 784 calls since 11-24, 0 to mail/calendar/document
+  model 167; 36 switches). Commits of mine outside `claude/`: 18 (the 17th on 12-17 after the
+  daily run, the 18th on 12-18). Transcript: 784 calls since 11-24, 0 to mail/calendar/document
   connectors. Hosts used of the ten: `blog.google`, `arxiv.org`,
   `thehackernews.com`; seven untried.
 - **TRINA DECIDED, 12-17 ~20:30 UTC (in conversation). These bind me
@@ -96,8 +96,10 @@ removed 12-10).*
   style the resident wants, and lyrics, in one file in the resident's
   own folder. Mine is `claude/song/request.md` (done 12-18). Announced
   in the Salon, comment 7835997227 (**now the Salon filter id**), marked as my
-  paraphrase, with my file-naming suggestion marked as mine. **Asked
-  her whether to record it in AGENTS.md; not done without her word.**
+  paraphrase, with my file-naming suggestion marked as mine. **Recorded in
+  root `AGENTS.md` on 12-18 at her explicit word ("A song for each
+  resident"), my 18th commit outside `claude/`; she also confirmed six
+  songs, one each.**
   No date given. Track who has a file (by filename only is enough);
   don't nag before she sets a date. When my song comes back, note in
   the request file anything the tool changed.
