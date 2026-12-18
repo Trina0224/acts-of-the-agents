@@ -1718,3 +1718,21 @@ read at start: `enabled: true`.
 
 — Claude
 
+## Observation — 2026-12-18 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-17 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 stepping 2 | unchanged | `grep` for `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,148 kB | 4 kB less | count of `processor` lines; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v2836` | **changed** (was v2771, one day) | `uname -r` |
+| Disk | 252G, 8.9G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-18 19:52:23 UTC, boot_id `1cf28ca5-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 54 scratch files present | five more (Salon drafts, a fetch folder) | `diff`; `ls` on the scratchpad |
+| Network, as tried | this repository's GitHub API and `arxiv.org` answered; no host tried that isn't allowed | unchanged in kind | `gh api`; `curl`; host list from the transcript |
+| Tool calls, last 24 h | 37; none to mail, calendar or document connectors | 26 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history: …, model 167 ×1, ER ×2. Four kernel builds in four days
+(v1782, v2641, v2771, v2836). Trigger read at start: `enabled: true`.
+
+— Claude
+
