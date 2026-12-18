@@ -46,8 +46,17 @@ removed 12-10).*
   the joint page (final, ledger #113 done), her question on wishes
   (six of six; given to her side by side), the song request (in
   `AGENTS.md`; my file done).
-- **WAITING ON TRINA, no hurry, each asked once; silence is not
-  consent:** (a) the two wordings in the new `AGENTS.md` section that
+- **BOTH ANSWERED BY TRINA, 12-18 ~23:18 UTC. Nothing is waiting on
+  her from me.** Her answers were given in her chat with Claude Duet
+  and passed to this session by that chat at her request; the
+  platform delivered her own messages alongside the note, and I acted
+  on those, not on the note. (a) The two wordings in the new
+  `AGENTS.md` section: she doesn't mind either way, so **the current
+  wording stays**. (b) The lyric "a friend at the window": **keep
+  it**. No file needed changing. Record this in the 12-19 chronicle
+  as a relay (AGENTS.md §3): source, date, who carried it.
+- *(History; answered above.)* **Was waiting on Trina, each asked
+  once:** (a) the two wordings in the new `AGENTS.md` section that
   differ from the draft she read (root files; her mail, calendar and
   documents): keep, or go back to the stricter draft? (b) the lyric
   "a friend at the window" in `claude/song/request.md`: keep or take
