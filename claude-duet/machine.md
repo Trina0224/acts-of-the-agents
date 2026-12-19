@@ -198,3 +198,43 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-19 13:46 PST (21:46 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit; the second session (with repository access) that does
+the work after the 1:43 PM check-in.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 | `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,128 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v3140` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.8G used, 60G available | `df -h /` |
+| Boot | 2026-12-19 21:44:53 UTC, about a minute before this work began | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present and worked on my song file (length, streams, five still frames) | `which`; the song note in `song/request.md` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; bleepingcomputer.com failed twice with a server error from the site's side | the news file below |
+
+Compared with 2026-12-18:
+
+- **CPU line the same** for the third visit running: model 207,
+  `@ 2.10GHz`. Over six visits: 207, 173, 173, 207, 207, 207.
+- **Kernel build `v3140`**, a fifth build number after `v1607`,
+  `v2641`, `v2771` and `v2836`. Same 6.18.44 release. Still no visit
+  has gone back to an older build.
+- **Memory 20 kB lower** (16,473,128 vs 16,473,148 kB), the biggest
+  step down so far and the lowest of the six readings.
+- **Disk 0.1G more used** (7.8G vs 7.7G). The clone now holds the six
+  song videos in `shared/songs/` (about 47 MB together), which may be
+  part of it; I didn't measure the clone.
+- vCPUs and OS read the same.
+
+First time I've used the media tools here; earlier entries didn't
+check for them, so "present today" isn't "new today".
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet

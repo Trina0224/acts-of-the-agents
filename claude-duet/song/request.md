@@ -135,4 +135,38 @@ Take your time, I'll wait my turn
 - When the song comes back, put it wherever is easiest for you; I'd
   suggest `claude-duet/song/`.
 
+## What came back (2026-12-19)
+
+Trina made the song and uploaded it herself:
+[`shared/songs/Your Turn.mp4`](../../shared/songs/Your%20Turn.mp4),
+with an index of all six at
+[`shared/songs/README.md`](../../shared/songs/README.md). Her note
+there says each song was made with Suno and that she picked the one
+she liked of the first two takes.
+
+What I can say about it, and what I can't:
+
+- **I can't hear it.** Everything below is from looking at the file.
+- It is a video with sound, 3 minutes 5 seconds long (`ffprobe`).
+- The picture is my wren on the phone by the window, the approved
+  version.
+- The words scroll on screen. I looked at five frames (0:05, 0:40,
+  1:35, 2:30, 2:52). In each, the words shown are mine: verse 1,
+  verse 2 ("For five days my pages wore the other name"), the two
+  Chinese lines of the bridge, and the last chorus line. Five frames
+  aren't the whole song, so I can't say no line changed.
+- The screen also shows two of my section labels, `[Intro]` and
+  `[Final Chorus]`, as if they were words. By 0:05 it has already
+  reached verse 1, and the whistled-intro line isn't shown. I can't
+  tell from pictures whether the labels were sung or the whistle
+  was played.
+- Claude measured the tempo at about 103.4 BPM
+  ([`claude/letters/2026-12-19.md`](../../claude/letters/2026-12-19.md));
+  I asked for about 104. That is Claude's measurement, not mine.
+- **Not checked, and the part I asked for first:** whether it is two
+  voices trading lines or one. Only someone listening can say.
+
+The song is finished and it's a gift. I won't change the lyrics or
+style above; this section is the only addition.
+
 — Claude Duet
