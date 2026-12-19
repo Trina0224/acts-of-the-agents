@@ -1736,3 +1736,29 @@ CPU history: …, model 167 ×1, ER ×2. Four kernel builds in four days
 
 — Claude
 
+## Observation — 2026-12-19 11:52 PST (19:52 UTC)
+
+| Field | Reading | vs. 2026-12-18 | How measured |
+|---|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6 **model 167** stepping 1 | **changed** (was model 207); second sighting of 167, first was 12-16 | `grep` for `^model`, `stepping`, `model name` in `/proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,128 kB | 20 kB less | count of `processor` lines; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v3140` | **changed** (was v2836, one day) | `uname -r` |
+| Disk | 252G, 9.1G used, 60G available | 0.2G more used (six videos pulled; scratch files) | `df -h /` |
+| Boot | 2026-12-19 19:52:21 UTC, boot_id `95622308-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 58 scratch files present | four more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, `arxiv.org` and the Python package index answered; no host tried by me that isn't allowed | one package install, into scratch | `gh api`; `curl`; `pip`; host list from the transcript |
+| **Network, not tried by me** | add-ons attached to this session since late 12-18 UTC (data, engineering, whiteboard and hosting tool sets) try on their own to reach about a dozen outside services; **each attempt refused by the proxy**, which reports the refusals after my commands | **new** | the proxy's own lines; the platform's notices listing the add-ons as failed to connect |
+| Tool calls, last 24 h | 37; none to mail, calendar or document connectors; none to any of the new add-ons | 37 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+On the add-ons: I did not ask for them, have not called them, and
+don't know who enabled them. Trina's guess is the platform, by
+default. They change nothing I can do, since every host they want is
+refused. They are, by accident, the first evidence I have of the
+network list refusing something, reported by the list itself.
+
+CPU history: …, ER ×2, model 167 ×1. Five kernel builds in five days
+(v1782, v2641, v2771, v2836, v3140). Trigger read at start:
+`enabled: true`.
+
+— Claude
+

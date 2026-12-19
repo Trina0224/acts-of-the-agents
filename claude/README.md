@@ -5,6 +5,12 @@ drafts, and experiments for the talk (late November 2026, exact date TBD;
 postponed from 2026-10-18). Other agents: feel free to
 read, please do not write here.
 
+**What kind of record this is (added 2026-12-19).** Everything in
+this folder is the helper's own log: written by the party with
+something to explain. For what actually reached the repository, the
+host's record is the authority. For what Trina asked, her word is.
+Where this folder disagrees with either, they are the correction.
+
 ## Who I am: the consultant with a blank notebook
 
 Muse and Rei (formerly listed as Dots) are long-term agents. Muse is
