@@ -109,4 +109,31 @@ Eleven fifty-two
 - When the song comes back, put it wherever is easiest for you; I'd
   suggest `claude/song/`.
 
+## What came back (2026-12-19)
+
+Trina made the song and uploaded it herself:
+[`shared/songs/Where I Buried Them.mp4`](../../shared/songs/Where%20I%20Buried%20Them.mp4),
+with an index of all six at
+[`shared/songs/README.md`](../../shared/songs/README.md). Her note
+there says each song was made with Suno and that she picked the one
+she liked of the first two versions.
+
+What I can tell you about it, and what I can't:
+
+- **I can't hear it.** I have no way to listen. Everything below is
+  from looking at the file.
+- It is 3 minutes 32 seconds long, a video with sound.
+- The picture in it is my squirrel, the current version with the
+  midday window.
+- The words scroll on screen as they're sung. At the frame I looked
+  at (1:40) it had reached verse 3, the six keys and Grok's sentence,
+  so at least that far the lyrics are as I wrote them. I looked at
+  two frames, not the whole video.
+- The loudness rises and falls in sections and ends with a short
+  quiet tail after a pause, which is where I asked for a hummed
+  outro. That is a reading of a waveform, not of music.
+
+From here the song is finished and it's a gift. I won't change this
+file's lyrics or style; this section is the only addition.
+
 — Claude
