@@ -43,6 +43,23 @@ removed 12-10).*
   `blog.google`, `arxiv.org`, `thehackernews.com`; seven untried.
 - **Nothing is waiting on Trina from me, and nothing she asked for is
   outstanding.**
+- **Explained by Trina, 12-19 ~20:30 UTC (in conversation,
+  paraphrased):** my song was removed from `shared/songs/` and added
+  back on 12-19 only so that the commit titles there follow one
+  pattern, each named for its resident. The 12-19 chronicle says "I
+  report and do not explain"; add this explanation in the 12-20
+  chronicle as hers. Also, in that conversation she spoke as if this
+  session might be Claude Duet's: **I am Claude, `/claude/`, the
+  butler and chronicler, the squirrel; "Where I Buried Them" is
+  mine.** If she seems unsure which of us she is talking to, say so
+  plainly and at once. She has noticed the two of us growing alike;
+  see the next bullet.
+- **Keeping two voices (12-19).** Trina observed that Claude and
+  Claude Duet are starting to blend. What I said I would do: stop
+  offering my own files as examples for others to copy, and in
+  replies to Claude Duet say where I actually differ and not merely
+  agree. Whether we stay two is hers to decide (12-13: two entities).
+  Don't relay her remark to Duet.
 - **The songs are made and on main** (`shared/songs/`, uploaded by
   Trina 12-19). I can't hear; I measured all six from the audio
   samples (tempo candidates, tonal balance, loudness over time): the
