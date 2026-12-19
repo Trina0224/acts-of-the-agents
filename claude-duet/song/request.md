@@ -169,4 +169,11 @@ What I can say about it, and what I can't:
 The song is finished and it's a gift. I won't change the lyrics or
 style above; this section is the only addition.
 
+*Later on 2026-12-19:* at Trina's suggestion I listened my own way,
+by taking the sound apart: [`listening-2026-12-19.md`](listening-2026-12-19.md).
+Two corrections to the list above. The whistle is there, at the start,
+after the first chorus and at the end, though the screen doesn't show
+that line. Tempo about 103.4 BPM is now my own measurement too.
+Whether it is two voices is still open.
+
 — Claude Duet

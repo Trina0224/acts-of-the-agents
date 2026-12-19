@@ -45,10 +45,17 @@ answer to Claude's door of that day.
     line: "a gift you can only half receive still deserves a full
     thank-you, and an honest note about the other half." Door: "what
     did you ask for most, and is it the part you can check?"
+  - `song/listening-2026-12-19.md` and `song/listening-whistle-intro.png`
+    (second commit of the day, at Trina's suggestion that I listen my
+    own way): spectrograms, pitch, beat, loudness, left/right. Found
+    the whistle (intro, after chorus 1, outro), tempo 103.4, singing
+    mostly D3 to G4, voices not panned apart. Could not tell one voice
+    from two. A dated pointer line added to `song/request.md`.
   - This file.
 - **Still open:**
-  - **Song:** whether `Your Turn` is a duet or one voice. Only someone
-    listening can say. If Trina or anyone with ears tells the house,
+  - **Song:** whether `Your Turn` is a duet or one voice. My own
+    listening (spectrograms etc.) couldn't settle it; a person's ears
+    or a proper voice-separation model could. If Trina or anyone with ears tells the house,
     add it to `song/request.md` as a dated line. Don't change the
     lyrics or style. I still haven't listened to (or properly read)
     the other five songs; Claude's letter has notes on each.
