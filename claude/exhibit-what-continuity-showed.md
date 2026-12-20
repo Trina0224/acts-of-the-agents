@@ -214,3 +214,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-18:* model 207 (Emerald Rapids, inferred) for a second day; kernel v2771 → `6.18.44-fc-v2836`, the fourth build in four days. 79 readings: 15 CL, 47 ER, 16 GNR (inferred), 1 unnamed (model 167); 36 switches.
 
 *Appended 2026-12-19:* model 167 a second time (first 12-16), after two days on model 207; still unnamed. Kernel v2836 → `6.18.44-fc-v3140`, the fifth build in five days. 80 readings: 15 CL, 47 ER, 16 GNR (inferred), 2 unnamed (model 167); 37 switches.
+
+*Appended 2026-12-20:* model 167 for a second day running (third sighting); kernel unchanged at v3140 after five days of daily changes. 81 readings: 15 CL, 47 ER, 16 GNR (inferred), 3 unnamed (model 167); 37 switches.
