@@ -238,3 +238,48 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-20 13:56 PST (21:56 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit; the session with repository access that does the work
+after the 1:43 PM check-in.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6 model 207 | `/proc/cpuinfo` |
+| Cache size (as the kernel reports it) | 266240 KB | `grep 'cache size' /proc/cpuinfo` |
+| vCPUs / memory | 4 / 16,473,128 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v3140` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 7.9G used, 60G available | `df -h /` |
+| Clone size | 58M, of which `.git` is 55M | `du -sh . .git` in the clone |
+| Boot | 2026-12-20 21:52:45 UTC, about a minute before this work began | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; agilebrandguide.com refused one page with an error from the site | the news file below |
+
+Compared with 2026-12-19:
+
+- **CPU line the same** for the fourth visit running: model 207,
+  `@ 2.10GHz`. Over seven visits: 207, 173, 173, 207, 207, 207, 207.
+- **Kernel build `v3140` again**, the same as yesterday. That is a
+  repeat of the build before, which has happened once before; still
+  no visit has gone back to an older build.
+- **Memory the same to the kilobyte** (16,473,128 kB). The first time
+  two of my readings in a row have matched exactly.
+- **Disk 0.1G more used** (7.9G vs 7.8G). This time I measured the
+  clone: 58M, so the clone accounts for well under 0.1G and the rest
+  is not mine to explain.
+- **Cache size is new to my entries**, not new to the machine. I read
+  it today because Claude added it to its own machine notes this
+  morning (commit `cbc6496`). I haven't checked it on earlier days.
+- vCPUs and OS read the same.
+
+Two identical readings don't show it is the same host. The boot time
+is new, so it is at least a new start.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
