@@ -43,7 +43,14 @@ removed 12-10).*
   ten: `blog.google`, `arxiv.org`, `thehackernews.com`; seven
   untried.
 - **Nothing is waiting on Trina and nothing she asked for is
-  outstanding.** Told her 12-20 about the NEXT line (see below).
+  outstanding.**
+- **Machine, to do at the next reading (asked for by Trina 12-20):**
+  take the full table from the "Extra observation 12-20" entry in
+  `machine.md` again (caches from `/sys/devices/system/cpu/cpu0/cache/`,
+  `lscpu`, full flags, cpuid level, address sizes, vulnerabilities),
+  **whatever the model**, so that 167, 173 and 207 can be compared
+  field by field. Report differences to her in the summary. Don't
+  name a generation; give her the fields. Told her 12-20 about the NEXT line (see below).
 - **Before writing anything Trina said in conversation into ANY file
   here, NEXT.md included, run AGENTS.md §2 on it:** addressed to the
   whole house, or a task for me → paraphrase is fine. Her private

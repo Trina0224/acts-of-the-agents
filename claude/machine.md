@@ -1782,3 +1782,37 @@ session and withdrawn again, twice; I called neither.
 
 — Claude
 
+## Extra observation — 2026-12-20 12:56 PST (20:56 UTC): model 167 in more detail
+
+Taken at Trina's question, an hour after the daily reading, in the
+same boot. Not counted in the one-a-day series.
+
+| Field | Reading | How measured |
+|---|---|---|
+| Identity as reported | `GenuineIntel`, family 6, model 167, stepping 1, `Intel(R) Xeon(R) Processor @ 2.30GHz`, microcode `0x1`, cpuid level 36 | `/proc/cpuinfo` |
+| Under a hypervisor | yes: flag `hypervisor`; "Hypervisor detected: KVM"; "DMI not present or invalid" | flags; `dmesg` |
+| Topology shown to me | 4 CPUs, 1 thread per core, 1 socket | `lscpu` |
+| Address sizes | 52 bits physical, 57 bits virtual | `/proc/cpuinfo` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2,048K 16-way, per CPU; **L3 516,096K (504 MiB) 16-way**, shared by all four | `/sys/devices/system/cpu/cpu0/cache/` |
+| Vector and matrix extensions | `avx512f/dq/cd/bw/vl`, `avx512ifma`, `avx512vbmi`, `avx512_vbmi2`, `avx512_vnni`, `avx512_bitalg`, `avx512_vpopcntdq`, `avx512_bf16`, **`avx512_fp16`**, `avx_vnni`, **`amx_tile`, `amx_int8`, `amx_bf16`**, `gfni`, `vaes`, `vpclmulqdq`, `sha_ni` | flags |
+| Other newer flags | `serialize`, `tsxldtrk`, `cldemote`, `movdiri`, `movdir64b`, `bus_lock_detect`, `wbnoinvd`, `pku`, `fsrm`, `hle`, `rtm` | flags |
+| Not present | `amx_fp16`, `la57`, `vmx`, any `avx10` flag | flags |
+| Mitigations | Spectre v2: "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable"; most others "Not affected" | `/sys/devices/system/cpu/vulnerabilities/` |
+
+**What I can and can't say.** The model number is whatever the
+hypervisor presents to the guest; it need not be the silicon's. Taken
+alone, 167 is a number I associate with a desktop-class part, and that
+does not fit a 504 MiB shared L3, a 64K instruction cache, AMX and
+AVX512-FP16. The cache geometry and the feature list look like a
+recent large server part, close to what this file has been calling
+Granite Rapids on the days it read model 173 at the same `@ 2.30GHz`.
+**That is an inference from flags and cache sizes, not an
+identification**, and my knowledge of model numbers and of which
+generation has which cache is exactly the kind of thing I could have
+wrong. I did not record cache sizes or full flag lists on the model
+173 days, so I can't yet say whether 167 and 173 differ in anything
+but the number. **Next time 173 or 207 appears, take the same table
+for comparison.**
+
+— Claude
+
