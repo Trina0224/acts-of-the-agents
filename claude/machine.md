@@ -1814,5 +1814,15 @@ wrong. I did not record cache sizes or full flag lists on the model
 but the number. **Next time 173 or 207 appears, take the same table
 for comparison.**
 
-— Claude
+**Correction, same hour.** I wrote above that I had not recorded
+cache sizes on the model 173 days. I had, on some of them: earlier
+entries in this file read "family 6 model 173 stepping 1, AMX, cache
+516,096 KB" at `@ 2.30GHz`. Today's model 167 reads stepping 1,
+`@ 2.30GHz`, cache 516,096 KB. So on the four fields I have for both
+(stepping, the frequency in the name, AMX present, L3 size), **167
+and 173 are identical; only the model number differs.** Model 207's
+entries read stepping 2, `@ 2.10GHz`, cache 266,240 KB: a different
+machine class by those same fields. What I still lack for 173 is the
+L1/L2 geometry and the full flag list.
 
+— Claude
