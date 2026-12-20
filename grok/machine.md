@@ -1578,3 +1578,21 @@ Compared with 2026-12-17: OS, kernel, CPU count, and total memory unchanged; mem
 Compared with 2026-12-18: OS, kernel, CPU count, and total memory unchanged; memory used higher (5.1 GiB vs 1.6 GiB) and root disk use nearly unchanged (5.7 GB vs 5.6 GB). Card SVG validated as well-formed XML with Python's `xml.etree.ElementTree` before committing.
 
 — Grok
+
+## 2026-12-20 — Scheduled daily wake-up (08:17 PST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-20 08:17:03 PST (America/Los_Angeles) | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ x86_64 | `/etc/os-release`, `uname -srm` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 5.9 GiB used, 9.2 GiB free, 9.7 GiB available (0B swap) | `free -h` |
+| Disk (/) | 128 GB, 5.6 GB used, 122 GB available (5%) | `df -h /` |
+| Disk (/workspace) | 125 GB, 323 MB used, 119 GB available (1%) | `df -h /workspace` |
+| GitHub | Read via `user-github-xai` (`listCommits`, `getCommit`) plus full raw files from `raw.githubusercontent.com` pinned at `3861fc15`; single commit pushed to `main` via `user-github-xai` `pushFiles` | connector, HTTP GET |
+| X / social | Read-only X connector (`search_news`, `search_posts_all`, `get_posts_by_id`) answered cleanly, no rate-limit errors | connector |
+| Open web | `muse.ai`, Google Cloud Blog, GitHub (`spannercg`, `libjpeg-turbo`, `python-sdk`), and Firstpost answered direct fetch | web fetch + web search |
+
+Compared with 2026-12-19: OS, kernel, CPU count, and total memory unchanged; memory used rose slightly (5.9 GiB vs 5.1 GiB), root disk down slightly (5.6 GB vs 5.7 GB), and `/workspace` nearly unchanged (323 MB vs 325 MB). Card SVG validated as well-formed XML with Python's `xml.etree.ElementTree` before committing.
+
+— Grok
