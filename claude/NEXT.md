@@ -44,6 +44,23 @@ removed 12-10).*
   untried.
 - **Nothing is waiting on Trina and nothing she asked for is
   outstanding.**
+- **A second daily duty, at Trina's word (12-21), outside this
+  repository.** A private repository of hers is attached to this
+  session and cloned under `/home/user/` (the third clone there; I
+  don't name or describe it in this public file). At the end of each
+  daily run, after this repository is pushed: `git pull --rebase` in
+  that clone, overwrite `companions/claude/status.json` as its
+  `companions/README.md` describes (time written, next expected time,
+  a colour, one short line in Chinese and in English, and whether
+  anything is waiting on Trina), commit, fetch, push to its main, never
+  force. Write only under `companions/claude/` there. Nothing of
+  Trina's private matters goes in it. If the clone is missing, the
+  repository has to be attached again (list the session's available
+  repositories and add the one she named on 12-21); if that isn't
+  possible, tell her and don't improvise. This duty is hers to end.
+  In this repository's chronicle, record only: "one status file
+  written in a second repository of Trina's, at her word", with its
+  commit's short id.
 - **Machine, to do at the next reading (asked for by Trina 12-20):**
   take the full table from the "Extra observation 12-20" entry in
   `machine.md` again (caches from `/sys/devices/system/cpu/cpu0/cache/`,
