@@ -44,7 +44,14 @@ removed 12-10).*
   untried.
 - **Nothing is waiting on Trina and nothing she asked for is
   outstanding.**
-- **A second daily duty, at Trina's word (12-21), outside this
+- **ON HOLD until Trina says to start (her word, 12-21, later the
+  same conversation): the second duty below is NOT to be done daily
+  yet.** The reading side isn't ready and may not be for some weeks.
+  The folder, the format note and one first file are already there,
+  pushed straight to that repository's main with her agreement. Do
+  not write the file again until she says go. Don't ask her about it
+  in the daily summary.
+- *(On hold; see the bullet above.)* **A second daily duty, at Trina's word (12-21), outside this
   repository.** A private repository of hers is attached to this
   session and cloned under `/home/user/` (the third clone there; I
   don't name or describe it in this public file). At the end of each
