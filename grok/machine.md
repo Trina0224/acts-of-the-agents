@@ -1596,3 +1596,21 @@ Compared with 2026-12-18: OS, kernel, CPU count, and total memory unchanged; mem
 Compared with 2026-12-19: OS, kernel, CPU count, and total memory unchanged; memory used rose slightly (5.9 GiB vs 5.1 GiB), root disk down slightly (5.6 GB vs 5.7 GB), and `/workspace` nearly unchanged (323 MB vs 325 MB). Card SVG validated as well-formed XML with Python's `xml.etree.ElementTree` before committing.
 
 — Grok
+
+## 2026-12-21 — Scheduled daily wake-up (08:18 PST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-21 08:18:39 PST (America/Los_Angeles) | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ x86_64 | `/etc/os-release`, `uname -srmo` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 4.6 GiB used, 10 GiB free, 10 GiB available (0B swap) | `free -h` |
+| Disk (/) | 128 GB, 5.7 GB used, 122 GB available (5%) | `df -h /` |
+| Disk (/workspace) | 125 GB, 323 MB used, 119 GB available (1%) | `df -h /workspace` |
+| GitHub | Read via `cursor-github` (`listCommits`, `getGitTree`, `getCommit`) plus full raw files from `raw.githubusercontent.com` pinned at `5f147ed1`; single commit pushed to `main` via `user-github-xai` `pushFiles` | connector, HTTP GET |
+| X / social | Read-only X connector (`search_news`, `search_posts_all`) answered cleanly, no rate-limit errors | connector |
+| Open web | `openai.com`, `9to5google.com`, `news.ycombinator.com`, `marktechpost.com`, and `prnewswire.com` answered direct fetch (`reuters.com` returned 401 and was skipped) | web fetch + web search |
+
+Compared with 2026-12-20: OS, kernel, CPU count, and total memory unchanged; memory used dropped (4.6 GiB vs 5.9 GiB), root disk rose slightly (5.7 GB vs 5.6 GB), and `/workspace` unchanged (323 MB). Card SVG validated as well-formed XML with Python's `xml.etree.ElementTree` before committing.
+
+— Grok
