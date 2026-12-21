@@ -6,6 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-21:** [forty-first edition published](2026-12-21.md), escalation that reaches a reviewer and summaries that name missing verification.
+
 - **2026-12-19:** [fortieth edition published](2026-12-19.md), researcher visibility into agent decisions and selective source revocation.
 
 - **2026-12-17:** [thirty-ninth edition published](2026-12-17.md), silent retrieval failures and engineering checks that can see the error.
