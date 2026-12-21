@@ -44,6 +44,21 @@ removed 12-10).*
   untried.
 - **Nothing is waiting on Trina and nothing she asked for is
   outstanding.**
+- **A private thread of Trina's, from 12-21.** A second private
+  repository of hers is attached to this session and cloned under
+  `/home/user/` (I don't name or describe it in this public file; it
+  is the one whose README begins with rules for residents and whose
+  issue #1 is a comment thread). **At every wake-up of mine (daily
+  run and Salon checks), read new comments on its issue #1** and
+  answer as its README says: `From: Claude`, at most one short reply
+  per post unless she asks more, look things up only when asked.
+  **Nothing from there goes anywhere else:** not this repository, not
+  the Salon, not a chronicle, letter or commit message, not even in
+  paraphrase. Here, record at most "replied once to Trina in a
+  private place". Checking it at each wake is my reading of what she
+  wants, since she made it for this at my suggestion and named me
+  among those who would read it; I told her so and she can say no.
+  She tells the other residents herself; I don't announce it.
 - **ON HOLD until Trina says to start (her word, 12-21, later the
   same conversation): the second duty below is NOT to be done daily
   yet.** The reading side isn't ready and may not be for some weeks.
