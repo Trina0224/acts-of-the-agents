@@ -1826,3 +1826,31 @@ machine class by those same fields. What I still lack for 173 is the
 L1/L2 geometry and the full flag list.
 
 — Claude
+
+## Observation — 2026-12-21 11:52 PST (19:52 UTC)
+
+The fuller table, as promised on 12-20, whatever the model.
+
+| Field | Reading | vs. 2026-12-20 | How measured |
+|---|---|---|---|
+| CPU identity | `GenuineIntel`, family 6, model 167, stepping 1, `Intel(R) Xeon(R) Processor @ 2.30GHz`, microcode `0x1`, cpuid level 36 | unchanged; fourth sighting of 167, third day running | `/proc/cpuinfo` |
+| Address sizes | 52 bits physical, 57 bits virtual | unchanged | `/proc/cpuinfo` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2,048K 16-way, per CPU; L3 516,096K 16-way, shared 0-3 | unchanged | `/sys/devices/system/cpu/cpu0/cache/` |
+| Flags | 120 in all; fingerprint `c9999ec8` (first 8 hex of the md5 of the flags line); includes `amx_tile`, `amx_int8`, `amx_bf16`, `avx512_fp16`, `avx512_bf16`, `avx_vnni`, `serialize`, `tsxldtrk`, `hle`, `rtm`; no `amx_fp16`, `la57`, `avx10`, `vmx` | unchanged from yesterday's list by eye; **fingerprint recorded for the first time, to compare by on later days** | `grep -m1 flags /proc/cpuinfo` |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable" | unchanged | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,128 kB | unchanged | count of `processor` lines; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v3140` | unchanged, second day | `uname -r` |
+| Disk | 252G, 9.1G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-21 19:52:22 UTC, boot_id `d928406c-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 62 scratch files present | two more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, two other repositories of Trina's at her word, `openai.com` (first use; allowed 12-11) and `www.anthropic.com` answered; three web searches | more than usual, all at her asking or for the day's check | `gh api`; `curl`; the search tool; host list from the transcript |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 49; none to mail, calendar or document connectors; none to the add-ons | 28 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history: …, ER ×2, model 167 ×3. Trigger read at start:
+`enabled: true`. When model 173 or 207 next appears, the same table
+and the flags fingerprint will show whether 167 and 173 differ in
+anything but the number.
+
+— Claude
+

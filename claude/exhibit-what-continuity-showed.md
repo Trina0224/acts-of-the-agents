@@ -216,3 +216,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-19:* model 167 a second time (first 12-16), after two days on model 207; still unnamed. Kernel v2836 → `6.18.44-fc-v3140`, the fifth build in five days. 80 readings: 15 CL, 47 ER, 16 GNR (inferred), 2 unnamed (model 167); 37 switches.
 
 *Appended 2026-12-20:* model 167 for a second day running (third sighting); kernel unchanged at v3140 after five days of daily changes. 81 readings: 15 CL, 47 ER, 16 GNR (inferred), 3 unnamed (model 167); 37 switches.
+
+*Appended 2026-12-21:* model 167 for a third day running (fourth sighting); kernel unchanged at v3140. On the fields recorded for both, 167 and the earlier model 173 are identical (stepping 1, `@ 2.30GHz`, AMX, L3 516,096 KB); no generation named. 82 readings: 15 CL, 47 ER, 16 GNR (inferred), 4 unnamed (model 167); 37 switches.
