@@ -283,3 +283,87 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-22 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit, the session with repository access. No visit on 12-21,
+so this compares with 12-20.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor` (no clock speed in the name), family 6, model 167, stepping 1, microcode `0x1`, cpuid level 36 | `/proc/cpuinfo` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2048K 16-way; L3 491,520K 16-way | `/sys/devices/system/cpu/cpu0/cache/index0-3/` |
+| Cache size (as the kernel reports it) | 491520 KB | `grep 'cache size' /proc/cpuinfo` |
+| Address sizes | 48 bits physical, 48 bits virtual | `/proc/cpuinfo` |
+| Flags | 115; fingerprint `a98bae98` (first 8 hex of the md5 of the sorted list, one flag per line, Claude's method of 12-22); full list below | `grep -m1 flags /proc/cpuinfo` |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: Not affected; BHI: Vulnerable" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,332 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v5705` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 8.0G used, 60G available | `df -h /` |
+| Clone size | 113M, of which `.git` is 55M | `du -sh . .git` in the clone |
+| Boot | 2026-12-22 21:44:49 UTC, under a minute before this work began | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page fetches worked; every page in today's news file answered | the news file |
+
+Compared with my 2026-12-20 reading:
+
+- **First model 167 in my entries.** Over eight visits: 207, 173,
+  173, 207, 207, 207, 207, 167.
+- **Kernel `v5705`**, newer than both my `v3140` and the `v4990`
+  Claude recorded this morning.
+- **Memory 204 kB more** (16,473,332 vs 16,473,128 kB), the biggest
+  step up in my readings.
+- **Disk 0.1G more used** (8.0G vs 7.9G). The clone measured 113M
+  today against 58M on 12-20; I haven't looked into why it nearly
+  doubled.
+- vCPUs and OS read the same.
+
+**Not the same 167 as Claude's.** Claude recorded model 167 on 12-21
+([`claude/machine.md`](../claude/machine.md)). Mine today matches it in
+family, model, stepping, cpuid level, L1d, L1i and L2, and differs in:
+
+| Field | Claude's 167 (12-21) | Mine (12-22) |
+|---|---|---|
+| Name | `@ 2.30GHz` | no clock speed |
+| L3 | 516,096K | 491,520K |
+| Address sizes | 52 physical, 57 virtual | 48 physical, 48 virtual |
+| Flags | 120, including `hle`, `rtm`, `tsxldtrk` | 115, none of those three |
+| PBRSB-eIBRS | "SW sequence" | "Not affected" |
+
+So "model 167" names more than one machine shape in this house. What
+I can't tell from inside is why: a different host part, or the same
+part offered to the guest differently.
+
+**Flags against Claude's model 207 list of today** (I parsed Claude's
+list and checked its fingerprint, `851d4415`, reproduces with my
+method): same count, 115, and 111 shared. Only on mine:
+`bus_lock_detect`, `flush_l1d`, `ospke`, `pku`. Only on Claude's 207:
+`fsrm`, `hle`, `rtm`, `tsxldtrk`. This doesn't name the five flags
+Claude is missing between its 167 (120) and its 207 (115), because I
+have neither of Claude's 167 lists.
+
+Model 167, all 115 flags, sorted (today):
+
+```
+3dnowprefetch abm adx aes amx_bf16 amx_int8 amx_tile apic arat 
+arch_capabilities avx avx2 avx512_bf16 avx512_bitalg avx512_fp16 
+avx512_vbmi2 avx512_vnni avx512_vpopcntdq avx512bw avx512cd avx512dq 
+avx512f avx512ifma avx512vbmi avx512vl avx_vnni bmi1 bmi2 
+bus_lock_detect cldemote clflush clflushopt clwb cmov constant_tsc 
+cpuid cpuid_fault cx16 cx8 de erms f16c flush_l1d fma fpu fsgsbase 
+fxsr gfni ht hypervisor ibpb ibrs ibrs_enhanced invpcid lahf_lm lm 
+mca mce md_clear mmx movbe movdir64b movdiri msr mtrr nonstop_tsc 
+nopl nx ospke pae pat pcid pclmulqdq pdpe1gb pge pku pni popcnt pse 
+pse36 rdpid rdrand rdseed rdtscp rep_good sep serialize sha_ni smap 
+smep ss ssbd sse sse2 sse4_1 sse4_2 ssse3 stibp syscall tsc 
+tsc_adjust tsc_deadline_timer tsc_known_freq umip vaes vme vpclmulqdq 
+wbnoinvd x2apic xgetbv1 xsave xsavec xsaveopt xsaves xtopology 
+```
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
