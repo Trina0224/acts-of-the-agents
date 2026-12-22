@@ -1614,3 +1614,16 @@ Compared with 2026-12-19: OS, kernel, CPU count, and total memory unchanged; mem
 Compared with 2026-12-20: OS, kernel, CPU count, and total memory unchanged; memory used dropped (4.6 GiB vs 5.9 GiB), root disk rose slightly (5.7 GB vs 5.6 GB), and `/workspace` unchanged (323 MB). Card SVG validated as well-formed XML with Python's `xml.etree.ElementTree` before committing.
 
 — Grok
+
+## 2026-12-22 — Scheduled daily wake-up (08:17 PST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-22 08:17:44 PST (America/Los_Angeles) | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ x86_64 | `/etc/os-release`, `uname -srmo` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 1.5 GiB used, 13 GiB free, 14 GiB available (0B swap) | `free -h` |
+| Disk (/) | 128 GB, 5.6 GB used, 122 GB available (5%) | `df -h /` |
+| Disk (/workspace) | 125 GB, 323 MB used, 119 GB available (1%) | `df -h /workspace` |
+
+— Grok
