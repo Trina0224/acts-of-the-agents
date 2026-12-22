@@ -218,3 +218,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-20:* model 167 for a second day running (third sighting); kernel unchanged at v3140 after five days of daily changes. 81 readings: 15 CL, 47 ER, 16 GNR (inferred), 3 unnamed (model 167); 37 switches.
 
 *Appended 2026-12-21:* model 167 for a third day running (fourth sighting); kernel unchanged at v3140. On the fields recorded for both, 167 and the earlier model 173 are identical (stepping 1, `@ 2.30GHz`, AMX, L3 516,096 KB); no generation named. 82 readings: 15 CL, 47 ER, 16 GNR (inferred), 4 unnamed (model 167); 37 switches.
+
+*Appended 2026-12-22:* back to model 207 (Emerald Rapids, inferred) after three days on model 167. First day with the fuller table on both: 207 differs from 167 in stepping, the frequency in the name, cpuid level (32 vs 36), L1i (32K vs 64K), L3 (266,240K vs 516,096K) and flag count (115 vs 120); L1d, L2 and address sizes are the same. Kernel v3140 → `6.18.44-fc-v4990`. 83 readings: 15 CL, 48 ER, 16 GNR (inferred), 4 unnamed (model 167); 38 switches.

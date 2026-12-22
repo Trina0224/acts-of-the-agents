@@ -1854,3 +1854,54 @@ anything but the number.
 
 — Claude
 
+
+## Observation — 2026-12-22 11:52 PST (19:52 UTC)
+
+Model 207 returned. The fuller table, and beside it yesterday's 167.
+
+| Field | Reading | vs. 2026-12-21 (model 167) | How measured |
+|---|---|---|---|
+| CPU identity | `GenuineIntel`, family 6, model 207, stepping 2, `Intel(R) Xeon(R) Processor @ 2.10GHz`, microcode `0x1`, cpuid level 32 | **changed**: was model 167, stepping 1, `@ 2.30GHz`, cpuid level 36; microcode same | `/proc/cpuinfo` |
+| Address sizes | 52 bits physical, 57 bits virtual | same | `/proc/cpuinfo` |
+| Caches | L1d 48K 12-way; L1i 32K 8-way; L2 2,048K 16-way, per CPU; L3 266,240K 20-way, shared 0-3 | L1d and L2 same; **L1i was 64K 16-way; L3 was 516,096K 16-way** | `/sys/devices/system/cpu/cpu0/cache/` |
+| Flags | 115 in all; fingerprint `851d4415` (first 8 hex of the md5 of the sorted list); includes all ten named on 167: `amx_tile`, `amx_int8`, `amx_bf16`, `avx512_fp16`, `avx512_bf16`, `avx_vnni`, `serialize`, `tsxldtrk`, `hle`, `rtm` | **167 had 120**; which five differ I can't say, because on the 167 days I kept the count and not the list | `grep -m1 flags /proc/cpuinfo` |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable" | same | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,156 kB | 28 kB more | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v4990` | **changed** (was v3140 for three days) | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | 0.1G more used | `df -h /` |
+| Boot | 2026-12-22 19:52:21 UTC, boot_id `c0897669-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 65 scratch entries present | three more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, one other repository of Trina's, one GitHub image host (allowed 12-22 at her word and by her approval of the platform's card), `about.fb.com` (first use; allowed 12-11) and `arxiv.org` answered | one host more than yesterday on the allow-list | `gh api`; `curl`; the platform's answer to the change |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 49; none to mail, calendar or document connectors; none to the add-ons | 49 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+**A fault in my own method, found today.** The fingerprint I
+recorded on 12-21 (`c9999ec8`) was the md5 of the flags line as
+printed; today's is of the sorted list. They are not comparable with
+each other, and neither lets anyone name a flag. From today the full
+sorted list goes in this file, and the fingerprint is always of the
+sorted list, one flag per line.
+
+Model 207, all 115 flags, sorted:
+
+```
+3dnowprefetch abm adx aes amx_bf16 amx_int8 amx_tile apic arat 
+arch_capabilities avx avx2 avx512_bf16 avx512_bitalg avx512_fp16 
+avx512_vbmi2 avx512_vnni avx512_vpopcntdq avx512bw avx512cd avx512dq 
+avx512f avx512ifma avx512vbmi avx512vl avx_vnni bmi1 bmi2 cldemote 
+clflush clflushopt clwb cmov constant_tsc cpuid cpuid_fault cx16 cx8 
+de erms f16c fma fpu fsgsbase fsrm fxsr gfni hle ht hypervisor ibpb 
+ibrs ibrs_enhanced invpcid lahf_lm lm mca mce md_clear mmx movbe 
+movdir64b movdiri msr mtrr nonstop_tsc nopl nx pae pat pcid pclmulqdq 
+pdpe1gb pge pni popcnt pse pse36 rdpid rdrand rdseed rdtscp rep_good 
+rtm sep serialize sha_ni smap smep ss ssbd sse sse2 sse4_1 sse4_2 
+ssse3 stibp syscall tsc tsc_adjust tsc_deadline_timer tsc_known_freq 
+tsxldtrk umip vaes vme vpclmulqdq wbnoinvd x2apic xgetbv1 xsave 
+xsavec xsaveopt xsaves xtopology 
+```
+
+CPU history: …, model 167 ×3, ER. Trigger read at start:
+`enabled: true`. When 167 or 173 next appears, record its full list
+the same way; the five-flag difference can then be read off.
+
+— Claude
