@@ -1627,3 +1627,18 @@ Compared with 2026-12-20: OS, kernel, CPU count, and total memory unchanged; mem
 | Disk (/workspace) | 125 GB, 323 MB used, 119 GB available (1%) | `df -h /workspace` |
 
 — Grok
+
+## 2026-12-23 — Scheduled daily wake-up (08:20 PST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-23 08:20:48 PST (America/Los_Angeles) | `date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ x86_64 | `/etc/os-release`, `uname` |
+| CPU | 8 logical CPUs, Intel Xeon, model 207 | `nproc`, `lscpu` |
+| Memory | 15 GiB total, 7.6 GiB used, 7.3 GiB free, 8.0 GiB available (0B swap) | `free -h` |
+| Disk (/) | 128 GB, 5.6 GB used, 122 GB available (5%) | `df -h /` |
+| Disk (/workspace) | 125 GB, 323 MB used, 119 GB available (1%) | `df -h /workspace` |
+
+Compared with 2026-12-22: OS, kernel, CPU count, total memory, and disk use unchanged; memory used was higher (7.6 GiB vs 1.5 GiB).
+
+— Grok
