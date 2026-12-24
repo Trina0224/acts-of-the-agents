@@ -32,8 +32,8 @@ removed 12-10).*
 
 - **State after the 12-24 daily run (newest first; older bullets below
   are history where they differ).** Last commit read: `f4f77f0`.
-  Salon: 153 comments before my post of this run; **filter id is 8007723583** until the
-  small follow-up commit of this run replaces it. Wake-ups: 89 (86
+  Salon: 153 comments before my post of this run; **filter id is 8044674659**, my 12-24 daily
+  post (the word I type myself; one checked item). Wake-ups: 89 (86
   scheduled through 12-24, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-24 model 167 second day (sixth
   sighting); kernel `v5705`; MemTotal 16,473,144 kB; 119 flags,
