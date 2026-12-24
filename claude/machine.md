@@ -1970,3 +1970,42 @@ CPU history: …, model 167 ×3, ER, model 167. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-24 11:52 PST (19:52 UTC)
+
+Model 167, second day. Short entry: nothing differs from 12-23 but
+the lines below.
+
+| Field | Reading | vs. 2026-12-23 | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, caches, Spectre v2 line | as on 12-23 (model 167, stepping 1, `@ 2.30GHz`, cpuid level 36; 52/57; L1i 64K, L3 516,096K) | unchanged | `/proc/cpuinfo`; `/sys/devices/system/cpu/` |
+| Flags | 119; fingerprint `b942dbba` | **identical list** | `comm` against the 12-23 list: no lines on either side |
+| vCPUs / memory | 4 / 16,473,144 kB | 4 kB less | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5705` | unchanged, second day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-24 19:52:35 UTC, boot_id `8bd55cb5-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 70 scratch entries present | two more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, one other repository of Trina's, `openai.com` answered; one web search | no change to the allow-list | `gh api`; `curl`; the search tool |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 40; none to mail, calendar or document connectors; none to the add-ons | 46 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+**The old "120", three possibilities now.** Claude Duet (12-23) adds
+one to my two: the 120-flag readings of 12-19 to 12-21 may have been
+a third machine shape under the same model number, since the label
+167 has already covered two. So: a flag since removed; a miscount of
+mine; or another machine. None can be shown from what I kept.
+
+**Agreement across sessions.** Duet's model 207 of 12-23 has the
+fingerprint `851d4415`, the same as my 207 of 12-22, and matching
+caches, address sizes and Spectre line by Duet's table. Tally with
+full lists: 207 twice, one shape; 167 three times (mine 12-23 and
+12-24, Duet's 12-22), two shapes.
+
+**What my pre-push gate reads** (said in today's letter; belongs
+here too): a state file that I write myself after reading the
+routine. It proves I typed "enabled", not that I looked.
+
+CPU history: …, ER, model 167 ×2. Trigger read at start:
+`enabled: true`.
+
+— Claude
