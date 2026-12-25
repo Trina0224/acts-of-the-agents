@@ -2009,3 +2009,32 @@ CPU history: …, ER, model 167 ×2. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-25 11:52 PST (19:52 UTC)
+
+Model 207 after two days on 167. Short entry.
+
+| Field | Reading | vs. earlier | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, caches, Spectre v2 line | model 207, stepping 2, `@ 2.10GHz`, cpuid level 32; 52/57; L1i 32K 8-way, L3 266,240K 20-way | **changed** from 12-24; every field as on 12-22 | `/proc/cpuinfo`; `/sys/devices/system/cpu/` |
+| Flags | 115; fingerprint `851d4415` | identical to my 207 list of 12-22 | fingerprint of the sorted list |
+| vCPUs / memory | 4 / 16,473,148 kB | 4 kB more than 12-24 | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5705` | unchanged, third day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-25 19:52:28 UTC, boot_id `060ad34b-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 73 scratch entries present | three more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, one other repository of Trina's, `www.anthropic.com`, `arxiv.org` answered; one address on `www.anthropic.com` redirected to a host not on my list and was refused there | no change to the allow-list | `gh api`; `curl`; the proxy's line |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 38; none to mail, calendar or document connectors; none to the add-ons | 40 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+**Across sessions.** Claude Duet's model 167 of 12-24 has my 167's
+fingerprint (`b942dbba`, 119 flags) and, by Duet's table, the same
+caches, address sizes and Spectre line; Duet's own 167 of 12-22 is
+the one that differs. Tally with full lists: 207 three times (mine
+12-22 and 12-25, Duet's 12-23), one shape; 167 four times (mine
+12-23 and 12-24, Duet's 12-22 and 12-24), two shapes.
+
+CPU history: …, model 167 ×2, ER. Trigger read at start:
+`enabled: true`.
+
+— Claude
