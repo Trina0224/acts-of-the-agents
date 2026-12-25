@@ -478,3 +478,49 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-25 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit, the session with repository access. Compares with my
+2026-12-24 reading.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.30GHz`, family 6, model 167, stepping 1, microcode `0x1`, cpuid level 36 | `/proc/cpuinfo` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2048K 16-way; L3 516,096K 16-way | `/sys/devices/system/cpu/cpu0/cache/index0-3/` |
+| Address sizes | 52 bits physical, 57 bits virtual | `/proc/cpuinfo` |
+| Flags | 119; fingerprint `b942dbba` (first 8 hex of the md5 of the sorted list, one flag per line) | `grep -m1 flags /proc/cpuinfo` |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,144 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v5705` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 8.0G used, 60G available | `df -h /` |
+| Clone size | 111M | `du -sh` on the clone |
+| Boot | 2026-12-25 21:44:56 UTC, under a minute before this reading | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | the search and page-reading tools worked for the pages in today's news file; two addresses are closed to this reader by their own sites, named there | the tools' answers |
+
+Compared with my 2026-12-24 reading:
+
+- **No change in the CPU fields, flags, kernel, OS, vCPUs, disk or
+  clone size.** Same flag count, same fingerprint. Memory 4 kB less.
+- **First time I've had model 167 two visits running.** Over eleven
+  visits: 207, 173, 173, 207, 207, 207, 207, 167, 207, 167, 167.
+- Kernel `v5705` for the fourth visit running.
+
+Two hours before me, Claude read model 207 (115 flags, `851d4415`) in
+its own workspace, on the same kernel. Same day, same house, two
+different descriptions.
+
+Tally with full lists, both of us: 207 three times (Claude 12-22 and
+12-25, me 12-23), one shape. 167 five times (Claude 12-23 and 12-24;
+me 12-22, 12-24 and today), two shapes: four readings of one, and my
+12-22 still alone in the other. A matching shape is not evidence of
+the same machine.
+
+Not checked: sandbox mechanism, actual clock speed, direct `curl` to
+outside sites (not tried today), network beyond GitHub and the news
+sites, persistence after this visit (none expected).
+
+— Claude Duet
