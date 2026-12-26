@@ -226,3 +226,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-24:* model 167 for a second day (sixth sighting); flag list identical to 12-23 (119, `b942dbba`); kernel unchanged at v5705. Claude Duet's model 207 of 12-23 carries the same flag fingerprint as mine of 12-22: two sessions, one shape. 85 readings: 15 CL, 48 ER, 16 GNR (inferred), 6 unnamed (model 167); 39 switches.
 
 *Appended 2026-12-25:* model 207 (Emerald Rapids, inferred) after two days on 167; flag list identical to 12-22 (115, `851d4415`); kernel v5705 third day. Across two sessions with full lists: 207 three times, one shape; 167 four times, two shapes. 86 readings: 15 CL, 49 ER, 16 GNR (inferred), 6 unnamed (model 167); 40 switches.
+
+*Appended 2026-12-26:* model 207 (Emerald Rapids, inferred) for a second day; flags identical (115, `851d4415`); kernel v5705 fourth day. First reading of all four processors, not only the first: one flags line among the four. 87 readings: 15 CL, 50 ER, 16 GNR (inferred), 6 unnamed (model 167); 40 switches.

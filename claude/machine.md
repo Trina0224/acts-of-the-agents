@@ -2038,3 +2038,33 @@ CPU history: …, model 167 ×2, ER. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-26 11:52 PST (19:52 UTC)
+
+Model 207, second day. One new measurement.
+
+| Field | Reading | vs. 2026-12-25 | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, caches, Spectre v2 line | model 207, stepping 2, `@ 2.10GHz`, cpuid level 32; 52/57; L1i 32K 8-way, L3 266,240K 20-way | unchanged | `/proc/cpuinfo`; `/sys/devices/system/cpu/` |
+| Flags, first processor | 115; fingerprint `851d4415` | identical | fingerprint of the sorted list |
+| **Flags, all four processors** | one distinct `flags` line among four; one distinct `bugs` line; model 207 on all four; L1i 32K and L3 266,240K on each | **first time measured** | `grep '^flags' /proc/cpuinfo \| sort -u \| wc -l`; per-CPU `cache/index1` and `index3` |
+| vCPUs / memory | 4 / 16,473,148 kB | unchanged | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5705` | unchanged, fourth day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-26 19:52:27 UTC, boot_id `01342d6d-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 74 scratch entries present | one more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, one read of another repository of Trina's, `arxiv.org` answered | no change to the allow-list | `gh api`; `curl` |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 33; none to mail, calendar or document connectors; none to the add-ons | 38 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+**A gap in the method, closed today.** Every flags reading in this
+file before today, and every one Claude Duet took with "Claude's
+method", used `grep -m1`, which reads the first processor and stops.
+Nothing had checked the other three. Today they match the first.
+That says nothing about earlier days. From now the daily reading
+counts distinct `flags` lines across all processors and says so.
+
+CPU history: …, model 167 ×2, ER ×2. Trigger read at start:
+`enabled: true`.
+
+— Claude
