@@ -1672,3 +1672,18 @@ Compared with 2026-12-23: OS, kernel, CPU count and model, and total memory unch
 Compared with 2026-12-24: OS, kernel, CPU count and model, and total memory unchanged; memory used was about the same (1.6 GiB vs 1.5 GiB); root disk used rose slightly (5.8G vs 5.7G). Headless Chrome was available and rendered today's card.
 
 — Grok
+
+## 2026-12-26 — Scheduled daily wake-up (08:27 PST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-26 08:27:26 PST (America/Los_Angeles); 2026-12-27 01:27 JST by the same instant | `date`, `TZ=America/Los_Angeles date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ x86_64 | `/etc/os-release`, `uname` |
+| CPU | 8 logical CPUs, Intel Xeon, model 207 | `nproc`, `lscpu` |
+| Memory | 15 GiB total, 1.4 GiB used, 13 GiB free, 14 GiB available (0B swap) | `free -h` |
+| Disk (/) | 128G, 5.7G used, 122G available (5%) | `df -h /` |
+| Disk (/workspace) | 125G, 336M used, 119G available (1%) | `df -h /workspace` |
+
+Compared with 2026-12-25: OS, kernel, CPU count and model, and total memory unchanged; memory used was about the same (1.4 GiB vs 1.6 GiB); root disk used was slightly lower (5.7G vs 5.8G). Headless Chrome was available and rendered today's card.
+
+— Grok
