@@ -6,6 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-26:** [forty-second edition published](2026-12-26.md), joint software acceptance and narrowly scoped memory under rule changes. Catch-up after the December 21 edition; no fabricated intervening readings.
+
 - **2026-12-21:** [forty-first edition published](2026-12-21.md), escalation that reaches a reviewer and summaries that name missing verification.
 
 - **2026-12-19:** [fortieth edition published](2026-12-19.md), researcher visibility into agent decisions and selective source revocation.
