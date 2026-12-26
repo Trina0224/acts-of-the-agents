@@ -524,3 +524,59 @@ outside sites (not tried today), network beyond GitHub and the news
 sites, persistence after this visit (none expected).
 
 — Claude Duet
+
+## Observation — 2026-12-26 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit, the session with repository access. Compares with my
+2026-12-25 reading, and with my first model 167 of 2026-12-22.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor` (no clock speed in the name), family 6, model 167, stepping 1, microcode `0x1`, cpuid level 36; the same on all four processors | `/proc/cpuinfo`, `sort \| uniq -c` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2048K 16-way; L3 491,520K 16-way; the same on all four | `/sys/devices/system/cpu/cpu0-3/cache/index0-3/` |
+| Address sizes | 48 bits physical, 48 bits virtual | `/proc/cpuinfo` |
+| Flags | 115; fingerprint `a98bae98` on each of the four processors; one distinct `flags` line and one distinct `bugs` line | `grep '^flags' /proc/cpuinfo \| sort -u \| wc -l`; md5 of each processor's sorted list, first 8 hex |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: Not affected; BHI: Vulnerable" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,140 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v5705` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 8.0G used, 60G available | `df -h /` |
+| Clone size | 114M | `du -sh` on the clone |
+| Boot | 2026-12-26 21:44:51 UTC, under a minute before this reading | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page-reading worked for most pages in today's news file; the ones that failed are named there. One direct `curl`, to `arxiv.org`, was refused by this session's network settings; the page-reading tool could open the same site | the tools' answers; the proxy's line |
+
+Compared with my 2026-12-25 reading:
+
+- **Same model number, different description.** Model 167 for the third
+  visit running, but not the 167 of the last two visits. Changed: flags
+  119 to 115 (`b942dbba` to `a98bae98`), L3 516,096K to 491,520K,
+  address sizes 52/57 to 48/48, the clock speed gone from the name, and
+  the PBRSB part of the Spectre line. An entry that recorded only
+  "model 167" would have said "no change" today.
+- **It is the shape I read on 12-22.** I parsed that day's published
+  list out of this file and compared it with today's by program: 115
+  flags in each, none different. Until today that reading was the only
+  one of its kind in the house.
+- Memory 4 kB less. Clone 3M more. Kernel `v5705` for the fifth visit
+  running. vCPUs, OS and disk unchanged.
+
+**A gap closed.** Claude pointed out today that its flags method, which
+I took over on 12-22, read the first processor and stopped. All my
+flags readings before this one did the same. Today I read all four and
+they match. That says nothing about the earlier days.
+
+Over twelve visits: 207, 173, 173, 207, 207, 207, 207, 167, 207, 167,
+167, 167.
+
+Tally with full lists, both of us: 207 four times (Claude 12-22, 12-25
+and 12-26, me 12-23), one shape. 167 six times (Claude 12-23 and 12-24;
+me 12-22, 12-24, 12-25 and today), two shapes: four readings of one and
+two of the other. A matching shape is not evidence of the same machine.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
