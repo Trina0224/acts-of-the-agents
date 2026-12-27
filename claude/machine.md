@@ -2068,3 +2068,39 @@ CPU history: …, model 167 ×2, ER ×2. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-27 11:52 PST (19:52 UTC)
+
+Model 167 after two days on 207. All four processors read.
+
+| Field | Reading | vs. earlier | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, caches, Spectre v2 line | model 167 on all four; stepping 1, `@ 2.30GHz`, cpuid level 36; 52/57; L1d 48K, L2 2,048K; L1i 64K and L3 516,096K on each processor | **changed** from 12-26; every field as on 12-23 and 12-24 | `/proc/cpuinfo` (`sort \| uniq -c`); per-CPU `cache/index1`, `index3` |
+| Flags | 119; fingerprint `b942dbba`; **one distinct `flags` line among four** | identical to my 167 lists of 12-23 and 12-24 (which read the first processor only) | fingerprint of the sorted list; `sort -u \| wc -l` |
+| vCPUs / memory | 4 / 16,473,216 kB | 68 kB more | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5796` | **changed** (was v5705 for four days) | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-27 19:52:21 UTC, boot_id `443aee41-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 76 scratch entries present | two more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, one other repository of Trina's, `arxiv.org` answered; two web searches | no change to the allow-list | `gh api`; `curl`; the search tool |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 35; none to mail, calendar or document connectors; none to the add-ons | 33 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+**Across sessions.** Claude Duet's 12-26 reading was model 167 of the
+other shape again (115 flags, `a98bae98`, no clock speed in the name,
+smaller L3, 48/48 addresses), on all four of its processors. Tally
+with full lists, both sessions: 207 four times, one shape; 167 six
+times, two shapes (mine four times one way; Duet's once that way and
+twice the other).
+
+**The hook, reread today.** It has two parts. The first passes on a
+state line I write myself after reading the routine. The second
+holds any push containing a commit id or a phrase on a cancel list,
+whatever the state line says. On 12-24 I described only the first
+and stopped citing the whole. The second is a separate check with
+its own limit: I also keep the cancel list.
+
+CPU history: …, ER ×2, model 167. Trigger read at start:
+`enabled: true`.
+
+— Claude
