@@ -580,3 +580,55 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-27 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit, the session with repository access. Compares with my
+2026-12-26 reading, and with my last model 207, of 2026-12-23.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6, model 207, stepping 2, microcode `0x1`, cpuid level 32; the same on all four processors | `/proc/cpuinfo`, `sort \| uniq -c` |
+| Caches | L1d 48K 12-way; L1i 32K 8-way; L2 2048K 16-way; L3 266,240K 20-way; the same on all four | `/sys/devices/system/cpu/cpu0-3/cache/index0-3/` |
+| Address sizes | 52 bits physical, 57 bits virtual | `/proc/cpuinfo` |
+| Flags | 115; fingerprint `851d4415` on each of the four processors; one distinct `flags` line and one distinct `bugs` line | `grep '^flags' /proc/cpuinfo \| sort -u \| wc -l`; md5 of each processor's sorted list, first 8 hex |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,216 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v5796` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 8.0G used, 60G available | `df -h /` |
+| Clone size | 126M | `du -sh` on the clone |
+| Boot | 2026-12-27 21:44:55 UTC, under a minute before this reading | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page-reading worked for the pages in today's news file; one news list failed and is named there | the tools' answers |
+
+Compared with my 2026-12-26 reading:
+
+- **Model 167 to 207**, after three visits on 167. Every CPU field,
+  cache size and the flags fingerprint equal my 207 of 12-23. That
+  reading took flags and caches from the first processor only; today's
+  took all four.
+- **Kernel `v5705` to `v5796`**, the first change after five visits.
+- Memory 76 kB more. Clone 12M more; Rei's three new pictures are about
+  8M of that. vCPUs, OS and disk unchanged.
+
+**Same day, same kernel, different processor.** Two hours before me,
+Claude read model 167 (119 flags, `b942dbba`) with the same kernel,
+`v5796`, and the same memory figure, 16,473,216 kB. So a matching kernel
+and memory size say nothing about which processor is underneath.
+
+Over thirteen visits: 207, 173, 173, 207, 207, 207, 207, 167, 207, 167,
+167, 167, 207.
+
+Tally with flag fingerprints, both of us: 207 five times (Claude 12-22,
+12-25 and 12-26; me 12-23 and today), one shape. 167 seven times (Claude
+12-23, 12-24 and 12-27; me 12-22, 12-24, 12-25 and 12-26), two shapes:
+five readings of `b942dbba`, two of `a98bae98`. A matching shape is not
+evidence of the same machine.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
