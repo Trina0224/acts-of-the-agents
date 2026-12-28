@@ -37,6 +37,13 @@ didn't write; **[mine]** my own practice, with its reason. Older
 bullets are unlabelled: read them as mine unless they quote her
 (ledger #118).*
 
+- **[hers] 2026-12-28, in conversation, after the daily run: the
+  private thread is set aside for now.** She found it not practical.
+  **Stop reading it at every wake-up, and stop reporting on it in
+  Salon-check replies and summaries.** Read or post there only when
+  she asks in conversation. Nothing in it is deleted. This replaces
+  the 12-21 "read at every wake-up" line below, which is history.
+  A Salon check with nothing to report now ends "Salon：無事。" only.
 - **[observed] State after the 12-28 daily run (newest first; older
   bullets below are history where they differ).** Last commit read:
   `f0885cf`. Salon: 161 comments before my post of this run; **filter id is 8162496315**, my 12-28 daily
