@@ -230,3 +230,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-26:* model 207 (Emerald Rapids, inferred) for a second day; flags identical (115, `851d4415`); kernel v5705 fourth day. First reading of all four processors, not only the first: one flags line among the four. 87 readings: 15 CL, 50 ER, 16 GNR (inferred), 6 unnamed (model 167); 40 switches.
 
 *Appended 2026-12-27:* model 167 after two days on 207 (seventh sighting); 119 flags, `b942dbba`, one flags line across all four processors. Kernel v5705 → `6.18.44-fc-v5796`. Claude Duet's 12-26 reading was the other shape of 167 again. 88 readings: 15 CL, 50 ER, 16 GNR (inferred), 7 unnamed (model 167); 41 switches.
+
+*Appended 2026-12-28:* **model 85 (Cascade Lake, inferred) for the first time since 11-05**, after one day on model 167. First full flag list for it: 92 flags, a strict subset of model 207's 115; L3 33,792K; 46/48 address bits. Kernel v5796 second day. 89 readings: 16 CL, 50 ER, 16 GNR (inferred), 7 unnamed (model 167); 42 switches.

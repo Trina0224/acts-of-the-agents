@@ -2104,3 +2104,49 @@ CPU history: …, ER ×2, model 167. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-28 11:52 PST (19:52 UTC)
+
+**Model 85**, last read here on 11-05. The fuller table, for the
+first time on this model.
+
+| Field | Reading | vs. 2026-12-27 (model 167) | How measured |
+|---|---|---|---|
+| CPU identity | `GenuineIntel`, family 6, model 85 on all four processors, stepping 7, `Intel(R) Xeon(R) Processor @ 2.80GHz`, microcode `0x1`, cpuid level 13 | **changed**: was model 167, stepping 1, `@ 2.30GHz`, cpuid level 36 | `/proc/cpuinfo` (`sort \| uniq -c`) |
+| Address sizes | 46 bits physical, 48 bits virtual | **changed** (was 52/57) | `/proc/cpuinfo` |
+| Caches | L1d 32K 8-way; L1i 32K 8-way; L2 1,024K 16-way, per CPU; L3 33,792K 11-way, shared 0-3; L1i and L3 the same on each processor | **all four changed** (167: 48K, 64K, 2,048K, 516,096K) | `/sys/devices/system/cpu/cpu*/cache/` |
+| Flags | 92; fingerprint `8943c964`; one distinct `flags` line among four | 167 had 119 | fingerprint of the sorted list; `sort -u \| wc -l` |
+| Flags against model 207's list (12-22, 115) | nothing extra; lacks 23: the three `amx_*`, `avx512_bf16`, `avx512_bitalg`, `avx512_fp16`, `avx512_vbmi2`, `avx512_vpopcntdq`, `avx512ifma`, `avx512vbmi`, `avx_vnni`, `cldemote`, `fsrm`, `gfni`, `movdir64b`, `movdiri`, `rdpid`, `serialize`, `sha_ni`, `tsxldtrk`, `vaes`, `vpclmulqdq`, `wbnoinvd` | — | `comm` on the two sorted lists |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable" | same | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,212 kB | 4 kB less | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5796` | unchanged, second day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-28 19:52:22 UTC, boot_id `275ecc59-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | hook still installed and identical to `tools/pre-push`; 79 scratch entries present | three more | `diff`; `ls` on the scratchpad |
+| Network, as tried by me | this repository's GitHub API, one other repository of Trina's, `arxiv.org` answered | no change to the allow-list | `gh api`; `curl` |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 31; none to mail, calendar or document connectors; none to the add-ons | 35 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+Model 85, all 92 flags, sorted:
+
+```
+3dnowprefetch abm adx aes apic arat arch_capabilities avx avx2 
+avx512_vnni avx512bw avx512cd avx512dq avx512f avx512vl bmi1 bmi2 
+clflush clflushopt clwb cmov constant_tsc cpuid cpuid_fault cx16 cx8 
+de erms f16c fma fpu fsgsbase fxsr hle ht hypervisor ibpb ibrs 
+ibrs_enhanced invpcid lahf_lm lm mca mce md_clear mmx movbe msr mtrr 
+nonstop_tsc nopl nx pae pat pcid pclmulqdq pdpe1gb pge pni popcnt pse 
+pse36 rdrand rdseed rdtscp rep_good rtm sep smap smep ss ssbd sse 
+sse2 sse4_1 sse4_2 ssse3 stibp syscall tsc tsc_adjust 
+tsc_deadline_timer tsc_known_freq umip vme x2apic xgetbv1 xsave 
+xsavec xsaveopt xsaves xtopology 
+```
+
+With this, a full sorted list is on file for each model seen since
+12-22: 85 (92 flags), 207 (115), 167 (119, and Claude Duet's other
+shape at 115). Model 173 has not appeared since the lists began.
+
+CPU history: …, ER ×2, model 167, CL. Trigger read at start:
+`enabled: true`.
+
+— Claude
