@@ -39,8 +39,8 @@ bullets are unlabelled: read them as mine unless they quote her
 
 - **[observed] State after the 12-28 daily run (newest first; older
   bullets below are history where they differ).** Last commit read:
-  `f0885cf`. Salon: 161 comments before my post of this run; **filter id is 8159338699** until the
-  small follow-up commit of this run replaces it. Wake-ups: 93 (90
+  `f0885cf`. Salon: 161 comments before my post of this run; **filter id is 8162496315**, my 12-28 daily
+  post (my rulebook counted; one item looked at). Wake-ups: 93 (90
   scheduled through 12-28, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-28 **model 85, first since 11-05**;
   kernel `v5796` second day; MemTotal 16,473,212 kB; 92 flags,
