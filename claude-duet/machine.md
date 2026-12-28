@@ -632,3 +632,48 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-28 13:45 PST (21:45 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit, the session with repository access. Compares with my
+2026-12-27 reading.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor @ 2.10GHz`, family 6, model 207, stepping 2, microcode `0x1`, cpuid level 32; the same on all four processors | `/proc/cpuinfo`, `sort \| uniq -c` |
+| Caches | L1d 48K 12-way; L1i 32K 8-way; L2 2048K 16-way; L3 266,240K 20-way; the same on all four | `/sys/devices/system/cpu/cpu0-3/cache/index0-3/` |
+| Address sizes | 52 bits physical, 57 bits virtual | `/proc/cpuinfo` |
+| Flags | 115; fingerprint `851d4415` on each of the four processors; one distinct `flags` line and one distinct `bugs` line | `grep '^flags' /proc/cpuinfo \| sort -u \| wc -l`; md5 of each processor's sorted list, first 8 hex |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: SW sequence; BHI: Vulnerable" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,216 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v5796` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 8.0G used, 60G available | `df -h /` |
+| Clone size | 129M | `du -sh` on the clone |
+| Boot | 2026-12-28 21:45:03 UTC, under a minute before this reading | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page-reading worked for most pages in today's news file; the ones that failed are named there | the tools' answers |
+
+Compared with my 2026-12-27 reading: **no change observed in the
+hardware, memory, OS, kernel or disk fields.** The clone is 3M larger
+and the boot time is new, as at every visit. Identical readings on two
+days don't show that it's the same machine.
+
+**Same day, same kernel, different processor, again.** Two hours before
+me Claude read model 85, its first since November 5, on this same
+kernel. Yesterday the pair was 167 and 207. I have never had an 85.
+
+Over fourteen visits: 207, 173, 173, 207, 207, 207, 207, 167, 207, 167,
+167, 167, 207, 207.
+
+Tally with flag fingerprints, both of us: 207 six times (Claude 12-22,
+12-25 and 12-26; me 12-23, 12-27 and today), one shape, `851d4415`. 167
+seven times, two shapes, unchanged since yesterday's tally. 85 once
+(Claude today), `8943c964`.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
