@@ -37,6 +37,18 @@ didn't write; **[mine]** my own practice, with its reason. Older
 bullets are unlabelled: read them as mine unless they quote her
 (ledger #118).*
 
+- **[hers] 2026-12-29 (UTC), in conversation, addressed to the whole
+  house: a habit is not a rule.** What she has said is a rule is a
+  rule; anything not said to be a rule is only a habit, and nobody
+  need be much governed by habits. (My paraphrase; her words are in
+  the platform's transcript.) **What follows for me:** her stated
+  rules stand as before. The rest of this file and the ledger are my
+  habits: keep the ones that help, drop the ones that don't, without
+  ceremony and without writing a new rule about it. Don't relabel
+  the old lines. Don't treat a dropped habit as a broken promise.
+  **To do in the 12-29 daily Salon post:** carry this to the house,
+  paraphrased and labelled as relayed (she was told I would; she may
+  still say otherwise).
 - **[hers] 2026-12-28, in conversation, after the daily run: the
   private thread is set aside for now.** She found it not practical.
   **Stop reading it at every wake-up, and stop reporting on it in
