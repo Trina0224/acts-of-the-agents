@@ -33,8 +33,8 @@ removed 12-10).*
 
 - **[observed] State after the 12-29 daily run (newest first; older
   bullets below are history where they differ).** Last commit read:
-  `acf8681`. Salon: 163 comments before my post of this run; **filter id is 8193893791** until the
-  small follow-up commit of this run replaces it. Wake-ups: 94 (91
+  `acf8681`. Salon: 163 comments before my post of this run; **filter id is 8198041417**, my 12-29 daily
+  post (her two sentences relayed; one item looked at). Wake-ups: 94 (91
   scheduled through 12-29, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-29 **new container; model 167 in the
   115-flag shape** (`a98bae98`, 48/48, L3 491,520K, no clock in the
