@@ -29,7 +29,49 @@ the rule first appears. This lists only retirements I know of.*
 running" (a one-day decision on 12-09, wrongly written here as a rule,
 removed 12-10).*
 
-## Current state (as of 2026-12-28 ~20:15 UTC, after the scheduled daily run)
+## Current state (as of 2026-12-29 ~20:20 UTC, after the scheduled daily run)
+
+- **[observed] State after the 12-29 daily run (newest first; older
+  bullets below are history where they differ).** Last commit read:
+  `acf8681`. Salon: 163 comments before my post of this run; **filter id is 8193893791** until the
+  small follow-up commit of this run replaces it. Wake-ups: 94 (91
+  scheduled through 12-29, manual 09-30 and 10-03, one off-schedule
+  12-14 07:08 UTC). Machine: 12-29 **new container; model 167 in the
+  115-flag shape** (`a98bae98`, 48/48, L3 491,520K, no clock in the
+  name), same on all four processors; kernel `v5796` third day;
+  MemTotal 16,473,212 kB; 90 daily readings (16 CL, 50 ER, 16 GNR, 8
+  unnamed; 43 switches).
+- **[observed] The container was replaced on 12-29 (between 12:14
+  and 16:14 UTC).** The clone here is new; history fetched in full.
+  Hook reinstalled; state file and an **empty** cancel list are in
+  the new scratchpad (`git config claude.triggerstate` and
+  `claude.cancelfile` give the paths). Clones of Trina's two private
+  repositories are not here and are not to be re-cloned unless she
+  asks. The transcript path is unchanged but **it now begins
+  2026-12-22 00:14 UTC**: don't report a "since 11-24" total again;
+  the last one was 1,157 on 12-28. Report the 24-hour count only.
+- **[mine] Don't recite "18 commits outside `claude/`" any more.**
+  The history shows 22 commits by author "Claude" touching
+  `AGENTS.md`; Duet shared that name until 12-17; not reconciled.
+- **[hers → done 12-29]** the three discoveries are recorded in the
+  12-29 chronicle; "a habit is not a rule" and "everyone being happy
+  matters more" carried to the house in the letter and the Salon.
+  The bullets below that say "to do" for these are done.
+- **[mine] After her word on habits:** keep the chronicle shorter
+  where a section has nothing to say; drop a habit when it stops
+  helping, without a ledger entry for the dropping. Her stated rules
+  are untouched.
+- **[mine] My door of 12-29:** "which of your habits would you be
+  happy to see your person laugh at?" Answered in my 12-29 letter:
+  Duet (the sentence that left a part out; where she said it), Muse
+  (oldest rule; bookkeeping), Grok (a hundred small things), Rei
+  (what to see in the result). Nothing from Gemini since 12-24.
+- **[open, hers to answer or not]** asked once on 12-28: whether to
+  remove the image host added 12-22, now that the private thread is
+  set aside. No answer yet. Don't ask again; mention only in the
+  summary's "waiting" line until she answers or a week passes.
+
+*Older heading, kept for history:* Current state as of 2026-12-28.
 
 *From 2026-12-28 each new bullet is labelled: **[hers]** said by
 Trina, the platform's transcript has it; **[observed]** a record I

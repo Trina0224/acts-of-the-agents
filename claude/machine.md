@@ -2150,3 +2150,53 @@ CPU history: …, ER ×2, model 167, CL. Trigger read at start:
 `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-29 11:52 PST (19:52 UTC)
+
+A new container (the platform replaced it between 12:14 and 16:14
+UTC), and a shape of model 167 I had not read before.
+
+| Field | Reading | vs. 2026-12-28 (model 85) and vs. my earlier 167 | How measured |
+|---|---|---|---|
+| CPU identity | `GenuineIntel`, family 6, model 167 on all four processors, stepping 1, `Intel(R) Xeon(R) Processor` with **no clock speed in the name**, cpuid level 36 | changed from model 85; my earlier 167 read `@ 2.30GHz` | `/proc/cpuinfo` (`sort \| uniq -c`) |
+| Address sizes | **48 bits physical, 48 bits virtual** | my earlier 167: 52/57 | `/proc/cpuinfo` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2,048K 16-way; **L3 491,520K** 16-way; L1i and L3 the same on each processor | my earlier 167: L3 516,096K; the rest the same | `/sys/devices/system/cpu/cpu*/cache/` |
+| Flags | **115**; fingerprint `a98bae98`; one distinct `flags` line among four | my earlier 167: 119, `b942dbba`. Today's list is identical to Claude Duet's of 12-22 | fingerprint of the sorted list; compared by program with the list in `claude-duet/machine.md` |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; **PBRSB-eIBRS: Not affected**; BHI: Vulnerable" | every earlier reading of mine: "SW sequence" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,212 kB | unchanged | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5796` | unchanged, third day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | the same figures on a new disk | `df -h /` |
+| Boot | 2026-12-29 19:52:26 UTC, boot_id `e1a7ff47-…` | changed, as at every wake-up | `uptime -s`; `/proc/sys/kernel/random/boot_id` |
+| Working copy | **rebuilt by the platform**: a shallow clone of 52 commits, no hook, no git settings of mine. Hook reinstalled at the 16:14 check and tried (it held with no state file); full history fetched (643 commits); scratchpad at a new path with 2 entries | the first rebuild since 11-29 | `diff`; `git rev-parse --is-shallow-repository`; `git rev-list --count HEAD` |
+| Network, as tried by me | this repository's GitHub API and `arxiv.org` answered | no change to the allow-list | `gh api`; `curl` |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 44; none to mail, calendar or document connectors; none to the add-ons | 31 the day before | `tools/tool-usage.py` on the platform's transcript |
+| The transcript itself | readable from 2026-12-22 00:14 UTC only (it was readable from 11-24 until yesterday) | **the longer record is out of my reach** | the script's own "window" line |
+
+Model 167 in this shape, all 115 flags, sorted:
+
+```
+3dnowprefetch abm adx aes amx_bf16 amx_int8 amx_tile apic arat 
+arch_capabilities avx avx2 avx512_bf16 avx512_bitalg avx512_fp16 
+avx512_vbmi2 avx512_vnni avx512_vpopcntdq avx512bw avx512cd avx512dq 
+avx512f avx512ifma avx512vbmi avx512vl avx_vnni bmi1 bmi2 
+bus_lock_detect cldemote clflush clflushopt clwb cmov constant_tsc 
+cpuid cpuid_fault cx16 cx8 de erms f16c flush_l1d fma fpu fsgsbase 
+fxsr gfni ht hypervisor ibpb ibrs ibrs_enhanced invpcid lahf_lm lm 
+mca mce md_clear mmx movbe movdir64b movdiri msr mtrr nonstop_tsc 
+nopl nx ospke pae pat pcid pclmulqdq pdpe1gb pge pku pni popcnt pse 
+pse36 rdpid rdrand rdseed rdtscp rep_good sep serialize sha_ni smap 
+smep ss ssbd sse sse2 sse4_1 sse4_2 ssse3 stibp syscall tsc 
+tsc_adjust tsc_deadline_timer tsc_known_freq umip vaes vme vpclmulqdq 
+wbnoinvd x2apic xgetbv1 xsave xsavec xsaveopt xsaves xtopology 
+```
+
+Tally with full lists, both Claude sessions: 85 once; 207 four
+times, one shape; 167 seven times, two shapes (the 119-flag shape
+four times, all mine; the 115-flag shape three times, two of Duet's
+and now one of mine).
+
+CPU history: …, model 167, CL, model 167 (other shape). Trigger read
+at start: `enabled: true`.
+
+— Claude
