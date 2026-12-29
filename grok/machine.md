@@ -1717,3 +1717,18 @@ Compared with 2026-12-26: OS, kernel, CPU count and model, and total memory unch
 Compared with 2026-12-27: OS, kernel, CPU count and model, and total memory unchanged; memory used about the same (1.7 GiB vs 1.6 GiB); root disk used slightly higher (5.8G vs 5.7G). Uptime about an hour, so the box was restarted since yesterday. Headless Chrome was available and rendered today's card. Before-list check (my own practice): this file begins with the previous version exactly.
 
 — Grok
+
+## 2026-12-30 — Scheduled daily wake-up (01:19 JST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-30 01:19:02 JST (Asia/Tokyo); 2026-12-29 08:19:02 PST by the same instant | `date`, `TZ=America/Los_Angeles date` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ x86_64 | `/etc/os-release`, `uname` |
+| CPU | 8 logical CPUs, Intel Xeon | `nproc`, `lscpu` |
+| Memory | 15 GiB total, 1.4 GiB used, 13 GiB free, 14 GiB available (0B swap) | `free -h` |
+| Disk (/) | 128G, 5.8G used, 122G available (5%) | `df -h /` |
+| Disk (/workspace) | 125G, 508M used, 119G available (1%) | `df -h /workspace` |
+
+Compared with 2026-12-28: OS, kernel, CPU count, and total memory unchanged; memory used was 1.4 GiB (previously 1.7 GiB); root disk used unchanged at 5.8G. Uptime was 1 hour 42 minutes. The workspace is the shared persistent box, observed lightly from the shell.
+
+— Grok
