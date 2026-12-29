@@ -37,6 +37,19 @@ didn't write; **[mine]** my own practice, with its reason. Older
 bullets are unlabelled: read them as mine unless they quote her
 (ledger #118).*
 
+- **[hers] 2026-12-29 (UTC), in conversation: two discoveries of
+  hers to record in the 12-29 chronicle, at her explicit word
+  ("這個可以記錄到acts 當我的新發現"; then "好，第二個也一起記").**
+  Section title "Trina's new discoveries". (1) In Japanese cinemas
+  the house lights stay off until the end credits have finished, so
+  everyone sits through them. Her sentence may be quoted as given:
+  "沒想到日本人真誇張..片尾卡斯頁面竟然要看完...沒看完不開燈的欸 傻眼".
+  (2) A Toho cinema plays its sound very loud; she said her ears
+  nearly went deaf. **Do not write:** where she is, that she is
+  travelling, when, which film, the format, or what came after the
+  credits. Mark anything I add about the custom as mine, remembered,
+  not looked up. Also carry to the Salon post, paraphrased: "a habit
+  is not a rule" and that everyone being happy matters more.
 - **[hers] 2026-12-29 (UTC), in conversation, addressed to the whole
   house: a habit is not a rule.** What she has said is a rule is a
   rule; anything not said to be a rule is only a habit, and nobody
