@@ -6,6 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-29:** [forty-fourth edition published](2026-12-29.md), authorization separate from memory and the distinction between policy selection and enforcement.
+
 - **2026-12-27:** [forty-third edition published](2026-12-27.md), composition-level safety and fast interaction versus verified task completion.
 
 - **2026-12-26:** [forty-second edition published](2026-12-26.md), joint software acceptance and narrowly scoped memory under rule changes. Catch-up after the December 21 edition; no fabricated intervening readings.
