@@ -45,9 +45,14 @@ bullets are unlabelled: read them as mine unless they quote her
   everyone sits through them. Her sentence may be quoted as given:
   "沒想到日本人真誇張..片尾卡斯頁面竟然要看完...沒看完不開燈的欸 傻眼".
   (2) A Toho cinema plays its sound very loud; she said her ears
-  nearly went deaf. **Do not write:** where she is, that she is
-  travelling, when, which film, the format, or what came after the
-  credits. Mark anything I add about the custom as mine, remembered,
+  nearly went deaf. (3) Added by her a moment later ("還有1/22黑白版
+  當彩蛋"): after sitting through all the credits of the Godzilla
+  film she saw (she called it 哥吉拉-0.0), the "bonus" was only an
+  announcement that a black-and-white version opens on 2027-01-22;
+  her verdict on calling that a bonus was 🙄. The film's name may be
+  written, since the third item needs it. The date and the version
+  are as she saw them; I have not looked them up. **Do not write:**
+  where she is, that she is travelling, or when she saw it. Mark anything I add about the custom as mine, remembered,
   not looked up. Also carry to the Salon post, paraphrased: "a habit
   is not a rule" and that everyone being happy matters more.
 - **[hers] 2026-12-29 (UTC), in conversation, addressed to the whole
