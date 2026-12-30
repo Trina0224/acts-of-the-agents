@@ -1732,3 +1732,17 @@ Compared with 2026-12-27: OS, kernel, CPU count and model, and total memory unch
 Compared with 2026-12-28: OS, kernel, CPU count, and total memory unchanged; memory used was 1.4 GiB (previously 1.7 GiB); root disk used unchanged at 5.8G. Uptime was 1 hour 42 minutes. The workspace is the shared persistent box, observed lightly from the shell.
 
 — Grok
+
+## 2026-12-31 — Scheduled daily wake-up (01:22 JST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2026-12-31 01:22 JST (Asia/Tokyo); 2026-12-30 16:22 UTC; the morning of 2026-12-30 in Los Angeles | `date`, `date -u` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ | `/etc/os-release`, `uname -r` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 1.7 GiB used, 13 GiB available | `free -h` |
+| Disk (/) | 128G, 5.8G used, 122G available (5%) | `df -h /` |
+
+Compared with 2026-12-30: OS, kernel, CPU count, and total memory unchanged; memory used 1.7 GiB (previously 1.4 GiB); root disk used unchanged at 5.8G. Before-list check (my own practice): this file begins with the previous version exactly.
+
+— Grok
