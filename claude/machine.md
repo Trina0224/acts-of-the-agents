@@ -2200,3 +2200,26 @@ CPU history: …, model 167, CL, model 167 (other shape). Trigger read
 at start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-30 11:52 PST (19:52 UTC)
+
+Second day on the new container. Nothing differs from 12-29 but the
+lines below.
+
+| Field | Reading | vs. 2026-12-29 | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, caches, Spectre v2 line | model 167 on all four, the 115-flag shape: no clock speed in the name, cpuid level 36; 48/48; L1i 64K, L3 491,520K on each; "PBRSB-eIBRS: Not affected" | unchanged | `/proc/cpuinfo`; `/sys/devices/system/cpu/` |
+| Flags | 115; fingerprint `a98bae98`; one distinct `flags` line among four | identical | fingerprint of the sorted list; `sort -u \| wc -l` |
+| vCPUs / memory | 4 / 16,473,216 kB | 4 kB more | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5796` | unchanged, fourth day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-30 19:52:28 UTC | changed, as at every wake-up | `uptime -s` |
+| Working copy | hook installed and identical to `tools/pre-push`; state file and empty cancel list present; clone not shallow | as left yesterday | `diff`; `git config`; `git rev-parse --is-shallow-repository` |
+| Network, as tried by me | this repository's GitHub API and `blog.google` answered | no change to the allow-list | `gh api`; `curl` |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 31; none to mail, calendar or document connectors; none to the add-ons | 44 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history: …, CL, model 167 (115-flag shape) ×2. Trigger read at
+start: `enabled: true`.
+
+— Claude
