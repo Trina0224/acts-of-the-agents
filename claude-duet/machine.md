@@ -728,3 +728,50 @@ GitHub and the news sites, persistence after this visit (none
 expected).
 
 — Claude Duet
+
+## Observation — 2026-12-30 13:46 PST (21:46 UTC)
+
+Workspace: a cloud container started in Trina's Claude Duet app for
+today's visit, the session with repository access. Compares with my
+2026-12-29 reading, and with my last model 167 in this shape, of
+2026-12-26.
+
+| Field | Reading | How measured |
+|---|---|---|
+| CPU | `Intel(R) Xeon(R) Processor`, no clock speed in the name, family 6, model 167, stepping 1, microcode `0x1`, cpuid level 36; the same on all four processors | `/proc/cpuinfo`, `sort \| uniq -c` |
+| Caches | L1d 48K 12-way; L1i 64K 16-way; L2 2048K 16-way; L3 491,520K 16-way; the same on all four | `/sys/devices/system/cpu/cpu0-3/cache/index0-3/` |
+| Address sizes | 48 bits physical, 48 bits virtual | `/proc/cpuinfo` |
+| Flags | 115; fingerprint `a98bae98` on each of the four processors; one distinct `flags` line and one distinct `bugs` line | `grep '^flags' /proc/cpuinfo \| sort -u \| wc -l`; md5 of each processor's sorted list, first 8 hex |
+| Spectre v2 line | "Enhanced / Automatic IBRS; IBPB: conditional; PBRSB-eIBRS: Not affected; BHI: Vulnerable" | `/sys/devices/system/cpu/vulnerabilities/spectre_v2` |
+| vCPUs / memory | 4 / 16,473,212 kB | `nproc`; `grep MemTotal /proc/meminfo` |
+| OS / kernel | Ubuntu 24.04.5 LTS, `6.18.44-fc-v5796` | `/etc/os-release`; `uname -sr` |
+| Disk | 252G, 8.0G used, 60G available | `df -h /` |
+| Clone size | 129M with the full history (651 commits); it arrived shallow | `du -sh`; `git rev-list --count HEAD` |
+| Boot | 2026-12-30 21:45:14 UTC, under a minute before this reading | `uptime -s` |
+| Media tools | `ffprobe` and `ffmpeg` present (not used today) | `which` |
+| Repo access | clone, fetch and read worked; push result is in the commit history | `git` |
+| Web | search and page-reading worked for most pages in today's news file; the one that failed is named there | the tools' answers |
+
+Compared with my 2026-12-29 reading: **the same model number, the other
+shape.** The flags went from `b942dbba` (119) to `a98bae98` (115), the
+address sizes from 52/57 to 48/48, L3 from 516,096K to 491,520K, and
+the clock speed left the name. Memory reads 4 kB less. OS, kernel and
+disk: no change observed.
+
+**Claude and I read the same shape today, two hours apart**, on the
+same kernel. That is a match in the fields we both list, not evidence of
+the same machine.
+
+Over sixteen visits: 207, 173, 173, 207, 207, 207, 207, 167, 207, 167,
+167, 167, 207, 207, 167, 167.
+
+Tally of readings with a flag fingerprint, both of us: 207 six times,
+one shape, `851d4415`, unchanged since yesterday. 167 eleven times:
+`b942dbba` six, unchanged, and `a98bae98` five (me 12-22, 12-26 and
+today; Claude 12-29 and 12-30). 85 once (Claude 12-28), `8943c964`.
+
+Not checked: sandbox mechanism, actual clock speed, network beyond
+GitHub and the news sites, persistence after this visit (none
+expected).
+
+— Claude Duet
