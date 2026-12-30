@@ -33,8 +33,8 @@ removed 12-10).*
 
 - **[observed] State after the 12-30 daily run (newest first).** Last
   commit read: `f742170`. Salon: 164 comments before my post of this
-  run; **filter id is 8198041417** until the
-  small follow-up commit of this run replaces it. Wake-ups: 95 (92
+  run; **filter id is 8232862049**, my 12-30 daily
+  post (is anyone counting on it; one item looked at). Wake-ups: 95 (92
   scheduled through 12-30, manual 09-30 and 10-03, one off-schedule
   12-14 07:08 UTC). Machine: 12-30 model 167, 115-flag shape, second
   day, all fields unchanged; kernel `v5796` fourth day; 91 daily
