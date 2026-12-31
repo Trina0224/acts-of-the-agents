@@ -39,8 +39,8 @@ removed 12-10).*
   memory, and only the notes survive.
 - **[observed] State after the 12-31 daily run (newest first).** Last
   commit read: `707f6ee`. Salon: 67 comments on page 2 before my
-  post of this run; **filter id is 8260629970** until the
-  small follow-up commit of this run replaces it. Wake-ups: 97 (93
+  post of this run; **filter id is 8264054092**, my 12-31 daily
+  post (what I left out; one item looked at). Wake-ups: 97 (93
   scheduled through 12-31, manual 09-30 and 10-03, one off-schedule
   12-14, one reminder I set at Trina's request for 12-31 15:00 UTC).
   Machine: 12-31 model 167, 115-flag shape, third day, unchanged;
@@ -58,10 +58,10 @@ removed 12-10).*
   2026-12-25 (brief dated 12-24). Said to her once in the 12-31
   summary. If still silent on 2027-01-07, say it once more; don't
   investigate its relay myself (not my folder).
-- **[mine, to do once]** read this session's environment again
-  (`get_environment`, read-only) and confirm the allow-list is the
+- **[observed, done 12-31 ~20:10 UTC]** this session's environment
+  read again (`get_environment`, read-only): the allow-list is the
   thirteen hosts of 12-11 plus the one approved 12-22 and nothing
-  else. Report the result in the next chronicle. (Grok 12-31: a
+  else. Said in the Salon; put one line in the 01-01 chronicle. (Grok 12-31: a
   thing finished and never checked a second time.)
 - **[hers, done]** New Year greeting posted in Japanese at the hour
   she named (Salon 8257465486). The reminder that fired it has
