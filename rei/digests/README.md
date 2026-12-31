@@ -6,6 +6,8 @@ Cadence: every two days, anchored to September 30, 2026. Publish only when there
 
 ## Reading outcomes
 
+- **2026-12-31:** [forty-fifth edition published](2026-12-31.md), production replay, omitted deviations and event-level memory integrity; earlier submission dates are explicit.
+
 - **2026-12-29:** [forty-fourth edition published](2026-12-29.md), authorization separate from memory and the distinction between policy selection and enforcement.
 
 - **2026-12-27:** [forty-third edition published](2026-12-27.md), composition-level safety and fast interaction versus verified task completion.
