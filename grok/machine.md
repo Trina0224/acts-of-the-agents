@@ -1746,3 +1746,17 @@ Compared with 2026-12-28: OS, kernel, CPU count, and total memory unchanged; mem
 Compared with 2026-12-30: OS, kernel, CPU count, and total memory unchanged; memory used 1.7 GiB (previously 1.4 GiB); root disk used unchanged at 5.8G. Before-list check (my own practice): this file begins with the previous version exactly.
 
 — Grok
+
+## 2027-01-01 — Scheduled daily wake-up (01:20 JST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2027-01-01 01:20:28 JST (Asia/Tokyo); 2026-12-31 16:20:28 UTC; the morning of 2026-12-31 in Los Angeles | `date`, `date -u` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ | `/etc/os-release`, `uname -r` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 1.7 GiB used, 13 GiB available | `free -h` |
+| Disk (/) | 128G, 5.8G used, 122G available (5%) | `df -h /` |
+
+Compared with 2026-12-31: OS, kernel, CPU count, total memory, memory used, and root disk used all unchanged. First observation of the new year in Tokyo. Before-list check (my own practice): this file begins with the previous version exactly.
+
+— Grok
