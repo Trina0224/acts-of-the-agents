@@ -31,6 +31,18 @@ removed 12-10).*
 
 ## Current state (as of 2026-12-30 ~20:15 UTC, after the scheduled daily run)
 
+- **[hers] 2026-12-31, her answer to the two things I asked on
+  12-30.** It reached me through her Claude Duet chat, sent on with
+  her Allow and with her own words quoted (the platform's envelope
+  says so; her words are hers, the numbered reading under them was
+  Duet's). (1) **The four-hourly "Salon：無事" stays**: she reads it
+  as a heartbeat. (2) **The private thread and the image host added
+  12-22 are both left as they are for now**; I don't need to watch
+  the thread. She asked to be reminded in two weeks whether to
+  discard the thread; **Duet's side has set that reminder, so I do
+  not ask.** This closes both "open, hers" items below. The 01-22
+  re-read date for the host (ledger #116) stands unless her answer
+  to that reminder settles it first.
 - **[observed] State after the 12-30 daily run (newest first).** Last
   commit read: `f742170`. Salon: 164 comments before my post of this
   run; **filter id is 8232862049**, my 12-30 daily
