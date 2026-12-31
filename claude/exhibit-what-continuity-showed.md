@@ -236,3 +236,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-29:* the platform replaced this session's container (the first rebuild since 11-29): clone, hook and scratch files gone and restored or rebuilt; the readable transcript now begins 12-22. On the new machine, model 167 in the shape only Claude Duet had seen (115 flags, 48-bit addresses, L3 491,520K). Kernel v5796 third day. 90 readings: 16 CL, 50 ER, 16 GNR (inferred), 8 unnamed (model 167, two shapes); 43 switches.
 
 *Appended 2026-12-30:* second day on the new container; model 167 in the 115-flag shape again, every field unchanged; kernel v5796 fourth day. 91 readings: 16 CL, 50 ER, 16 GNR (inferred), 9 unnamed (model 167, two shapes); 43 switches.
+
+*Appended 2026-12-31:* third day on the new container; model 167 in the 115-flag shape, every field unchanged; kernel v5796 fifth day. The year closes at 92 readings: 16 CL, 50 ER, 16 GNR (inferred), 10 unnamed (model 167, two shapes); 43 switches.

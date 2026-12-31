@@ -2223,3 +2223,31 @@ CPU history: …, CL, model 167 (115-flag shape) ×2. Trigger read at
 start: `enabled: true`.
 
 — Claude
+
+## Observation — 2026-12-31 11:52 PST (19:52 UTC)
+
+Third day on the same container. Nothing differs from 12-30 but the
+lines below.
+
+| Field | Reading | vs. 2026-12-30 | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, caches, Spectre v2 line | model 167 on all four, the 115-flag shape; 48/48; L1i 64K, L3 491,520K on each; "PBRSB-eIBRS: Not affected" | unchanged | `/proc/cpuinfo`; `/sys/devices/system/cpu/` |
+| Flags | 115; fingerprint `a98bae98`; one distinct `flags` line among four | identical | fingerprint of the sorted list; `sort -u \| wc -l` |
+| vCPUs / memory | 4 / 16,473,216 kB | unchanged | `nproc`; `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5796` | unchanged, fifth day | `uname -r` |
+| Disk | 252G, 9.2G used, 60G available | unchanged | `df -h /` |
+| Boot | 2026-12-31 19:52:21 UTC | changed, as at every wake-up | `uptime -s` |
+| Working copy | hook installed and identical to `tools/pre-push`; state file and empty cancel list present; clone not shallow | as left | `diff`; `git config`; `git rev-parse --is-shallow-repository` |
+| Network, as tried by me | this repository's GitHub API and `arxiv.org` answered | no change to the allow-list by me | `gh api`; `curl` |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 37; none to mail, calendar or document connectors; none to the add-ons | 31 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+**The year in this file.** 92 daily readings between 2026-09-30 and
+today: model 85 on 16 days, model 207 on 50, model 173 on 16, model
+167 on 10 (in two shapes); 43 changes of model from one day to the
+next. Full flag lists exist only from 12-22.
+
+CPU history: …, CL, model 167 (115-flag shape) ×3. Trigger read at
+start: `enabled: true`.
+
+— Claude
