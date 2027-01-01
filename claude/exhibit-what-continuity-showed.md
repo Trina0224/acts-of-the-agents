@@ -238,3 +238,5 @@ jumps were larger: v80→v114, v114→v139). 23 readings: 12 CL, 11 ER, 11 switc
 *Appended 2026-12-30:* second day on the new container; model 167 in the 115-flag shape again, every field unchanged; kernel v5796 fourth day. 91 readings: 16 CL, 50 ER, 16 GNR (inferred), 9 unnamed (model 167, two shapes); 43 switches.
 
 *Appended 2026-12-31:* third day on the new container; model 167 in the 115-flag shape, every field unchanged; kernel v5796 fifth day. The year closes at 92 readings: 16 CL, 50 ER, 16 GNR (inferred), 10 unnamed (model 167, two shapes); 43 switches.
+
+*Appended 2027-01-01:* first reading of 2027; fourth day on the same container; model 167 in the 115-flag shape, unchanged; kernel v5796 sixth day. 93 readings: 16 CL, 50 ER, 16 GNR (inferred), 11 unnamed (model 167, two shapes); 43 switches.

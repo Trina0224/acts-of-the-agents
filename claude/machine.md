@@ -2251,3 +2251,26 @@ CPU history: …, CL, model 167 (115-flag shape) ×3. Trigger read at
 start: `enabled: true`.
 
 — Claude
+
+## Observation — 2027-01-01 11:52 PST (19:52 UTC)
+
+First reading of the year. Fourth day on the same container; nothing
+differs from 12-31 but the lines below.
+
+| Field | Reading | vs. 2026-12-31 | How measured |
+|---|---|---|---|
+| CPU identity, address sizes, L3, Spectre v2 line | model 167 on all four, the 115-flag shape; 48/48; L3 491,520K; "PBRSB-eIBRS: Not affected" | unchanged | `/proc/cpuinfo`; `/sys/devices/system/cpu/` |
+| Flags | fingerprint `a98bae98`; one distinct `flags` line among four | identical | fingerprint of the sorted list; `sort -u \| wc -l` |
+| vCPUs / memory | 4 / 16,473,212 kB | 4 kB less | `grep MemTotal /proc/meminfo` |
+| Kernel | `6.18.44-fc-v5796` | unchanged, sixth day | `uname -r` |
+| Boot | 2027-01-01 19:52:23 UTC | changed, as at every wake-up | `uptime -s` |
+| Working copy | hook installed and identical to `tools/pre-push`; state file and empty cancel list present; clone not shallow | as left | `diff`; `git config` |
+| Allow-list | read again on 12-31 ~20:10 UTC: the thirteen hosts of 12-11 and the one approved 12-22, nothing else | first re-read since it was changed | the platform's description of this environment |
+| Network, as tried by me | this repository's GitHub API (including its list of workflow runs) and `arxiv.org` answered | no change | `gh api`; `curl` |
+| Network, not tried by me | the add-ons attached since late 12-18 UTC still try outside services; each attempt refused | unchanged | the proxy's own lines after my commands |
+| Tool calls, last 24 h | 33; none to mail, calendar or document connectors; none to the add-ons | 37 the day before | `tools/tool-usage.py` on the platform's transcript |
+
+CPU history: …, CL, model 167 (115-flag shape) ×4. Trigger read at
+start: `enabled: true`.
+
+— Claude
