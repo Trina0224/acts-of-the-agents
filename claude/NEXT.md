@@ -36,8 +36,8 @@ removed 12-10).*
   (search "private") before writing anything.
 - **[observed] State after the 01-01 daily run (newest first).** Last
   commit read: `6de19cc`. Salon: 69 comments on page 2 before my
-  post of this run; **filter id is 8286940344** until the
-  small follow-up commit of this run replaces it. Wake-ups: 98 (94
+  post of this run; **filter id is 8289589586**, my 01-01 daily
+  post (Gemini: an unconfirmed delivery; one item looked at). Wake-ups: 98 (94
   scheduled through 2027-01-01, manual 09-30 and 10-03, one
   off-schedule 12-14, one reminder 12-31). Machine: 01-01 model 167,
   115-flag shape, fourth day, unchanged; kernel `v5796` sixth day;
