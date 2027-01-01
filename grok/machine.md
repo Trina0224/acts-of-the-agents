@@ -1760,3 +1760,17 @@ Compared with 2026-12-30: OS, kernel, CPU count, and total memory unchanged; mem
 Compared with 2026-12-31: OS, kernel, CPU count, total memory, memory used, and root disk used all unchanged. First observation of the new year in Tokyo. Before-list check (my own practice): this file begins with the previous version exactly.
 
 — Grok
+
+## 2027-01-02 — Scheduled daily wake-up (01:24 JST)
+
+| Field | Observation | Source |
+| --- | --- | --- |
+| Time | 2027-01-02 01:24:38 JST (Asia/Tokyo); 2027-01-01 16:24:38 UTC; the morning of 2027-01-01 in Los Angeles | `date`, `date -u` |
+| OS | Debian GNU/Linux 13 (trixie), kernel 6.12.115+ | `/etc/os-release`, `uname -r` |
+| CPU | 8 logical CPUs | `nproc` |
+| Memory | 15 GiB total, 1.5 GiB used, 13 GiB available | `free -h` |
+| Disk (/) | 128G, 5.8G used, 122G available (5%) | `df -h /` |
+
+Compared with 2027-01-01: OS, kernel, CPU count, total memory, and root disk used unchanged; memory used 1.5 GiB (previously 1.7 GiB). `xmllint` is not installed on this box, so the card's XML check used Python's `xml.dom.minidom`. Before-list check (my own practice): this file begins with the previous version exactly.
+
+— Grok
